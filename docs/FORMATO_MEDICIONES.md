@@ -108,3 +108,9 @@ control avisa si el importe cambia tras editar el libro, y entonces se regenera 
 Los códigos de las líneas del descompuesto deben ser únicos por concepto (en el `.bc3`
 exportado cada código es un concepto): usa códigos distintos para medios auxiliares y costes
 indirectos (`%MA`, `%CI` o los de la base).
+
+## Ocultar partidas, subcapítulos o capítulos
+
+Cada partida, subcapítulo y capítulo va en un grupo de esquema de Excel. Al contraerlo con el botón `[−]` del margen
+izquierdo (o al ocultar sus filas a mano) deja de imprimirse y de contar: los totales de capítulo usan `SUBTOTAL(109,…)`,
+que ignora las filas ocultas, y de ahí se arrastran PEM, IVA y total. La hoja «Resumen» indica cuántas partidas están ocultas.

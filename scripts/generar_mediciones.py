@@ -81,6 +81,8 @@ TXT = {
         "letra_ok": "Coincide con el importe calculado",
         "letra_ko": "El importe ha cambiado: regenerar el texto en letra",
         "sin_precio": "Partidas sin precio asignado",
+        "ocultas": "Partidas ocultas (no cuentan en el presupuesto)",
+        "ley_ocultar": "Para excluir una partida, un subcapítulo o un capítulo: pulse el botón [−] del margen izquierdo (o oculte sus filas). Lo oculto no se imprime ni cuenta en importes, PEM, IVA y total. Con [+] vuelve a contar. Los botones 1·2·3 de la esquina superior contraen o despliegan todo a la vez.",
         "proyecto": "Proyecto", "emplazamiento": "Emplazamiento", "promotor": "Promotor / cliente",
         "ref": "Ref. interna", "fase": "Fase / documento", "fecha": "Fecha", "autor": "Autor",
         "fuente_precios": "Base de precios", "moneda": "Moneda",
@@ -127,6 +129,8 @@ TXT = {
         "letra_ok": "Coincideix amb l'import calculat",
         "letra_ko": "L'import ha canviat: cal regenerar el text en lletra",
         "sin_precio": "Partides sense preu assignat",
+        "ocultas": "Partides ocultes (no compten al pressupost)",
+        "ley_ocultar": "Per excloure una partida, un subcapítol o un capítol: premeu el botó [−] del marge esquerre (o amagueu-ne les files). El que s'amaga no s'imprimeix ni compta en imports, PEM, IVA i total. Amb [+] torna a comptar. Els botons 1·2·3 de la cantonada superior contrauen o despleguen tot alhora.",
         "proyecto": "Projecte", "emplazamiento": "Emplaçament", "promotor": "Promotor / client",
         "ref": "Ref. interna", "fase": "Fase / document", "fecha": "Data", "autor": "Autor",
         "fuente_precios": "Base de preus", "moneda": "Moneda",
@@ -571,6 +575,14 @@ def fila_capitulo(ws, fila, ncols, codigo, titulo, nivel):
     ws.row_dimensions[fila].height = 20 if nivel == 0 else 17
 
 
+def agrupar(ws, desde: int, hasta: int, nivel: int):
+    """Esquema de Excel (botones [−]/[+] del margen): al contraer el grupo, sus filas se ocultan y,
+    como los totales usan SUBTOTAL(109), dejan de contar en el presupuesto."""
+    for fila in range(desde, hasta + 1):
+        d = ws.row_dimensions[fila]
+        d.outlineLevel = max(d.outlineLevel or 0, min(nivel, 7))
+
+
 class Escritor:
     """Escribe el bloque de mediciones (y opcionalmente precios) recorriendo capítulos."""
 
@@ -596,15 +608,16 @@ class Escritor:
         for sub in cap.get("subcapitulos", []):
             self.capitulo(sub, nivel + 1)
         for p in cap.get("partidas", []):
-            self.partida(p)
+            self.partida(p, nivel + 2)
         fin = self.fila - 1
+        agrupar(ws, fila_cap, self.fila if self.con_precios else self.fila - 2, nivel + 1)
         if self.con_precios:
             etiqueta = f"{t['total_cap'] if nivel == 0 else t['total_sub']} {cap['codigo']} {cap['titulo']}"
             c = ws.cell(row=self.fila, column=3, value=etiqueta)
             c.font = f(bold=True, color=C_CAP)
             c.alignment = Alignment(horizontal="right", wrap_text=True)
             ws.row_dimensions[self.fila].height = alto_fila(etiqueta, 48)
-            tot = ws.cell(row=self.fila, column=11, value=f"=SUBTOTAL(9,K{inicio}:K{fin})")
+            tot = ws.cell(row=self.fila, column=11, value=f"=SUBTOTAL(109,K{inicio}:K{fin})")
             tot.font = f(bold=True, color=C_CAP)
             tot.number_format = FMT_EUR
             for col in range(1, 12):
@@ -619,7 +632,7 @@ class Escritor:
         else:
             self.fila += 1
 
-    def partida(self, p: dict):
+    def partida(self, p: dict, nivel_esquema: int = 2):
         ws, t = self.ws, self.t
         r = self.fila
         self.filas_partida.append(r)
@@ -709,7 +722,8 @@ class Escritor:
             im.font = f(bold=True)
             im.number_format = FMT_EUR
             self.ref_importe[p["codigo"]] = f"K{ft}"
-        self.fila += 2  # línea en blanco entre partidas
+        agrupar(ws, r, ft, nivel_esquema)
+        self.fila += 2  # línea en blanco entre partidas (lleva el botón [−] del grupo)
 
 
 class EscritorPresupuestoITEC:
@@ -728,6 +742,7 @@ class EscritorPresupuestoITEC:
 
     def capitulo(self, cap: dict, nivel: int = 0):
         ws, t = self.ws, self.t
+        fila_cap = self.fila
         fila_capitulo(ws, self.fila, self.ncols, cap["codigo"], cap["titulo"].upper() if nivel == 0 else cap["titulo"], nivel)
         # en esta hoja la descripción va en la columna D
         val = ws.cell(row=self.fila, column=3).value
@@ -745,7 +760,7 @@ class EscritorPresupuestoITEC:
         c.font = f(bold=True, color=C_CAP)
         c.alignment = Alignment(horizontal="right", wrap_text=True)
         ws.row_dimensions[self.fila].height = alto_fila(etiqueta, 55)
-        tot = ws.cell(row=self.fila, column=7, value=f"=SUBTOTAL(9,G{inicio}:G{fin})")
+        tot = ws.cell(row=self.fila, column=7, value=f"=SUBTOTAL(109,G{inicio}:G{fin})")
         tot.font = f(bold=True, color=C_CAP)
         tot.number_format = FMT_EUR
         for col in range(1, 8):
@@ -753,6 +768,7 @@ class EscritorPresupuestoITEC:
             if nivel == 0:
                 ws.cell(row=self.fila, column=col).fill = relleno(C_SUB)
         self.ref_cap[cap["codigo"]] = f"G{self.fila}"
+        agrupar(ws, fila_cap, self.fila, nivel + 1)
         self.fila += 2
 
     def partida(self, n: int, p: dict):
@@ -890,6 +906,7 @@ def hoja_datos(wb, datos, t, despacho, estilo, idioma, con_precios=True, en_blan
     muestras = [("123,45", AZUL, None, t["ley_azul"]), ("Σ 456,78", NEGRO, None, t["ley_negro"]),
                 ("→ 456,78", VERDE, None, t["ley_verde"]), ("", NEGRO, C_AMAR, t["ley_amarillo"]),
                 ("[●DATO]", ROJO, None, t["ley_rojo"])] + ([("□", NEGRO, None, t["ley_oferta"])] if en_blanco else []) + [
+                ("[−] / [+]", NEGRO, None, t["ley_ocultar"]),
                 ("", NEGRO, None, t["ley_filas"]),
                 ("", NEGRO, None, t["ley_deduc"]), ("", NEGRO, None, t["ley_ejemplo"])]
     for muestra, col, fill, texto in muestras:
@@ -1008,6 +1025,10 @@ def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idi
     rng_ud, rng_pr = ref_precio_col
     s = ws.cell(row=r, column=3, value=f"=SUMPRODUCT((LEN({rng_ud})>0)*(LEN({rng_pr})=0))")
     s.font = f(italic=True, size=8, color="808080")
+    r += 1
+    ws.cell(row=r, column=2, value=t["ocultas"]).font = f(italic=True, size=8, color=ROJO)
+    o = ws.cell(row=r, column=3, value=f"=COUNTA({rng_ud})-SUBTOTAL(103,{rng_ud})")
+    o.font = f(italic=True, size=8, color=ROJO)
     r += 3
     if en_blanco:   # datos y firma del contratista que oferta, a cumplimentar
         for etiqueta in (t["contratista"], t["nif"], t["fecha_firma"]):

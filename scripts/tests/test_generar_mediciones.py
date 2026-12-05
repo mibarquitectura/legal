@@ -144,7 +144,7 @@ class TestLibro(unittest.TestCase):
         self.assertEqual(ws.cell(row=tot, column=9).value, f"=ROUND(SUM(H{f}:H{tot - 1}),2)")
         self.assertEqual(ws.cell(row=tot, column=11).value, f"=ROUND(I{tot}*J{tot},2)")
         cap = self._buscar(ws, 3, "Total capítulo 01")
-        self.assertTrue(ws.cell(row=cap, column=11).value.startswith("=SUBTOTAL(9,K"))
+        self.assertTrue(ws.cell(row=cap, column=11).value.startswith("=SUBTOTAL(109,K"))
         pil = self._buscar(ws, 3, "Pilar circular")
         self.assertEqual(ws.cell(row=pil, column=8).value, "=PI()*0.40*2.60")
 
@@ -271,6 +271,20 @@ class TestLogo(unittest.TestCase):
             self.assertFalse(any("Gastos generales" in x for x in textos))
             self.assertTrue(any("IVA" in x for x in textos))
             self.assertFalse(any("Asciende" in str(res.cell(row=r, column=1).value or "") for r in range(1, res.max_row + 1)))
+
+    def test_esquema_para_ocultar(self):
+        """Capítulos y partidas van en grupos de esquema; los totales ignoran las filas ocultas."""
+        with tempfile.TemporaryDirectory() as tmp:
+            gm.generar(datos(), Path(tmp) / "e.xlsx")
+            wb = load_workbook(Path(tmp) / "e.xlsx")
+        ws = wb["Presupuesto y mediciones"]
+
+        def buscar(hoja, col, txt):
+            return next(r for r in range(1, hoja.max_row + 1) if str(hoja.cell(row=r, column=col).value or "").startswith(txt))
+        self.assertEqual(ws.row_dimensions[buscar(ws, 1, "01")].outlineLevel, 1)
+        self.assertEqual(ws.row_dimensions[buscar(ws, 1, "02.002")].outlineLevel, 2)
+        res = wb["Resumen"]
+        self.assertIn("SUBTOTAL(103,", res.cell(row=buscar(res, 2, "Partidas ocultas"), column=3).value)
 
 
 if __name__ == "__main__":
