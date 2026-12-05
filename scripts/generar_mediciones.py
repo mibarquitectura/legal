@@ -182,7 +182,7 @@ def alto_fila(texto: str, ancho_col: float, pt_linea: float = 12.0) -> float:
     """Estimación de altura para texto con ajuste (Arial 9)."""
     if not texto:
         return pt_linea
-    car_linea = max(10, int(ancho_col * 1.3))
+    car_linea = max(10, int(ancho_col * 1.1))
     lineas = 0
     for parrafo in str(texto).split("\n"):
         lineas += max(1, math.ceil(len(parrafo) / car_linea))

@@ -7,6 +7,7 @@
 | `extraer_pdf.py` | operativo | Texto de PDF (pdfplumber) con OCR automático de páginas escaneadas (tesseract spa+cat). Detecta expediente, códigos, fechas y su papel, órgano, firmante, delegación, tipo de acto, plazos, pie de recursos, normativa citada, NIF y direcciones. Salida JSON o Markdown (`--ficha`). |
 | `generar_docx.js` | operativo | `.md` estructurado → `.docx` formato ATRIO (Node.js + `docx`). Formato en `docs/FORMATO_MD.md`. |
 | `generar_mediciones.py` | operativo | JSON de mediciones (`docs/FORMATO_MEDICIONES.md`) → `.xlsx` editable con fórmulas, formato CYPE (hoja única) o ITEC/TCQ (amidaments + pressupost), es/ca; resumen con PEM, GG, BI, IVA e importe en letra; justificación de precios; fuentes e hipótesis. `--base` completa partidas desde un `.bc3`; `--bc3` exporta FIEBDC-3. |
+| `generador_precios.py` | operativo | Generador de Precios de CYPE en línea: `navegar`, `buscar`, `ficha` (descompuesto, criterio, control de precio), `opciones` (URL de cada variante), `completar` (rellena el JSON de mediciones). Caché en `datos/generador_precios/cache/`. |
 | `bc3.py` | operativo | Bases FIEBDC-3 (Generador de Precios CYPE, BEDEC ITEC): `info`, `buscar`, `partida`, `exportar`. |
 | `tests/` | 41 tests | `python3 -m pytest scripts/tests -q` (incluye casos límite de plazos, regex/PDF/OCR y validación del XML del .docx). |
 
@@ -42,6 +43,9 @@ python3 scripts/extraer_pdf.py acta_escaneada.pdf --ocr --txt                   
 python3 scripts/generar_mediciones.py expedientes/AT2607/mediciones/mediciones.json -o expedientes/AT2607/salida/AT2607_mediciones.xlsx
 python3 scripts/generar_mediciones.py mediciones.json --estilo itec --idioma ca --base base_bedec.bc3 --bc3
 python3 scripts/generar_mediciones.py mediciones.json --sin-precios
+python3 scripts/generador_precios.py buscar "demolicion" --desde https://generadordeprecios.info/rehabilitacion/Demoliciones/Particiones.html
+python3 scripts/generador_precios.py ficha <URL partida> [--ci 0.03]
+python3 scripts/generador_precios.py completar expedientes/AT2607/mediciones/mediciones.json
 python3 scripts/bc3.py buscar base_cype.bc3 "tabique placa yeso"
 python3 scripts/bc3.py partida base_cype.bc3 <CODIGO>
 

@@ -20,5 +20,5 @@ Thumbs.db
 ~$*.docx
 *.tmp
 
-# Logotipo del despacho (se añade localmente si se activa en config/despacho.json)
-config/logo_atrio.png
+# Caché local de páginas del Generador de Precios (scripts/generador_precios.py)
+datos/generador_precios/cache/

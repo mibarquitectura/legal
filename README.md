@@ -65,8 +65,9 @@ Después, completar los campos `[●RELLENAR]` de `config/despacho.json` (NIF de
 Subagente `mediciones` (`.claude/agents/mediciones.md`), invocable con `/mediciones <REF> [cype|itec] [es|ca]`. A partir de planos, memorias técnicas o datos escritos:
 
 1. Inventaría las unidades de obra y las redacta como partidas al modo del **Generador de Precios de CYPE** o de **BEDEC/TCQ (ITEC)**: unidad normalizada, resumen, texto largo con «Incluye:» y criterio de medición.
-2. Si se le da una base **FIEBDC-3 (.bc3)** exportada de CYPE o de BEDEC, usa sus partidas reales (código, texto, descompuesto y precio): `python3 scripts/bc3.py buscar base.bc3 "tabique yeso"`. Sin base, no inventa códigos ni precios.
-3. Escribe el JSON de mediciones (`docs/FORMATO_MEDICIONES.md`) y genera el Excel:
+2. Consulta el **Generador de Precios de CYPE** en línea (`scripts/generador_precios.py`: `navegar`, `buscar`, `ficha`, `opciones`, `completar`) y trae a cada partida el código, el texto, el criterio de medición y el descompuesto reales, con control de que el descompuesto reproduce el precio publicado.
+3. Si se le da una base **FIEBDC-3 (.bc3)** exportada de CYPE o de BEDEC, usa sus partidas reales (código, texto, descompuesto y precio): `python3 scripts/bc3.py buscar base.bc3 "tabique yeso"`. Sin base, no inventa códigos ni precios.
+4. Escribe el JSON de mediciones (`docs/FORMATO_MEDICIONES.md`) y genera el Excel:
 
 ```bash
 python3 scripts/generar_mediciones.py expedientes/AT2607/mediciones/mediciones.json -o expedientes/AT2607/salida/AT2607_mediciones.xlsx --estilo cype --bc3

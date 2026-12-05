@@ -10,7 +10,8 @@ Uso:
 Crea:
     expedientes/<REF>/
     ├── entrada/        documentación recibida (notificaciones, informes, fotos…)
-    ├── salida/         entregables generados (escritos .docx, correo, nota interna)
+    ├── salida/         entregables generados (escritos .docx, correo, nota interna, Excel de mediciones)
+    ├── mediciones/     JSON fuente de las mediciones (subagente mediciones)
     ├── FICHA.md        ficha del expediente (apartado 2, Fase 2 de CLAUDE.md)
     └── CRONOLOGIA.md   tabla cronológica de actos y escritos (Fase 3)
 
@@ -180,6 +181,7 @@ def main() -> int:
 
     (carpeta / "entrada").mkdir(parents=True, exist_ok=True)
     (carpeta / "salida").mkdir(parents=True, exist_ok=True)
+    (carpeta / "mediciones").mkdir(parents=True, exist_ok=True)
     (carpeta / "entrada" / "README.md").write_text(ENTRADA_README, encoding="utf-8")
     (carpeta / "salida" / "README.md").write_text(SALIDA_README, encoding="utf-8")
 

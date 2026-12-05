@@ -37,6 +37,9 @@ Lo escribe el subagente `mediciones` (`.claude/agents/mediciones.md`) en
         {
           "codigo": "01.002",        // interno o el de la base
           "ref_base": "DPT020",      // opcional: código en la base .bc3 (rellena lo que falte)
+          "url_generador": "https://generadordeprecios.info/rehabilitacion/…/DPT020_….html",
+                                     // opcional: ficha del Generador de Precios (generador_precios.py completar)
+          "precio_base": 6.47,       // lo escribe la herramienta: precio publicado, para el control
           "ud": "m²",                // m, m², m³, kg, Ud, h, PA
           "resumen": "…",
           "descripcion": "Texto largo… Incluye: … Criterio de medición de proyecto: …",

@@ -179,7 +179,9 @@ class TestLibro(unittest.TestCase):
         f = self._buscar(ws, 2, "02.002")
         self.assertTrue(ws.cell(row=f, column=6).value.startswith("='Amidaments'!I"))
         self.assertEqual(ws.cell(row=f, column=7).value, f"=ROUND(E{f}*F{f},2)")
-        self.assertEqual(self.itec["Resum"]["A1"].value, "ATRIO PROJECT, S.L.")
+        ws = self.itec["Resum"]
+        # cabecera: logotipo (config/logo_atrio.png) o, si no existe, la razón social
+        self.assertTrue(ws._images or ws["A1"].value == "ATRIO PROJECT, S.L.")
 
     def test_fuentes_pendiente(self):
         ws = self.cype["Fuentes e hipótesis"]

@@ -66,6 +66,29 @@ del apartado 5). Para cada una: qué es, unidad, dónde aparece (plano/memoria).
 ambiguo (qué se reforma, qué se mantiene), pregunta solo lo bloqueante y sigue con lo demás.
 
 ### Fase 3 — Selección de partidas
+- **Fuente preferente: Generador de Precios de CYPE en línea** (`scripts/generador_precios.py`,
+  acceso a generadordeprecios.info habilitado en el entorno «ATRIO ARQUITECTURA»):
+  1. Localiza la rama: `obra_nueva` o `rehabilitacion` (en reformas de locales y edificios
+     existentes, normalmente `rehabilitacion`: demoliciones, ayudas, reposiciones).
+     `python3 scripts/generador_precios.py navegar https://generadordeprecios.info/rehabilitacion`
+  2. Busca acotando el capítulo (la búsqueda recorre el árbol; cuanto más concreto el
+     `--desde`, más rápida):
+     `python3 scripts/generador_precios.py buscar "demolicion tabique" --desde <URL subcapítulo>`
+  3. Revisa la ficha y su variante:
+     `python3 scripts/generador_precios.py ficha <URL>` y
+     `python3 scripts/generador_precios.py opciones <URL>`. Cada opción (material, espesor,
+     acabado…) tiene su propia URL: elige la variante que coincide con el proyecto y usa esa URL.
+     Si ninguna coincide, usa la más próxima y anota en `notas` qué difiere `[VERIFICAR]`.
+  4. En el JSON pon `"codigo": "<CÓDIGO>"` y `"url_generador": "<URL de la variante>"` con las
+     líneas de medición, y ejecuta
+     `python3 scripts/generador_precios.py completar expedientes/<REF>/mediciones/mediciones.json`
+     para traer unidad, resumen, texto, criterio de medición y descompuesto (deja copia `.bak`).
+     El control de la ficha debe decir COINCIDE (descompuesto = precio de la web).
+  5. El Generador publica **costes directos** con precios de España en condiciones por defecto
+     (sin ajuste de zona). Los costes indirectos solo se añaden si el usuario lo indica
+     (`--ci 0.03`); la fuente del precio lo deja escrito y marcado `[VERIFICAR]`.
+  6. Si una misma unidad aparece en varios capítulos con el mismo código, usa códigos únicos
+     (p. ej. `DPT020` y `DPT020-2`) manteniendo la `url_generador`.
 - **Con base `.bc3`:** busca la partida equivalente con
   `python3 scripts/bc3.py buscar <base.bc3> "palabras clave"` y revisa la elegida con
   `python3 scripts/bc3.py partida <base.bc3> <CÓDIGO>`. En el JSON pon `"ref_base": "<CÓDIGO>"`;
@@ -157,7 +180,7 @@ y al final las líneas porcentuales (medios auxiliares, costes indirectos) sobre
 anterior. El generador construye la hoja «Justificación de precios» y vincula el precio de la
 partida al total del descompuesto.
 
-**Códigos:** con base, el de la base (`ref_base`). Sin base, código interno jerárquico
+**Códigos:** con base, el de la base (`ref_base` o `url_generador`). Sin base, código interno jerárquico
 `CC.SS.NNN`. No imites la codificación de CYPE o BEDEC con códigos que no existan en la base.
 
 ## 5. Orden de capítulos (orientativo, al modo de las bases de referencia)
