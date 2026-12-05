@@ -139,8 +139,8 @@ class TestLibro(unittest.TestCase):
         ws = self.cype["Presupuesto y mediciones"]
         f = self._buscar(ws, 3, "Tabique despacho 1")
         self.assertEqual(ws.cell(row=f, column=8).value, f"=IF(COUNT(D{f}:G{f})=0,0,PRODUCT(D{f}:G{f}))")
-        self.assertEqual(ws.cell(row=f, column=4).font.color.rgb, "000000FF")      # entrada en azul
-        tot = self._buscar(ws, 3, "Total m²")
+        self.assertEqual(ws.cell(row=f, column=4).font.color.rgb, "001F4E9E")      # entrada en azul
+        tot = self._buscar(ws, 3, "Total m² 01.01.001")
         self.assertEqual(ws.cell(row=tot, column=9).value, f"=ROUND(SUM(H{f}:H{tot - 1}),2)")
         self.assertEqual(ws.cell(row=tot, column=11).value, f"=ROUND(I{tot}*J{tot},2)")
         cap = self._buscar(ws, 3, "Total capítulo 01")

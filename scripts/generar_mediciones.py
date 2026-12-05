@@ -146,19 +146,31 @@ TXT = {
 # Estilo gráfico
 # ---------------------------------------------------------------------------
 FUENTE = "Arial"
-AZUL, NEGRO, VERDE, ROJO, BLANCO = "0000FF", "000000", "008000", "FF0000", "FFFFFF"
-C_CAP = "1F3864"       # relleno capítulo (azul marino)
-C_SUB = "D9E1F2"       # relleno subcapítulo
-C_PART = "F2F2F2"      # relleno fila de partida
-C_CAB = "404040"       # cabecera de columnas
+AZUL, NEGRO, VERDE, ROJO, BLANCO = "1F4E9E", "1F1F1F", "2E7D32", "C62828", "FFFFFF"
+C_CAP = "1F1F1F"       # franja de capítulo (tinta del logotipo)
+C_SUB = "D9D2C5"       # franja de subcapítulo (piedra)
+C_PART = "EFEAE2"      # franja de partida (arena)
+C_CAB = "4A4640"       # cabecera de columnas (grafito cálido)
+C_CEBRA = "FAF8F4"     # franja alterna de líneas de medición
+C_TOT = "F3EFE8"       # franja de total de partida
+C_ACENTO = "B89B6A"    # filete de acento (latón)
+C_GRIS = "595959"      # texto secundario
+C_OK_F, C_OK_T = "E3EFDD", "2E5E2A"          # estado OK
+C_PEND_F, C_PEND_T = "FBE7C2", "8A5200"      # estado PENDIENTE
 C_AMAR = "FFFF00"
 FMT_DIM = '#,##0.00;-#,##0.00;""'
 FMT_NUM = "#,##0.00"
 FMT_EUR = '#,##0.00 "€"'
 FMT_PCT = "0.00%"
 
-fino = Side(style="thin", color="808080")
-medio = Side(style="medium", color="000000")
+fino = Side(style="thin", color="8C8478")
+pelo = Side(style="hair", color="B8B0A2")
+acento = Side(style="medium", color=C_ACENTO)
+B_PELO = Border(bottom=pelo)
+B_TOT = Border(top=fino, bottom=fino)
+B_PART = Border(top=fino)
+B_ACENTO = Border(bottom=acento)
+medio = Side(style="medium", color="1F1F1F")
 B_TOP = Border(top=fino)
 B_TOP_M = Border(top=medio)
 B_BOT = Border(bottom=medio)
@@ -446,25 +458,30 @@ def preparar_hoja(ws, anchos: list[float], titulo_doc: str, proyecto: dict, t: d
     logo = ruta_logo(despacho)
     if logo:
         img = XLImage(str(logo))
-        alto_px = 26
+        alto_px = 30
         img.width = int(img.width * alto_px / img.height)
         img.height = alto_px
         ws.add_image(img, "A1")
-        ws.row_dimensions[1].height = 24
     else:
         ws["A1"] = razon
         ws["A1"].font = f(bold=True, size=10, color=C_CAP)
     ws[f"{ultima}1"] = titulo_doc
-    ws[f"{ultima}1"].font = f(bold=True, size=12, color=C_CAP)
-    ws[f"{ultima}1"].alignment = Alignment(horizontal="right")
+    ws[f"{ultima}1"].font = f(bold=True, size=14, color=C_CAP)
+    ws[f"{ultima}1"].alignment = Alignment(horizontal="right", vertical="center")
+    ws.row_dimensions[1].height = 30
+    ws.row_dimensions[2].height = 18
+    ws.row_dimensions[3].height = 16
+    ws.row_dimensions[4].height = 6
     tit = proyecto.get("titulo") or "[●TÍTULO DEL PROYECTO]"
     ws["A2"] = tit
     ws["A2"].font = f(bold=True, size=10, color=color_texto(tit))
+    ws["A2"].alignment = Alignment(vertical="bottom")
     empl = proyecto.get("emplazamiento") or "[●EMPLAZAMIENTO]"
     ws["A3"] = empl
-    ws["A3"].font = f(size=9, color=color_texto(empl))
+    ws["A3"].font = f(size=9, color=color_texto(empl, C_GRIS))
     for col in range(1, len(anchos) + 1):
-        ws.cell(row=3, column=col).border = B_BOT
+        ws.cell(row=3, column=col).border = B_ACENTO
+    ws.sheet_properties.tabColor = C_CAP
     # Configuración de impresión
     ws.page_setup.paperSize = ws.PAPERSIZE_A4
     ws.page_setup.orientation = "landscape" if horizontal else "portrait"
@@ -491,8 +508,10 @@ def cabecera_columnas(ws, fila: int, textos: list[str], alin_der_desde: int):
         c = ws.cell(row=fila, column=i, value=txt)
         c.font = f(bold=True, color=BLANCO)
         c.fill = relleno(C_CAB)
-        c.alignment = Alignment(horizontal="right" if i >= alin_der_desde else "left", vertical="center")
-    ws.row_dimensions[fila].height = 16
+        c.alignment = Alignment(horizontal="right" if i >= alin_der_desde else "left", vertical="center",
+                                indent=0 if i >= alin_der_desde else 1)
+        c.border = B_ACENTO
+    ws.row_dimensions[fila].height = 20
     ws.print_title_rows = f"{fila}:{fila}"
     ws.freeze_panes = ws.cell(row=fila + 1, column=1)
 
@@ -508,7 +527,8 @@ def fila_capitulo(ws, fila, ncols, codigo, titulo, nivel):
         else:
             c.fill = relleno(C_SUB)
             c.font = f(bold=True, color=C_CAP)
-    ws.row_dimensions[fila].height = 16
+        c.alignment = Alignment(vertical="center", indent=1 if col == 1 else 0)
+    ws.row_dimensions[fila].height = 20 if nivel == 0 else 17
 
 
 class Escritor:
@@ -546,8 +566,13 @@ class Escritor:
             tot = ws.cell(row=self.fila, column=11, value=f"=SUBTOTAL(9,K{inicio}:K{fin})")
             tot.font = f(bold=True, color=C_CAP)
             tot.number_format = FMT_EUR
-            for col in range(9, 12):
-                ws.cell(row=self.fila, column=col).border = B_TOP_M
+            for col in range(1, 12):
+                ws.cell(row=self.fila, column=col).border = Border(top=medio, bottom=acento if nivel == 0 else None)
+                if nivel == 0:
+                    ws.cell(row=self.fila, column=col).fill = relleno(C_SUB)
+            ws.row_dimensions[self.fila].height = max(18, ws.row_dimensions[self.fila].height or 18)
+            c.alignment = Alignment(horizontal="right", vertical="center", wrap_text=True)
+            tot.alignment = Alignment(vertical="center")
             self.ref_cap[cap["codigo"]] = f"K{self.fila}"
             self.fila += 2
         else:
@@ -564,29 +589,36 @@ class Escritor:
         c.alignment = Alignment(wrap_text=True, vertical="top")
         for col in range(1, self.ncols + 1):
             ws.cell(row=r, column=col).fill = relleno(C_PART)
-            ws.cell(row=r, column=col).alignment = Alignment(wrap_text=(col == 3), vertical="top")
-        ws.row_dimensions[r].height = alto_fila(p["resumen"], 48)
+            ws.cell(row=r, column=col).border = B_PART
+            ws.cell(row=r, column=col).alignment = Alignment(wrap_text=(col == 3), vertical="center",
+                                                             indent=1 if col == 1 else 0)
+        ws.row_dimensions[r].height = alto_fila(p["resumen"], 44) + 4
         self.fila += 1
         if p.get("descripcion"):
             d = ws.cell(row=self.fila, column=3, value=p["descripcion"])
-            d.font = f(color=color_texto(p["descripcion"]))
-            d.alignment = Alignment(wrap_text=True, vertical="top", horizontal="justify")
-            ws.row_dimensions[self.fila].height = alto_fila(p["descripcion"], 48)
+            d.font = f(color=color_texto(p["descripcion"], C_GRIS), size=8)
+            d.alignment = Alignment(wrap_text=True, vertical="center", horizontal="justify")
+            ws.row_dimensions[self.fila].height = alto_fila(p["descripcion"], 62, 10.5) + 8
             self.fila += 1
         primera = self.fila
-        for l in p["lineas"]:
+        for n_linea, l in enumerate(p["lineas"]):
             fl = self.fila
+            for col in range(3, 9):       # franja alterna y filete fino bajo cada línea de medición
+                celda = ws.cell(row=fl, column=col)
+                celda.border = B_PELO
+                if n_linea % 2 == 0:
+                    celda.fill = relleno(C_CEBRA)
             com = l.get("comentario", "")
             cc = ws.cell(row=fl, column=3, value=com)
             cc.font = f(italic=False, color=color_texto(com, "404040"))
-            cc.alignment = Alignment(indent=1, wrap_text=True, vertical="top")
-            if len(com) > 55:
-                ws.row_dimensions[fl].height = alto_fila(com, 46)
+            cc.alignment = Alignment(indent=1, wrap_text=True, vertical="center")
+            ws.row_dimensions[fl].height = max(14, alto_fila(com, 44) + 2 if len(com) > 50 else 14)
             for col, k in zip(range(4, 8), ("uds", "largo", "ancho", "alto")):
                 v = l.get(k)
                 cel = ws.cell(row=fl, column=col, value=v)
                 cel.font = f(color=AZUL)
                 cel.number_format = FMT_DIM
+                cel.alignment = Alignment(vertical="center")
             if l.get("expresion"):
                 h = ws.cell(row=fl, column=8, value=expresion_excel(str(l["expresion"])))
                 h.font = f(color=AZUL)
@@ -595,18 +627,23 @@ class Escritor:
                 h = ws.cell(row=fl, column=8, value=f"=IF(COUNT(D{fl}:G{fl})=0,0,PRODUCT(D{fl}:G{fl}))")
                 h.font = f()
             h.number_format = FMT_NUM
+            h.alignment = Alignment(vertical="center")
             if l.get("nota"):
                 cc.comment = Comment(str(l["nota"]), "ATRIO")
             self.fila += 1
         ultima = self.fila - 1
         ft = self.fila
-        ws.cell(row=ft, column=3, value=f"{t['total_partida']} {p['ud']}").alignment = Alignment(horizontal="right")
-        ws.cell(row=ft, column=3).font = f(bold=True)
+        for col in range(3, self.ncols + 1):      # franja de total de partida
+            ws.cell(row=ft, column=col).fill = relleno(C_TOT)
+            ws.cell(row=ft, column=col).border = B_TOT
+        ws.row_dimensions[ft].height = 16
+        et = ws.cell(row=ft, column=3, value=f"{t['total_partida']} {p['ud']} {p['codigo']}")
+        et.alignment = Alignment(horizontal="right", vertical="center")
+        et.font = f(bold=True, color=C_GRIS, size=8)
         q = ws.cell(row=ft, column=9, value=f"=ROUND(SUM(H{primera}:H{ultima}),2)")
-        q.font = f(bold=True)
+        q.font = f(bold=True, size=10)
         q.number_format = FMT_NUM
-        q.border = B_TOP
-        ws.cell(row=ft, column=8).border = B_TOP
+        q.alignment = Alignment(vertical="center")
         self.ref_cantidad[p["codigo"]] = f"I{ft}"
         if self.con_precios:
             precio = p.get("precio")
@@ -617,7 +654,6 @@ class Escritor:
                 pc = ws.cell(row=ft, column=10, value=precio)
                 pc.font = f(bold=True, color=AZUL)
             pc.number_format = FMT_EUR
-            pc.border = B_TOP
             if p["codigo"] in self.ref_precio:
                 pass
             elif precio is None:
@@ -628,7 +664,6 @@ class Escritor:
             im = ws.cell(row=ft, column=11, value=f"=ROUND(I{ft}*J{ft},2)")
             im.font = f(bold=True)
             im.number_format = FMT_EUR
-            im.border = B_TOP
             self.ref_importe[p["codigo"]] = f"K{ft}"
         self.fila += 2  # línea en blanco entre partidas
 
@@ -668,8 +703,10 @@ class EscritorPresupuestoITEC:
         tot = ws.cell(row=self.fila, column=7, value=f"=SUBTOTAL(9,G{inicio}:G{fin})")
         tot.font = f(bold=True, color=C_CAP)
         tot.number_format = FMT_EUR
-        for col in range(5, 8):
-            ws.cell(row=self.fila, column=col).border = B_TOP_M
+        for col in range(1, 8):
+            ws.cell(row=self.fila, column=col).border = Border(top=medio, bottom=acento if nivel == 0 else None)
+            if nivel == 0:
+                ws.cell(row=self.fila, column=col).fill = relleno(C_SUB)
         self.ref_cap[cap["codigo"]] = f"G{self.fila}"
         self.fila += 2
 
@@ -707,6 +744,12 @@ class EscritorPresupuestoITEC:
         im.number_format = FMT_EUR
         for col in (1, 2, 3, 5, 6, 7):
             ws.cell(row=r, column=col).alignment = Alignment(vertical="top", horizontal="right" if col >= 5 else "left")
+        for col in range(1, 8):
+            ws.cell(row=r, column=col).border = B_PELO
+            if n % 2 == 1:
+                ws.cell(row=r, column=col).fill = relleno(C_CEBRA)
+        if precio is None and p["codigo"] not in self.ref_precio:
+            pc.fill = relleno(C_AMAR)
         self.ref_importe[p["codigo"]] = f"G{r}"
         self.fila += 1
 
@@ -779,13 +822,22 @@ def hoja_datos(wb, datos, t, despacho, estilo, idioma):
     ]
     r = 5
     for k, v in filas:
-        ws.cell(row=r, column=1, value=k).font = f(bold=True)
+        e = ws.cell(row=r, column=1, value=k)
+        e.font = f(bold=True, color=C_GRIS)
+        e.fill = relleno(C_PART)
+        e.alignment = Alignment(vertical="center", indent=1)
         c = ws.cell(row=r, column=2, value=v)
-        c.font = f(color=color_texto(v))
-        c.alignment = Alignment(wrap_text=True)
+        c.font = f(color=color_texto(v), size=10)
+        c.alignment = Alignment(wrap_text=True, vertical="center", indent=1)
+        e.border = c.border = B_PELO
+        ws.row_dimensions[r].height = max(18, alto_fila(v, 80) + 6)
         r += 1
     r += 1
-    ws.cell(row=r, column=1, value=t["leyenda"]).font = f(bold=True, color=C_CAP, size=10)
+    for col in (1, 2):
+        ws.cell(row=r, column=col).fill = relleno(C_CAP)
+    ws.cell(row=r, column=1, value=t["leyenda"]).font = f(bold=True, color=BLANCO, size=9)
+    ws.cell(row=r, column=1).alignment = Alignment(vertical="center", indent=1)
+    ws.row_dimensions[r].height = 18
     r += 1
     muestras = [("123,45", AZUL, None, t["ley_azul"]), ("Σ 456,78", NEGRO, None, t["ley_negro"]),
                 ("→ 456,78", VERDE, None, t["ley_verde"]), ("", NEGRO, C_AMAR, t["ley_amarillo"]),
@@ -796,10 +848,12 @@ def hoja_datos(wb, datos, t, despacho, estilo, idioma):
         m.font = f(color=col)
         if fill:
             m.fill = relleno(fill)
+        m.alignment = Alignment(horizontal="center", vertical="center")
         c = ws.cell(row=r, column=2, value=texto)
-        c.font = f()
-        c.alignment = Alignment(wrap_text=True, vertical="top")
-        ws.row_dimensions[r].height = alto_fila(texto, 90)
+        c.font = f(color=C_GRIS)
+        c.alignment = Alignment(wrap_text=True, vertical="center", indent=1)
+        m.border = c.border = B_PELO
+        ws.row_dimensions[r].height = alto_fila(texto, 85) + 5
         r += 1
 
 
@@ -814,6 +868,11 @@ def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idi
     n_cap = len(datos["capitulos"])
     fila_pem = primera + n_cap + 1
     for cap in datos["capitulos"]:
+        for col in range(1, 5):
+            ws.cell(row=r, column=col).border = B_PELO
+            if (r - primera) % 2 == 0:
+                ws.cell(row=r, column=col).fill = relleno(C_CEBRA)
+        ws.row_dimensions[r].height = 16
         ws.cell(row=r, column=1, value=cap["codigo"]).font = f()
         ws.cell(row=r, column=2, value=cap["titulo"].upper()).font = f()
         c = ws.cell(row=r, column=3, value=f"='{hoja_pres}'!{ref_cap[cap['codigo']]}")
@@ -830,7 +889,9 @@ def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idi
     c.font = f(bold=True)
     c.number_format = FMT_EUR
     for col in range(1, 5):
-        ws.cell(row=r, column=col).border = B_TOP_M
+        ws.cell(row=r, column=col).border = Border(top=medio, bottom=acento)
+        ws.cell(row=r, column=col).fill = relleno(C_SUB)
+    ws.row_dimensions[r].height = 20
     pc = ws.cell(row=r, column=4, value=f"=SUM(D{primera}:D{ultima})")
     pc.font = f(bold=True)
     pc.number_format = FMT_PCT
@@ -869,12 +930,14 @@ def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idi
     vi.number_format = FMT_EUR
     iva_ref = f"C{r}"
     r += 1
-    ws.cell(row=r, column=2, value=t["total"]).font = f(bold=True, size=10)
+    ws.cell(row=r, column=2, value=t["total"]).font = f(bold=True, size=10, color=BLANCO)
     tt = ws.cell(row=r, column=3, value=f"={base}+{iva_ref}")
-    tt.font = f(bold=True, size=10)
+    tt.font = f(bold=True, size=11, color=BLANCO)
     tt.number_format = FMT_EUR
     for col in range(1, 5):
-        ws.cell(row=r, column=col).border = B_TOP_M
+        ws.cell(row=r, column=col).fill = relleno(C_CAP)
+        ws.cell(row=r, column=col).alignment = Alignment(vertical="center")
+    ws.row_dimensions[r].height = 22
     total = f"C{r}"
     r += 2
     # Importe en letra (texto generado) + control de vigencia
@@ -918,14 +981,19 @@ def hoja_fuentes(wb, datos, t, despacho, hoja_med, ref_cantidad, sin_precio, con
     for clave, lista in ((t["criterios"], datos.get("criterios_medicion", [])), (t["supuestos"], datos.get("supuestos", []))):
         if not lista:
             continue
+        for col in range(1, 9):
+            ws.cell(row=r, column=col).fill = relleno(C_SUB)
         ws.cell(row=r, column=1, value=clave).font = f(bold=True, color=C_CAP, size=10)
+        ws.cell(row=r, column=1).alignment = Alignment(vertical="center", indent=1)
+        ws.row_dimensions[r].height = 18
         r += 1
         for item in lista:
             c = ws.cell(row=r, column=1, value=f"• {item}")
             c.font = f(color=color_texto(item))
             ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=8)
-            c.alignment = Alignment(wrap_text=True, vertical="top")
-            ws.row_dimensions[r].height = alto_fila(item, 175)
+            c.alignment = Alignment(wrap_text=True, vertical="center", indent=1)
+            c.border = B_PELO
+            ws.row_dimensions[r].height = alto_fila(item, 165) + 4
             r += 1
         r += 1
     cab = r
@@ -933,7 +1001,9 @@ def hoja_fuentes(wb, datos, t, despacho, hoja_med, ref_cantidad, sin_precio, con
         c = ws.cell(row=cab, column=i, value=txt)
         c.font = f(bold=True, color=BLANCO)
         c.fill = relleno(C_CAB)
-        c.alignment = Alignment(wrap_text=True, vertical="center")
+        c.border = B_ACENTO
+        c.alignment = Alignment(wrap_text=True, vertical="center", indent=1 if i == 1 else 0)
+    ws.row_dimensions[cab].height = 22
     ws.print_title_rows = f"{cab}:{cab}"
     ws.freeze_panes = ws.cell(row=cab + 1, column=1)
     r = cab + 1
@@ -958,11 +1028,17 @@ def hoja_fuentes(wb, datos, t, despacho, hoja_med, ref_cantidad, sin_precio, con
                     c.number_format = FMT_NUM
                 if i in (3, 5, 6, 7):
                     alto = max(alto, alto_fila(str(v), [0, 13, 6, 40, 11, 34, 30, 40][i - 1]))
+            for i in range(1, 9):
+                celda = ws.cell(row=r, column=i)
+                celda.border = B_PELO
+                if (r - cab) % 2 == 0:
+                    celda.fill = relleno(C_CEBRA)
+            ws.cell(row=r, column=1).font = f(bold=True)
             est = ws.cell(row=r, column=8)
-            est.font = f(bold=True, color=ROJO if pendiente else VERDE)
-            if pendiente:
-                est.fill = relleno(C_AMAR)
-            ws.row_dimensions[r].height = alto
+            est.font = f(bold=True, size=8, color=C_PEND_T if pendiente else C_OK_T)
+            est.fill = relleno(C_PEND_F if pendiente else C_OK_F)
+            est.alignment = Alignment(horizontal="center", vertical="center")
+            ws.row_dimensions[r].height = alto + 4
             r += 1
 
     for cap in datos["capitulos"]:
@@ -1026,6 +1102,11 @@ def hoja_justificacion(wb, datos, t, despacho) -> dict:
             im = ws.cell(row=r, column=6, value=f"=ROUND(D{r}*E{r},2)")
             im.font = f()
             im.number_format = FMT_EUR
+            for col in range(1, 7):
+                celda = ws.cell(row=r, column=col)
+                celda.border = B_PELO
+                if (r - primera) % 2 == 0 and not (col == 5 and celda.fill.start_color.rgb == "00" + C_AMAR):
+                    celda.fill = relleno(C_CEBRA)
             r += 1
         etiqueta = f"{t['precio_total']} {p['ud']}"
         ws.cell(row=r, column=3, value=etiqueta).font = f(bold=True)
@@ -1033,7 +1114,9 @@ def hoja_justificacion(wb, datos, t, despacho) -> dict:
         tot = ws.cell(row=r, column=6, value=f"=ROUND(SUM(F{primera}:F{r - 1}),2)")
         tot.font = f(bold=True)
         tot.number_format = FMT_EUR
-        tot.border = B_TOP_M
+        for col in range(3, 7):
+            ws.cell(row=r, column=col).fill = relleno(C_TOT)
+            ws.cell(row=r, column=col).border = B_TOT
         notas = [x for x in (p.get("fuente_precio") and f"{p['fuente_precio']}",
                              p.get("precio_base") is not None and f"{t['precio_base']}: {p['precio_base']:.2f} €") if x]
         if notas:
