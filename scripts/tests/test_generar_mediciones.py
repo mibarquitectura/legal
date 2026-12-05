@@ -166,13 +166,13 @@ class TestLibro(unittest.TestCase):
 
     def test_resumen(self):
         ws = self.cype["Resumen"]
-        self.assertEqual(ws["C6"].value[:27], "='Presupuesto y mediciones'")
+        self.assertEqual(ws["C7"].value[:27], "='Presupuesto y mediciones'")
         pem = self._buscar(ws, 2, "PRESUPUESTO DE EJECUCIÓN MATERIAL")
-        self.assertEqual(ws.cell(row=pem, column=3).value, "=SUM(C6:C8)")
+        self.assertEqual(ws.cell(row=pem, column=3).value, "=SUM(C7:C9)")
         letra = self._buscar(ws, 1, "Asciende el presupuesto de ejecución material")
         self.assertIn("MIL QUINIENTOS CINCUENTA Y SIETE EUROS", ws.cell(row=letra, column=1).value)
         sp = self._buscar(ws, 2, "Partidas sin precio")
-        self.assertIn("$I$6", ws.cell(row=sp, column=3).value)
+        self.assertIn("$I$7", ws.cell(row=sp, column=3).value)
 
     def test_itec_vinculo_amidament(self):
         ws = self.itec["Pressupost"]
@@ -192,9 +192,9 @@ class TestLibro(unittest.TestCase):
 
     def test_impresion(self):
         ws = self.cype["Presupuesto y mediciones"]
-        self.assertEqual(ws.print_title_rows, "$5:$5")
+        self.assertEqual(ws.print_title_rows, "$6:$6")
         self.assertEqual(ws.page_setup.orientation, "landscape")
-        self.assertEqual(ws.freeze_panes, "A6")
+        self.assertEqual(ws.freeze_panes, "A7")
 
     def test_bc3_exportado_relegible(self):
         b = bc3.Base(Path(self.c_cype["bc3"]))
@@ -250,6 +250,27 @@ class TestLogo(unittest.TestCase):
             ws = wb["Presupuesto y mediciones"]
             self.assertEqual(len(ws._images), 1)
             self.assertIsNone(ws["A1"].value)
+
+    def test_precios_en_blanco(self):
+        """Oferta de contratista: columnas de precio e importe y resumen, con los precios vacíos."""
+        with tempfile.TemporaryDirectory() as tmp:
+            c = gm.generar(datos(), Path(tmp) / "b.xlsx", precios_en_blanco=True)
+            self.assertTrue(c["precios_en_blanco"])
+            wb = load_workbook(Path(tmp) / "b.xlsx")
+            self.assertNotIn("Justificación de precios", " ".join(wb.sheetnames))
+            ws = wb["Presupuesto y mediciones"]
+            totales = [r for r in range(gm.F_DAT, ws.max_row + 1)
+                       if str(ws.cell(row=r, column=11).value or "").startswith("=ROUND(I")]
+            self.assertTrue(totales)
+            for r in totales:
+                self.assertIsNone(ws.cell(row=r, column=10).value)
+                self.assertEqual(ws.cell(row=r, column=10).border.left.style, "thin")
+            res = wb["Resumen"]
+            textos = [str(res.cell(row=r, column=2).value or "") for r in range(1, res.max_row + 1)]
+            self.assertTrue(any(x.startswith("PRESUPUESTO DE EJECUCIÓN MATERIAL") for x in textos))
+            self.assertFalse(any("Gastos generales" in x for x in textos))
+            self.assertTrue(any("IVA" in x for x in textos))
+            self.assertFalse(any("Asciende" in str(res.cell(row=r, column=1).value or "") for r in range(1, res.max_row + 1)))
 
 
 if __name__ == "__main__":

@@ -43,6 +43,7 @@ python3 scripts/extraer_pdf.py acta_escaneada.pdf --ocr --txt                   
 python3 scripts/generar_mediciones.py expedientes/AT2607/mediciones/mediciones.json -o expedientes/AT2607/salida/AT2607_mediciones.xlsx
 python3 scripts/generar_mediciones.py mediciones.json --estilo itec --idioma ca --base base_bedec.bc3 --bc3
 python3 scripts/generar_mediciones.py mediciones.json --sin-precios
+python3 scripts/generar_mediciones.py mediciones.json --precios-en-blanco   # precios a rellenar por el contratista
 python3 scripts/generador_precios.py buscar "demolicion" --desde https://generadordeprecios.info/rehabilitacion/Demoliciones/Particiones.html
 python3 scripts/generador_precios.py ficha <URL partida> [--ci 0.03]
 python3 scripts/generador_precios.py completar expedientes/AT2607/mediciones/mediciones.json

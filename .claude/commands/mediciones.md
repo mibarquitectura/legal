@@ -1,6 +1,6 @@
 ---
 description: Mediciones (y presupuesto) de obra en Excel editable, formato CYPE o ITEC
-argument-hint: <REF> [cype|itec] [es|ca] [sin-precios] [base=<ruta.bc3>]
+argument-hint: <REF> [cype|itec] [es|ca] [sin-precios|precios-en-blanco] [base=<ruta.bc3>]
 ---
 
 Delega en el subagente `mediciones` (`.claude/agents/mediciones.md`) la elaboración de las

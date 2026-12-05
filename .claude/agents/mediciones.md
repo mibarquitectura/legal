@@ -122,6 +122,9 @@ python3 scripts/generar_mediciones.py expedientes/<REF>/mediciones/mediciones.js
 - `--estilo cype`: hoja única «Presupuesto y mediciones» (listado tipo Arquímedes).
 - `--estilo itec`: «Amidaments» + «Pressupost» separados (listado tipo TCQ); por defecto en catalán.
 - `--sin-precios`: solo mediciones (cuando no hay precios o el cliente solo pide medición).
+- `--precios-en-blanco` (o `parametros.precios_en_blanco: true`): columnas de precio e importe y resumen con PEM,
+  IVA y total, pero con las casillas de precio vacías para que las rellene el contratista. Los importes se calculan
+  solos. Sin GG/BI salvo `incluir_gg_bi: true`. Es la salida por defecto mientras ATRIO no asigne precios.
 - `--bc3`: exporta además el `.bc3` para importar en Arquímedes/TCQ (validar con una
   importación de prueba antes del primer uso real).
 - Si LibreOffice está disponible, recalcula y comprueba que no hay errores de fórmula

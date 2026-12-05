@@ -21,6 +21,7 @@ Lo escribe el subagente `mediciones` (`.claude/agents/mediciones.md`) en
     "estilo": "cype",                // cype | itec
     "idioma": "es",                  // es | ca  (itec: ca por defecto)
     "con_precios": true,             // false = solo mediciones
+    "precios_en_blanco": false,      // true = columnas de precio e importe, PEM, IVA y total, con los precios vacíos para el contratista
     "gastos_generales": 0.13,        // fracciones, no porcentajes
     "beneficio_industrial": 0.06,
     "iva": 0.21,

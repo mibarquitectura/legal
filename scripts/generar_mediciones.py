@@ -32,6 +32,7 @@ cotejar con el Excel y para el informe del agente. Con --json, en JSON.
 from __future__ import annotations
 
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -41,6 +42,8 @@ from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
 from openpyxl import Workbook
+from openpyxl.cell.rich_text import CellRichText, TextBlock
+from openpyxl.cell.text import InlineFont
 from openpyxl.comments import Comment
 from openpyxl.drawing.image import Image as XLImage
 from openpyxl.drawing.spreadsheet_drawing import AnchorMarker, OneCellAnchor
@@ -94,6 +97,9 @@ TXT = {
         "fuente": "Fuente (plano / memoria / dato)", "criterio": "Criterio de medición",
         "notas": "Notas / hipótesis", "estado": "Estado", "pendiente": "PENDIENTE", "ok": "OK",
         "firma_lugar": "Barcelona", "firma_cargo": "El técnico redactor",
+        "cliente": "Cliente", "tit_oferta": "MEDICIONES Y PRESUPUESTO", "contratista": "Empresa contratista", "nif": "NIF",
+        "fecha_firma": "Fecha, firma y sello", "ley_oferta": "Casilla recuadrada: precio unitario a cumplimentar por el contratista. Importes, PEM, IVA y total se calculan solos.",
+        "base_blanco": "Precios unitarios a cumplimentar por el contratista.",
         "euros": "EUROS", "con": "CON", "centimos": "CÉNTIMOS",
         "pagina": "Página &P de &N",
         "h_just": "Justificación de precios", "tit_just": "JUSTIFICACIÓN DE PRECIOS (DESCOMPUESTOS)",
@@ -137,6 +143,9 @@ TXT = {
         "fuente": "Font (plànol / memòria / dada)", "criterio": "Criteri d'amidament",
         "notas": "Notes / hipòtesis", "estado": "Estat", "pendiente": "PENDENT", "ok": "OK",
         "firma_lugar": "Barcelona", "firma_cargo": "El tècnic redactor",
+        "cliente": "Client", "tit_oferta": "AMIDAMENTS I PRESSUPOST", "contratista": "Empresa contractista", "nif": "NIF",
+        "fecha_firma": "Data, signatura i segell", "ley_oferta": "Casella requadrada: preu unitari a emplenar pel contractista. Imports, PEM, IVA i total es calculen sols.",
+        "base_blanco": "Preus unitaris a emplenar pel contractista.",
         "euros": "EUROS", "con": "AMB", "centimos": "CÈNTIMS",
         "pagina": "Pàgina &P de &N",
         "h_just": "Justificació de preus", "tit_just": "JUSTIFICACIÓ DE PREUS (DESCOMPOSTOS)",
@@ -161,6 +170,7 @@ C_GRIS = "595959"      # texto secundario
 C_OK_F, C_OK_T = "E3EFDD", "2E5E2A"          # estado OK
 C_PEND_F, C_PEND_T = "FBE7C2", "8A5200"      # estado PENDIENTE
 C_AMAR = "FFFF00"
+F_CAB, F_DAT = 6, 7      # fila de la cabecera de columnas y primera fila de datos
 FMT_DIM = '#,##0.00;-#,##0.00;""'
 FMT_NUM = "#,##0.00"
 FMT_EUR = '#,##0.00 "€"'
@@ -170,6 +180,7 @@ fino = Side(style="thin", color="808080")
 pelo = Side(style="hair", color="BFBFBF")
 acento = Side(style="medium", color=C_ACENTO)
 B_PELO = Border(bottom=pelo)
+B_CAJA = Border(left=fino, right=fino, top=fino, bottom=fino)   # casilla a cumplimentar
 B_TOT = Border(top=fino, bottom=fino)
 B_PART = Border(top=fino)
 B_ACENTO = Border(bottom=acento)
@@ -461,44 +472,55 @@ def preparar_hoja(ws, anchos: list[float], titulo_doc: str, proyecto: dict, t: d
     n = len(anchos)
     # Filas 1-2: membrete (logotipo a la izquierda; documento y referencia a la derecha),
     # cerrado por un filete grueso. Filas 3-4: banda gris con obra y emplazamiento.
-    for fila, alto in ((1, 30), (2, 16), (3, 22), (4, 18)):
+    for fila, alto in ((1, 26), (2, 15), (3, 22), (4, 16), (5, 17)):
         ws.row_dimensions[fila].height = alto
     logo = ruta_logo(despacho)
     if logo:
         img = XLImage(str(logo))
-        alto_px = 36
+        alto_px = 26
         ancho_px = int(img.width * alto_px / img.height)
         img.width, img.height = ancho_px, alto_px
-        img.anchor = OneCellAnchor(_from=AnchorMarker(col=0, colOff=pixels_to_EMU(6), row=0, rowOff=pixels_to_EMU(12)),
+        img.anchor = OneCellAnchor(_from=AnchorMarker(col=0, colOff=pixels_to_EMU(6), row=0, rowOff=pixels_to_EMU(14)),
                                    ext=XDRPositiveSize2D(pixels_to_EMU(ancho_px), pixels_to_EMU(alto_px)))
         ws.add_image(img)
     else:
         ws["A1"] = razon
-        ws["A1"].font = f(bold=True, size=14, color=C_CAP)
+        ws["A1"].font = f(bold=True, size=13, color=C_CAP)
         ws["A1"].alignment = Alignment(vertical="bottom", indent=1)
     c = ws[f"{ultima}1"]
     c.value = titulo_doc
-    c.font = f(bold=True, size=17, color=C_CAP)
+    c.font = f(bold=True, size=16, color=C_CAP)
     c.alignment = Alignment(horizontal="right", vertical="bottom")
     ref = proyecto.get("ref_atrio")
+    fecha = proyecto.get("fecha") or "[●FECHA]"
+    sub = "   ·   ".join(x for x in (f"{t['ref']} {ref}" if ref else None, f"{t['fecha']}: {fecha}") if x)
     c = ws[f"{ultima}2"]
-    c.value = f"{t.get('ref', 'Ref.')} {ref}" if ref else None
-    c.font = f(size=9, color=C_GRIS)
+    c.value = sub
+    c.font = f(size=9, color=color_texto(sub, C_GRIS))
     c.alignment = Alignment(horizontal="right", vertical="top")
     for col in range(1, n + 1):
         ws.cell(row=2, column=col).border = Border(bottom=Side(style="thick", color=C_CAP))
     tit = proyecto.get("titulo") or "[●TÍTULO DEL PROYECTO]"
+    cliente = proyecto.get("promotor") or "[●CLIENTE]"
     empl = proyecto.get("emplazamiento") or "[●EMPLAZAMIENTO]"
+
+    def etiquetado(etiqueta, valor, negrita):
+        return CellRichText(
+            TextBlock(InlineFont(rFont=FUENTE, sz=8, color=C_GRIS), f"{etiqueta.upper()}   "),
+            TextBlock(InlineFont(rFont=FUENTE, sz=9, b=negrita, color=color_texto(valor, C_CAP if negrita else C_GRIS)), valor))
+
     for fila, txt, fuente, vert in ((3, tit, f(bold=True, size=11, color=color_texto(tit)), "bottom"),
-                                    (4, empl, f(size=9, color=color_texto(empl, C_GRIS)), "center")):
+                                    (4, etiquetado(t["cliente"], cliente, True), None, "center"),
+                                    (5, etiquetado(t["emplazamiento"], empl, False), None, "center")):
         for col in range(1, n + 1):
             ws.cell(row=fila, column=col).fill = relleno(C_PART)
         ws.merge_cells(start_row=fila, start_column=1, end_row=fila, end_column=n)
         c = ws.cell(row=fila, column=1, value=txt)
-        c.font = fuente
+        if fuente:
+            c.font = fuente
         c.alignment = Alignment(vertical=vert, indent=1, shrink_to_fit=True)
     for col in range(1, n + 1):  # separación blanca entre la banda y la cabecera de columnas
-        ws.cell(row=4, column=col).border = Border(bottom=Side(style="thick", color=BLANCO))
+        ws.cell(row=5, column=col).border = Border(bottom=Side(style="thick", color=BLANCO))
     ws.sheet_properties.tabColor = C_CAP
     # Configuración de impresión
     ws.page_setup.paperSize = ws.PAPERSIZE_A4
@@ -552,12 +574,13 @@ def fila_capitulo(ws, fila, ncols, codigo, titulo, nivel):
 class Escritor:
     """Escribe el bloque de mediciones (y opcionalmente precios) recorriendo capítulos."""
 
-    def __init__(self, ws, t, con_precios: bool, ref_precio: dict | None = None):
+    def __init__(self, ws, t, con_precios: bool, ref_precio: dict | None = None, en_blanco: bool = False):
+        self.en_blanco = en_blanco              # precios a rellenar por el contratista
         self.ref_precio = ref_precio or {}      # código partida → "'Hoja'!F12" (descompuesto)
         self.ws = ws
         self.t = t
         self.con_precios = con_precios
-        self.fila = 6
+        self.fila = F_DAT
         self.ncols = 11 if con_precios else 9
         self.ref_cantidad: dict[str, str] = {}   # código partida → celda de cantidad
         self.ref_importe: dict[str, str] = {}
@@ -674,6 +697,9 @@ class Escritor:
             pc.number_format = FMT_EUR
             if p["codigo"] in self.ref_precio:
                 pass
+            elif self.en_blanco:
+                pc.fill = relleno(BLANCO)
+                pc.border = B_CAJA
             elif precio is None:
                 pc.fill = relleno(C_AMAR)
                 pc.comment = Comment("[●PRECIO] Sin precio en la documentación de partida.", "ATRIO")
@@ -689,12 +715,13 @@ class Escritor:
 class EscritorPresupuestoITEC:
     """Hoja «Pressupost» al modo TCQ: Núm | Codi | Ut | Descripció | Preu | Amidament | Import."""
 
-    def __init__(self, ws, t, hoja_med: str, ref_cantidad: dict, ref_precio: dict | None = None):
+    def __init__(self, ws, t, hoja_med: str, ref_cantidad: dict, ref_precio: dict | None = None, en_blanco: bool = False):
+        self.en_blanco = en_blanco
         self.ref_precio = ref_precio or {}
         self.ws, self.t = ws, t
         self.hoja_med = hoja_med
         self.ref_cantidad = ref_cantidad
-        self.fila = 6
+        self.fila = F_DAT
         self.ncols = 7
         self.ref_cap: dict[str, str] = {}
         self.ref_importe: dict[str, str] = {}
@@ -749,6 +776,8 @@ class EscritorPresupuestoITEC:
         pc.number_format = FMT_EUR
         if p["codigo"] in self.ref_precio:
             pass
+        elif self.en_blanco:
+            pc.border = B_CAJA
         elif precio is None:
             pc.fill = relleno(C_AMAR)
             pc.comment = Comment("[●PREU] Sense preu a la documentació de partida.", "ATRIO")
@@ -816,7 +845,7 @@ def calcular(datos: dict) -> dict:
 # ---------------------------------------------------------------------------
 # Hojas auxiliares
 # ---------------------------------------------------------------------------
-def hoja_datos(wb, datos, t, despacho, estilo, idioma, con_precios=True):
+def hoja_datos(wb, datos, t, despacho, estilo, idioma, con_precios=True, en_blanco=False):
     ws = wb.active
     ws.title = t["h_datos"]
     proyecto = datos.get("proyecto", {})
@@ -836,10 +865,10 @@ def hoja_datos(wb, datos, t, despacho, estilo, idioma, con_precios=True):
         (t["fase"], proyecto.get("fase") or "[●FASE]"),
         (t["fecha"], proyecto.get("fecha") or "[●FECHA]"),
         (t["autor"], autor or "[●AUTOR]"),
-        (t["fuente_precios"], proyecto.get("base_precios") or "[●BASE DE PRECIOS]"),
+        (t["fuente_precios"], t["base_blanco"] if en_blanco else proyecto.get("base_precios") or "[●BASE DE PRECIOS]"),
         (t["moneda"], "EUR (€)"),
     ]
-    r = 5
+    r = F_CAB
     for k, v in filas:
         e = ws.cell(row=r, column=1, value=k)
         e.font = f(bold=True, color=C_GRIS)
@@ -860,7 +889,8 @@ def hoja_datos(wb, datos, t, despacho, estilo, idioma, con_precios=True):
     r += 1
     muestras = [("123,45", AZUL, None, t["ley_azul"]), ("Σ 456,78", NEGRO, None, t["ley_negro"]),
                 ("→ 456,78", VERDE, None, t["ley_verde"]), ("", NEGRO, C_AMAR, t["ley_amarillo"]),
-                ("[●DATO]", ROJO, None, t["ley_rojo"]), ("", NEGRO, None, t["ley_filas"]),
+                ("[●DATO]", ROJO, None, t["ley_rojo"])] + ([("□", NEGRO, None, t["ley_oferta"])] if en_blanco else []) + [
+                ("", NEGRO, None, t["ley_filas"]),
                 ("", NEGRO, None, t["ley_deduc"]), ("", NEGRO, None, t["ley_ejemplo"])]
     for muestra, col, fill, texto in muestras:
         m = ws.cell(row=r, column=1, value=muestra or None)
@@ -876,13 +906,13 @@ def hoja_datos(wb, datos, t, despacho, estilo, idioma, con_precios=True):
         r += 1
 
 
-def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idioma, control):
+def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idioma, control, en_blanco=False):
     ws = wb.create_sheet(t["h_res"])
     proyecto = datos.get("proyecto", {})
     par = datos.get("parametros", {})
     preparar_hoja(ws, [10, 62, 18, 10], t["tit_res"], proyecto, t, despacho)
-    cabecera_columnas(ws, 5, [t["capitulo"], t["resumen"], t["importe"], t["pct"]], 3)
-    r = 6
+    cabecera_columnas(ws, F_CAB, [t["capitulo"], t["resumen"], t["importe"], t["pct"]], 3)
+    r = F_DAT
     primera = r
     n_cap = len(datos["capitulos"])
     fila_pem = primera + n_cap + 1
@@ -891,9 +921,11 @@ def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idi
             ws.cell(row=r, column=col).border = B_PELO
             if (r - primera) % 2 == 0:
                 ws.cell(row=r, column=col).fill = relleno(C_CEBRA)
-        ws.row_dimensions[r].height = 16
+        ws.row_dimensions[r].height = max(16, alto_fila(cap["titulo"].upper(), 56) + 4)
         ws.cell(row=r, column=1, value=cap["codigo"]).font = f()
         ws.cell(row=r, column=2, value=cap["titulo"].upper()).font = f()
+        ws.cell(row=r, column=2).alignment = Alignment(wrap_text=True, vertical="center")
+        ws.cell(row=r, column=1).alignment = Alignment(vertical="center")
         c = ws.cell(row=r, column=3, value=f"='{hoja_pres}'!{ref_cap[cap['codigo']]}")
         c.font = f(color=VERDE)
         c.number_format = FMT_EUR
@@ -916,7 +948,7 @@ def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idi
     pc.number_format = FMT_PCT
     pem = f"C{r}"
     r += 2
-    incluir = par.get("incluir_gg_bi", True)
+    incluir = par.get("incluir_gg_bi", not en_blanco)   # oferta de contratista: PEM + IVA salvo indicación
     filas_suma = [pem]
     if incluir:
         for clave, valor in (("gg", par.get("gastos_generales", 0.13)), ("bi", par.get("beneficio_industrial", 0.06))):
@@ -960,7 +992,7 @@ def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idi
     total = f"C{r}"
     r += 2
     # Importe en letra (texto generado) + control de vigencia
-    for etiqueta, ref, valor in ((t["asciende_pem"], pem, control["pem"]), (t["asciende_total"], total, control["total"])):
+    for etiqueta, ref, valor in () if en_blanco else ((t["asciende_pem"], pem, control["pem"]), (t["asciende_total"], total, control["total"])):
         texto = f"{etiqueta} {importe_en_letra(valor, idioma)}."
         c = ws.cell(row=r, column=1, value=texto)
         ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=4)
@@ -977,6 +1009,17 @@ def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idi
     s = ws.cell(row=r, column=3, value=f"=SUMPRODUCT((LEN({rng_ud})>0)*(LEN({rng_pr})=0))")
     s.font = f(italic=True, size=8, color="808080")
     r += 3
+    if en_blanco:   # datos y firma del contratista que oferta, a cumplimentar
+        for etiqueta in (t["contratista"], t["nif"], t["fecha_firma"]):
+            ws.cell(row=r, column=1, value=etiqueta).font = f(bold=True, color=C_GRIS)
+            ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=2)
+            ws.merge_cells(start_row=r, start_column=3, end_row=r, end_column=4)
+            for col in range(1, 5):
+                ws.cell(row=r, column=col).border = B_PELO
+            ws.cell(row=r, column=1).alignment = Alignment(vertical="center", indent=1)
+            ws.row_dimensions[r].height = 60 if etiqueta == t["fecha_firma"] else 22
+            r += 1
+        return ws
     firmante = despacho.get("firmante", {})
     fecha = proyecto.get("fecha") or "[●FECHA]"
     lf = ws.cell(row=r, column=2, value=f"{t['firma_lugar']}, {fecha}")
@@ -996,7 +1039,7 @@ def hoja_fuentes(wb, datos, t, despacho, hoja_med, ref_cantidad, sin_precio, con
     ws = wb.create_sheet(t["h_fuentes"])
     proyecto = datos.get("proyecto", {})
     preparar_hoja(ws, [13, 6, 40, 11, 34, 30, 40, 11], t["tit_fuentes"], proyecto, t, despacho, horizontal=True)
-    r = 5
+    r = F_CAB
     for clave, lista in ((t["criterios"], datos.get("criterios_medicion", [])), (t["supuestos"], datos.get("supuestos", []))):
         if not lista:
             continue
@@ -1080,9 +1123,9 @@ def hoja_justificacion(wb, datos, t, despacho) -> dict:
     ws = wb.create_sheet(t["h_just"])
     nombre = t["h_just"]
     preparar_hoja(ws, [13, 6, 56, 11, 11, 13], t["tit_just"], datos.get("proyecto", {}), t, despacho)
-    cabecera_columnas(ws, 5, [t["codigo"], t["ud"], t["descripcion"], t["rend"], t["precio"], t["importe"]], 4)
+    cabecera_columnas(ws, F_CAB, [t["codigo"], t["ud"], t["descripcion"], t["rend"], t["precio"], t["importe"]], 4)
     refs = {}
-    r = 6
+    r = F_DAT
     for p in partidas:
         for col in range(1, 7):
             ws.cell(row=r, column=col).fill = relleno(C_PART)
@@ -1149,12 +1192,27 @@ def hoja_justificacion(wb, datos, t, despacho) -> dict:
 # Generación principal
 # ---------------------------------------------------------------------------
 def generar(datos: dict, salida: Path, estilo: str = "cype", idioma: str = "es", con_precios: bool | None = None,
-            base: Path | None = None, exportar_bc3: bool = False) -> dict:
+            base: Path | None = None, exportar_bc3: bool = False, precios_en_blanco: bool | None = None) -> dict:
     avisos = []
     if base:
         from bc3 import Base, completar_desde_base
         avisos = completar_desde_base(datos, Base(base))
     validar(datos)
+    if precios_en_blanco is None:
+        precios_en_blanco = bool(datos.get("parametros", {}).get("precios_en_blanco", False)) and con_precios is not False
+    en_blanco = precios_en_blanco
+    if en_blanco:   # casillas de precio vacías para que el contratista oferte; importes y totales con fórmula
+        datos = copy.deepcopy(datos)
+        con_precios = True
+
+        def vaciar(cap):
+            for sub in cap.get("subcapitulos", []):
+                vaciar(sub)
+            for p in cap.get("partidas", []):
+                for k in ("precio", "descompuesto", "fuente_precio", "precio_base"):
+                    p.pop(k, None)
+        for cap in datos["capitulos"]:
+            vaciar(cap)
     if con_precios is None:
         con_precios = datos.get("parametros", {}).get("con_precios", True)
     t = TXT[idioma]
@@ -1162,7 +1220,7 @@ def generar(datos: dict, salida: Path, estilo: str = "cype", idioma: str = "es",
     proyecto = datos.get("proyecto", {})
     control = calcular(datos)
     wb = Workbook()
-    hoja_datos(wb, datos, t, despacho, estilo, idioma, con_precios)
+    hoja_datos(wb, datos, t, despacho, estilo, idioma, con_precios, en_blanco)
     ref_precio = hoja_justificacion(wb, datos, t, despacho) if con_precios else {}
 
     anchos_med = [12, 6, 48, 8, 9, 9, 9, 11, 11]
@@ -1170,19 +1228,19 @@ def generar(datos: dict, salida: Path, estilo: str = "cype", idioma: str = "es",
         nombre_med = t["h_med_pres"]
         ws = wb.create_sheet(nombre_med)
         preparar_hoja(ws, anchos_med + [11, 14], t["tit_med_pres"], proyecto, t, despacho, horizontal=True)
-        cabecera_columnas(ws, 5, [t["codigo"], t["ud"], t["resumen"], t["uds"], t["largo"], t["ancho"], t["alto"],
+        cabecera_columnas(ws, F_CAB, [t["codigo"], t["ud"], t["resumen"], t["uds"], t["largo"], t["ancho"], t["alto"],
                                   t["parcial"], t["cantidad"], t["precio"], t["importe"]], 4)
-        esc = Escritor(ws, t, con_precios=True, ref_precio=ref_precio)
+        esc = Escritor(ws, t, con_precios=True, ref_precio=ref_precio, en_blanco=en_blanco)
         for cap in datos["capitulos"]:
             esc.capitulo(cap)
         hoja_pres, ref_cap = nombre_med, esc.ref_cap
         # en CYPE el precio está en la fila de total de la partida, la única con Cantidad (col. I)
-        rng = (f"'{nombre_med}'!$I$6:$I${esc.fila}", f"'{nombre_med}'!$J$6:$J${esc.fila}")
+        rng = (f"'{nombre_med}'!$I${F_DAT}:$I${esc.fila}", f"'{nombre_med}'!$J${F_DAT}:$J${esc.fila}")
     else:
         nombre_med = t["h_med"]
         ws = wb.create_sheet(nombre_med)
         preparar_hoja(ws, anchos_med, t["tit_med"], proyecto, t, despacho, horizontal=False)
-        cabecera_columnas(ws, 5, [t["codigo"], t["ud"], t["resumen"], t["uds"], t["largo"], t["ancho"], t["alto"],
+        cabecera_columnas(ws, F_CAB, [t["codigo"], t["ud"], t["resumen"], t["uds"], t["largo"], t["ancho"], t["alto"],
                                   t["parcial"], t["cantidad"]], 4)
         esc = Escritor(ws, t, con_precios=False)
         for cap in datos["capitulos"]:
@@ -1192,16 +1250,16 @@ def generar(datos: dict, salida: Path, estilo: str = "cype", idioma: str = "es",
             hoja_pres = t["h_pres"]
             wp = wb.create_sheet(hoja_pres)
             preparar_hoja(wp, [6, 13, 6, 58, 11, 11, 14], t["tit_pres"], proyecto, t, despacho)
-            cabecera_columnas(wp, 5, [t["num"], t["codigo"], t["ud"], t["descripcion"], t["precio"], t["cantidad"], t["importe"]], 5)
-            ep = EscritorPresupuestoITEC(wp, t, nombre_med, esc.ref_cantidad, ref_precio)
+            cabecera_columnas(wp, F_CAB, [t["num"], t["codigo"], t["ud"], t["descripcion"], t["precio"], t["cantidad"], t["importe"]], 5)
+            ep = EscritorPresupuestoITEC(wp, t, nombre_med, esc.ref_cantidad, ref_precio, en_blanco)
             for cap in datos["capitulos"]:
                 ep.capitulo(cap)
             ref_cap = ep.ref_cap
-            rng = (f"'{hoja_pres}'!$C$6:$C${ep.fila}", f"'{hoja_pres}'!$E$6:$E${ep.fila}")
+            rng = (f"'{hoja_pres}'!$C${F_DAT}:$C${ep.fila}", f"'{hoja_pres}'!$E${F_DAT}:$E${ep.fila}")
 
     if con_precios:
-        hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, rng, idioma, control)
-    hoja_fuentes(wb, datos, t, despacho, nombre_med, esc.ref_cantidad, control["sin_precio"], con_precios)
+        hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, rng, idioma, control, en_blanco)
+    hoja_fuentes(wb, datos, t, despacho, nombre_med, esc.ref_cantidad, [] if en_blanco else control["sin_precio"], con_precios)
 
     if ref_precio:  # la justificación de precios, al final (tras el resumen y las fuentes)
         wj = wb[t["h_just"]]
@@ -1211,9 +1269,18 @@ def generar(datos: dict, salida: Path, estilo: str = "cype", idioma: str = "es",
     wb.properties.title = proyecto.get("titulo", "")
     wb.active = 1
     salida.parent.mkdir(parents=True, exist_ok=True)
+    if en_blanco:   # importes y totales en blanco (no «0,00 €») hasta que el contratista introduzca precios
+        for hoja in wb.worksheets:
+            for fila in hoja.iter_rows():
+                for c in fila:
+                    if c.number_format == FMT_EUR:
+                        c.number_format = FMT_EUR + ';-' + FMT_EUR + ';""'
+                    elif c.number_format == FMT_PCT and str(c.value).startswith("="):
+                        c.number_format = FMT_PCT + ';-' + FMT_PCT + ';""'
     wb.save(salida)
     control["salida"] = str(salida)
     control["con_precios"] = con_precios
+    control["precios_en_blanco"] = en_blanco
     control["avisos"] = avisos
     if exportar_bc3:
         from bc3 import exportar
@@ -1237,8 +1304,13 @@ def informe_texto(c: dict) -> str:
     for p in c["partidas"]:
         pr = "SIN PRECIO" if p["precio"] is None else eur(p["precio"])
         cant = eur(p["cantidad"])[:-2]
-        lineas.append(f"  {p['codigo']:<14} {cant:>12} {p['ud']:<4} × {pr:>14} = {eur(p['importe']):>14}")
-    if c["con_precios"]:
+        if c.get("precios_en_blanco"):
+            lineas.append(f"  {p['codigo']:<14} {cant:>12} {p['ud']:<4}")
+        else:
+            lineas.append(f"  {p['codigo']:<14} {cant:>12} {p['ud']:<4} × {pr:>14} = {eur(p['importe']):>14}")
+    if c.get("precios_en_blanco"):
+        lineas += ["", "Precios en blanco: casillas de precio vacías a cumplimentar por el contratista."]
+    elif c["con_precios"]:
         lineas += ["", "Capítulos:"]
         lineas += [f"  {k['codigo']:<6} {k['titulo'][:50]:<50} {eur(k['importe']):>16}" for k in c["capitulos"]]
         lineas += ["", f"  PEM            {eur(c['pem']):>16}", f"  GG             {eur(c['gg']):>16}",
@@ -1262,6 +1334,8 @@ def main(argv=None) -> int:
     ap.add_argument("--estilo", choices=["cype", "itec"], help="Formato de listado (por defecto: parametros.estilo o cype)")
     ap.add_argument("--idioma", choices=["es", "ca"], help="Idioma (por defecto: parametros.idioma o es)")
     ap.add_argument("--sin-precios", action="store_true", help="Solo mediciones, sin precios ni resumen económico")
+    ap.add_argument("--precios-en-blanco", action="store_true",
+                    help="Con columnas de precio e importe, PEM, IVA y total, pero precios vacíos para que los rellene el contratista")
     ap.add_argument("--base", type=Path, help="Base de precios .bc3 (CYPE / BEDEC) para las partidas con ref_base")
     ap.add_argument("--bc3", action="store_true", help="Exportar también .bc3 (FIEBDC-3) para Arquímedes / TCQ")
     ap.add_argument("--json", action="store_true", help="Informe de control en JSON")
@@ -1277,7 +1351,8 @@ def main(argv=None) -> int:
     salida = a.salida or a.entrada.with_suffix(".xlsx")
     try:
         ctrl = generar(datos, salida, estilo, idioma, False if a.sin_precios else None,
-                       base=a.base or (RAIZ / par["base_bc3"] if par.get("base_bc3") else None), exportar_bc3=a.bc3)
+                       base=a.base or (RAIZ / par["base_bc3"] if par.get("base_bc3") else None), exportar_bc3=a.bc3,
+                       precios_en_blanco=True if a.precios_en_blanco else None)
     except ErrorDatos as e:
         print(f"ERROR en los datos: {e}", file=sys.stderr)
         return 1
