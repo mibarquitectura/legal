@@ -87,8 +87,12 @@ def descargar(url: str, refrescar: bool = False) -> str:
     with urllib.request.urlopen(req, timeout=30) as r:
         bruto = r.read()
     _ultima_peticion = time.time()
+    pagina = bruto.decode("utf-8", "cp1252fb")
+    if "Verificación de seguridad</title>" in pagina:
+        # calculaprecio.asp y otras URL dinámicas exigen captcha: no se cachea ni se interpreta.
+        raise OSError(f"la web pide verificación de seguridad (captcha) para {url}; use la URL .html de la variante")
     f.write_bytes(bruto)
-    return bruto.decode("utf-8", "cp1252fb")
+    return pagina
 
 
 # ---------------------------------------------------------------------------
@@ -172,16 +176,18 @@ def opciones(pagina: str) -> list[dict]:
     return res
 
 
-def ficha(url: str, ci: float | None = None, refrescar: bool = False) -> dict:
+def ficha(url: str, ci: float | None = None, refrescar: bool = False, codigo_esperado: str | None = None) -> dict:
     url = normalizar_url(url)
     pagina = descargar(url, refrescar)
     m = RE_CODIGO_URL.search(url)
     lineas = lineas_texto(pagina)
     if m:
         codigo = m.group(1)
-    elif re.search(r"(_\d+){2,}\.html$", url):
-        # Variantes (…_0_1_0_0.html): el código no figura en la URL, sí en la cabecera de la ficha.
-        cand = [l for i, l in enumerate(lineas) if RE_CODIGO.match(l) and "Precio" in lineas[i + 1:i + 12]]
+    elif codigo_esperado or re.search(r"(_\d+){2,}\.html$", url):
+        # Variantes (…_0_1_0_0.html) y variante por defecto (URL del grupo, con el código indicado):
+        # el código no figura en la URL, sí en la cabecera de la ficha.
+        cand = [l for i, l in enumerate(lineas) if RE_CODIGO.match(l) and "Precio" in lineas[i + 1:i + 12]
+                and (not codigo_esperado or l == codigo_esperado.split("-")[0])]
         if not cand:
             raise ErrorFicha(f"la URL no es la de una partida (código XXX000 en el nombre ni en la ficha): {url}")
         codigo = cand[0]
@@ -302,7 +308,7 @@ def completar(ruta: Path, ci: float | None = None) -> list[str]:
             if not p.get("url_generador"):
                 continue
             try:
-                f = ficha(p["url_generador"], ci)
+                f = ficha(p["url_generador"], ci, codigo_esperado=p.get("codigo"))
             except Exception as e:  # noqa: BLE001
                 avisos.append(f"{p.get('codigo')}: {e}")
                 p["notas"] = (p.get("notas", "") + f" [VERIFICAR] no se pudo leer {p['url_generador']}").strip()
@@ -337,6 +343,7 @@ def main(argv=None) -> int:
     b.add_argument("--max-paginas", type=int, default=150)
     f = sp.add_parser("ficha"); f.add_argument("url"); f.add_argument("--ci", type=float)
     f.add_argument("--json", action="store_true"); f.add_argument("--refrescar", action="store_true")
+    f.add_argument("--codigo", help="código esperado cuando la URL es la del grupo (variante por defecto)")
     o = sp.add_parser("opciones"); o.add_argument("url")
     c = sp.add_parser("completar"); c.add_argument("mediciones", type=Path); c.add_argument("--ci", type=float)
     a = ap.parse_args(argv)
@@ -352,7 +359,7 @@ def main(argv=None) -> int:
             if not res:
                 print("Sin resultados.")
         elif a.cmd == "ficha":
-            p = ficha(a.url, a.ci, a.refrescar)
+            p = ficha(a.url, a.ci, a.refrescar, a.codigo)
             if a.json:
                 print(json.dumps(p, ensure_ascii=False, indent=2))
             else:
