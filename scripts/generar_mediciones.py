@@ -43,6 +43,9 @@ from pathlib import Path
 from openpyxl import Workbook
 from openpyxl.comments import Comment
 from openpyxl.drawing.image import Image as XLImage
+from openpyxl.drawing.spreadsheet_drawing import AnchorMarker, OneCellAnchor
+from openpyxl.drawing.xdr import XDRPositiveSize2D
+from openpyxl.utils.units import pixels_to_EMU
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
@@ -148,12 +151,12 @@ TXT = {
 FUENTE = "Arial"
 AZUL, NEGRO, VERDE, ROJO, BLANCO = "1F4E9E", "1F1F1F", "2E7D32", "C62828", "FFFFFF"
 C_CAP = "1F1F1F"       # franja de capítulo (tinta del logotipo)
-C_SUB = "D9D2C5"       # franja de subcapítulo (piedra)
-C_PART = "EFEAE2"      # franja de partida (arena)
-C_CAB = "4A4640"       # cabecera de columnas (grafito cálido)
-C_CEBRA = "FAF8F4"     # franja alterna de líneas de medición
-C_TOT = "F3EFE8"       # franja de total de partida
-C_ACENTO = "B89B6A"    # filete de acento (latón)
+C_SUB = "D9D9D9"       # franja de subcapítulo (gris medio)
+C_PART = "EDEDED"      # franja de partida (gris claro)
+C_CAB = "404040"       # cabecera de columnas (grafito)
+C_CEBRA = "F7F7F7"     # franja alterna de líneas de medición
+C_TOT = "F2F2F2"       # franja de total de partida
+C_ACENTO = "7F7F7F"    # filete de acento (gris neutro)
 C_GRIS = "595959"      # texto secundario
 C_OK_F, C_OK_T = "E3EFDD", "2E5E2A"          # estado OK
 C_PEND_F, C_PEND_T = "FBE7C2", "8A5200"      # estado PENDIENTE
@@ -163,8 +166,8 @@ FMT_NUM = "#,##0.00"
 FMT_EUR = '#,##0.00 "€"'
 FMT_PCT = "0.00%"
 
-fino = Side(style="thin", color="8C8478")
-pelo = Side(style="hair", color="B8B0A2")
+fino = Side(style="thin", color="808080")
+pelo = Side(style="hair", color="BFBFBF")
 acento = Side(style="medium", color=C_ACENTO)
 B_PELO = Border(bottom=pelo)
 B_TOT = Border(top=fino, bottom=fino)
@@ -455,32 +458,47 @@ def preparar_hoja(ws, anchos: list[float], titulo_doc: str, proyecto: dict, t: d
         ws.column_dimensions[get_column_letter(i)].width = w
     ultima = get_column_letter(len(anchos))
     razon = despacho.get("despacho", {}).get("razon_social", "ATRIO PROJECT, S.L.")
+    n = len(anchos)
+    # Filas 1-2: membrete (logotipo a la izquierda; documento y referencia a la derecha),
+    # cerrado por un filete grueso. Filas 3-4: banda gris con obra y emplazamiento.
+    for fila, alto in ((1, 30), (2, 16), (3, 22), (4, 18)):
+        ws.row_dimensions[fila].height = alto
     logo = ruta_logo(despacho)
     if logo:
         img = XLImage(str(logo))
-        alto_px = 30
-        img.width = int(img.width * alto_px / img.height)
-        img.height = alto_px
-        ws.add_image(img, "A1")
+        alto_px = 36
+        ancho_px = int(img.width * alto_px / img.height)
+        img.width, img.height = ancho_px, alto_px
+        img.anchor = OneCellAnchor(_from=AnchorMarker(col=0, colOff=pixels_to_EMU(6), row=0, rowOff=pixels_to_EMU(12)),
+                                   ext=XDRPositiveSize2D(pixels_to_EMU(ancho_px), pixels_to_EMU(alto_px)))
+        ws.add_image(img)
     else:
         ws["A1"] = razon
-        ws["A1"].font = f(bold=True, size=10, color=C_CAP)
-    ws[f"{ultima}1"] = titulo_doc
-    ws[f"{ultima}1"].font = f(bold=True, size=14, color=C_CAP)
-    ws[f"{ultima}1"].alignment = Alignment(horizontal="right", vertical="center")
-    ws.row_dimensions[1].height = 30
-    ws.row_dimensions[2].height = 18
-    ws.row_dimensions[3].height = 16
-    ws.row_dimensions[4].height = 6
+        ws["A1"].font = f(bold=True, size=14, color=C_CAP)
+        ws["A1"].alignment = Alignment(vertical="bottom", indent=1)
+    c = ws[f"{ultima}1"]
+    c.value = titulo_doc
+    c.font = f(bold=True, size=17, color=C_CAP)
+    c.alignment = Alignment(horizontal="right", vertical="bottom")
+    ref = proyecto.get("ref_atrio")
+    c = ws[f"{ultima}2"]
+    c.value = f"{t.get('ref', 'Ref.')} {ref}" if ref else None
+    c.font = f(size=9, color=C_GRIS)
+    c.alignment = Alignment(horizontal="right", vertical="top")
+    for col in range(1, n + 1):
+        ws.cell(row=2, column=col).border = Border(bottom=Side(style="thick", color=C_CAP))
     tit = proyecto.get("titulo") or "[●TÍTULO DEL PROYECTO]"
-    ws["A2"] = tit
-    ws["A2"].font = f(bold=True, size=10, color=color_texto(tit))
-    ws["A2"].alignment = Alignment(vertical="bottom")
     empl = proyecto.get("emplazamiento") or "[●EMPLAZAMIENTO]"
-    ws["A3"] = empl
-    ws["A3"].font = f(size=9, color=color_texto(empl, C_GRIS))
-    for col in range(1, len(anchos) + 1):
-        ws.cell(row=3, column=col).border = B_ACENTO
+    for fila, txt, fuente, vert in ((3, tit, f(bold=True, size=11, color=color_texto(tit)), "bottom"),
+                                    (4, empl, f(size=9, color=color_texto(empl, C_GRIS)), "center")):
+        for col in range(1, n + 1):
+            ws.cell(row=fila, column=col).fill = relleno(C_PART)
+        ws.merge_cells(start_row=fila, start_column=1, end_row=fila, end_column=n)
+        c = ws.cell(row=fila, column=1, value=txt)
+        c.font = fuente
+        c.alignment = Alignment(vertical=vert, indent=1, shrink_to_fit=True)
+    for col in range(1, n + 1):  # separación blanca entre la banda y la cabecera de columnas
+        ws.cell(row=4, column=col).border = Border(bottom=Side(style="thick", color=BLANCO))
     ws.sheet_properties.tabColor = C_CAP
     # Configuración de impresión
     ws.page_setup.paperSize = ws.PAPERSIZE_A4
@@ -798,11 +816,12 @@ def calcular(datos: dict) -> dict:
 # ---------------------------------------------------------------------------
 # Hojas auxiliares
 # ---------------------------------------------------------------------------
-def hoja_datos(wb, datos, t, despacho, estilo, idioma):
+def hoja_datos(wb, datos, t, despacho, estilo, idioma, con_precios=True):
     ws = wb.active
     ws.title = t["h_datos"]
     proyecto = datos.get("proyecto", {})
-    preparar_hoja(ws, [28, 90], t["tit_med_pres"] if estilo == "cype" else t["tit_pres"], proyecto, t, despacho)
+    titulo = t["tit_med"] if not con_precios else t["tit_med_pres"] if estilo == "cype" else t["tit_pres"]
+    preparar_hoja(ws, [28, 90], titulo, proyecto, t, despacho)
     firmante = despacho.get("firmante", {})
     autor = proyecto.get("autor") or ", ".join(x for x in [
         firmante.get("nombre_completo"),
@@ -1143,7 +1162,7 @@ def generar(datos: dict, salida: Path, estilo: str = "cype", idioma: str = "es",
     proyecto = datos.get("proyecto", {})
     control = calcular(datos)
     wb = Workbook()
-    hoja_datos(wb, datos, t, despacho, estilo, idioma)
+    hoja_datos(wb, datos, t, despacho, estilo, idioma, con_precios)
     ref_precio = hoja_justificacion(wb, datos, t, despacho) if con_precios else {}
 
     anchos_med = [12, 6, 48, 8, 9, 9, 9, 11, 11]
