@@ -1,0 +1,17 @@
+---
+description: Mediciones (y presupuesto) de obra en Excel editable, formato CYPE o ITEC
+argument-hint: <REF> [cype|itec] [es|ca] [sin-precios] [base=<ruta.bc3>]
+---
+
+Delega en el subagente `mediciones` (`.claude/agents/mediciones.md`) la elaboración de las
+mediciones del expediente con estos argumentos: $ARGUMENTS
+
+- Documentación de partida: `expedientes/<REF>/entrada/` (planos, memorias, datos escritos,
+  bases .bc3). Si el usuario ha dado los datos en la conversación, pásaselos al subagente
+  literalmente.
+- Estilo por defecto: `cype` en castellano; `itec` implica catalán salvo indicación.
+- Salida: `expedientes/<REF>/mediciones/mediciones.json` y
+  `expedientes/<REF>/salida/<REF>_mediciones.xlsx` (y `.bc3` si se pide).
+
+Al terminar, resume al usuario: alcance medido, totales por capítulo, hipótesis y datos
+pendientes, partidas sin precio y ruta de los ficheros.

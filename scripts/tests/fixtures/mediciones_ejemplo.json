@@ -1,0 +1,125 @@
+{
+  "proyecto": {
+    "titulo": "Reforma interior de local para actividad de oficinas (EJEMPLO DE PRUEBA)",
+    "emplazamiento": "C/ Exemple 1, bajos, 08000 Barcelona (ficticio)",
+    "promotor": "[●PROMOTOR]",
+    "ref_atrio": "_EJEMPLO",
+    "fase": "Mediciones y presupuesto — proyecto de ejecución",
+    "fecha": "[●FECHA]",
+    "base_precios": "Precios ilustrativos del fixture de test — NO usar en proyectos reales"
+  },
+  "parametros": {
+    "estilo": "cype",
+    "idioma": "es",
+    "con_precios": true,
+    "gastos_generales": 0.13,
+    "beneficio_industrial": 0.06,
+    "iva": 0.21
+  },
+  "criterios_medicion": [
+    "Particiones y revestimientos verticales: superficie medida según documentación gráfica, a cinta corrida, deduciendo los huecos indicados en cada línea [VERIFICAR umbral de deducción según la base de precios adoptada].",
+    "Demoliciones: superficie o volumen realmente demolido medido según documentación gráfica."
+  ],
+  "supuestos": [
+    "Altura libre de planta 2,60 m tomada de la sección A-A del plano A-04 [VERIFICAR en visita].",
+    "Escala de los planos verificada con las cotas acotadas (1:50)."
+  ],
+  "capitulos": [
+    {
+      "codigo": "01",
+      "titulo": "Demoliciones y trabajos previos",
+      "subcapitulos": [
+        {
+          "codigo": "01.01",
+          "titulo": "Particiones",
+          "partidas": [
+            {
+              "codigo": "01.01.001",
+              "ud": "m²",
+              "resumen": "Demolición de partición interior de fábrica de ladrillo hueco sencillo.",
+              "descripcion": "Demolición de partición interior de fábrica revestida, formada por ladrillo hueco sencillo de 4/5 cm de espesor, con medios manuales, sin afectar a la estabilidad de los elementos constructivos contiguos, y carga manual sobre camión o contenedor. Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor.",
+              "fuente": "Plano A-03 Estado actual (cotas); Memoria ap. 3.2",
+              "criterio": "Superficie medida a cinta corrida deduciendo huecos.",
+              "precio": 9.85,
+              "fuente_precio": "Precio ilustrativo del fixture",
+              "lineas": [
+                {"comentario": "Tabique despacho 1", "uds": 1, "largo": 3.45, "alto": 2.60},
+                {"comentario": "Tabique despacho 2", "uds": 1, "largo": 4.10, "alto": 2.60},
+                {"comentario": "A deducir puerta P1", "uds": -1, "largo": 0.82, "alto": 2.03}
+              ]
+            }
+          ]
+        }
+      ],
+      "partidas": [
+        {
+          "codigo": "01.002",
+          "ud": "Ud",
+          "resumen": "Desmontaje de aparato sanitario existente con medios manuales.",
+          "fuente": "Plano A-03",
+          "precio": 18.40,
+          "lineas": [
+            {"comentario": "Inodoro y lavabo aseo", "uds": 2}
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "02",
+      "titulo": "Particiones y revestimientos",
+      "partidas": [
+        {
+          "codigo": "02.001",
+          "ud": "m²",
+          "resumen": "Tabique sencillo de placas de yeso laminado (15+48+15) sobre banda acústica.",
+          "descripcion": "Tabique sencillo (15+48+15)/600 (48) LM, de 78 mm de espesor total, con nivel de calidad del acabado Q2, formado por una estructura simple de perfiles de chapa de acero galvanizado de 48 mm de anchura, a base de montantes y canales, con disposición normal \"N\" de los montantes; aislamiento acústico mediante panel de lana mineral en el alma; a cada lado una placa de 15 mm de espesor; listo para pintar. Incluso banda acústica, tornillería, pasta y cinta para el tratamiento de juntas. Incluye: Replanteo. Colocación de banda acústica. Colocación de montantes y aislamiento. Colocación de placas. Tratamiento de juntas.",
+          "fuente": "Plano A-05 Distribución propuesta",
+          "criterio": "Superficie medida según documentación gráfica, deduciendo huecos.",
+          "notas": "Altura hasta forjado; confirmar si se remata bajo falso techo [VERIFICAR].",
+          "descompuesto": {
+            "lineas": [
+              {"codigo": "MT-01", "ud": "m²", "tipo": "material", "descripcion": "Placa de yeso laminado 15 mm (ilustrativo)", "rendimiento": 2.100, "precio": 5.20},
+              {"codigo": "MT-02", "ud": "m", "tipo": "material", "descripcion": "Montante y canal 48 mm (ilustrativo)", "rendimiento": 2.800, "precio": 1.35},
+              {"codigo": "MT-03", "ud": "m²", "tipo": "material", "descripcion": "Panel de lana mineral 40 mm (ilustrativo)", "rendimiento": 1.050, "precio": 2.90},
+              {"codigo": "MO-01", "ud": "h", "tipo": "mano de obra", "descripcion": "Oficial 1ª montador de placa (ilustrativo)", "rendimiento": 0.420, "precio": 24.50},
+              {"codigo": "MO-02", "ud": "h", "tipo": "mano de obra", "descripcion": "Ayudante montador de placa (ilustrativo)", "rendimiento": 0.420, "precio": 22.10},
+              {"codigo": "%MA", "tipo": "%", "descripcion": "Medios auxiliares", "porcentaje": 0.02},
+              {"codigo": "%CI", "tipo": "%", "descripcion": "Costes indirectos", "porcentaje": 0.03}
+            ]
+          },
+          "lineas": [
+            {"comentario": "Eje B, despachos", "uds": 1, "largo": 6.20, "alto": 2.60},
+            {"comentario": "Eje 3, sala reuniones", "uds": 1, "largo": 3.85, "alto": 2.60},
+            {"comentario": "A deducir puertas P2 y P3", "uds": -2, "largo": 0.82, "alto": 2.03}
+          ]
+        },
+        {
+          "codigo": "02.002",
+          "ud": "m²",
+          "resumen": "Pintura plástica lisa mate sobre paramentos interiores de placa de yeso.",
+          "fuente": "Memoria ap. 4.5 acabados",
+          "lineas": [
+            {"comentario": "Ambas caras tabique 02.001 (vínculo a cantidad: actualizar si cambia)", "uds": 2, "largo": 10.05, "alto": 2.60},
+            {"comentario": "Pilar circular P-4 (desarrollo)", "expresion": "PI()*0.40*2.60"}
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "03",
+      "titulo": "Gestión de residuos",
+      "partidas": [
+        {
+          "codigo": "03.001",
+          "ud": "PA",
+          "resumen": "Partida alzada de gestión de residuos según estudio de gestión de residuos.",
+          "fuente": "Estudio de gestión de residuos [●PENDIENTE]",
+          "precio": 450.00,
+          "lineas": [
+            {"comentario": "Según estudio", "uds": 1}
+          ]
+        }
+      ]
+    }
+  ]
+}

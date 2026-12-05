@@ -1,0 +1,1187 @@
+#!/usr/bin/env python3
+"""
+generar_mediciones.py — Mediciones y presupuesto de obra: JSON estructurado → .xlsx editable.
+
+Uso:
+    python3 scripts/generar_mediciones.py <mediciones.json> [-o salida.xlsx]
+                                          [--estilo cype|itec] [--idioma es|ca]
+                                          [--sin-precios] [--base base.bc3] [--bc3] [--json]
+
+Formato del JSON de entrada: docs/FORMATO_MEDICIONES.md.
+
+Estilos:
+  cype  Hoja única «Presupuesto y mediciones» (código, ud, resumen, descripción, líneas de
+        medición Uds × Longitud × Anchura × Altura → Parcial, Cantidad, Precio, Importe),
+        al modo del listado de CYPE Arquímedes.
+  itec  Hojas separadas «Amidaments» (líneas de medición) y «Pressupost» (Núm, Codi, Ut,
+        Descripció, Preu, Amidament, Import), al modo de TCQ/ITEC. El amidament del
+        pressupost es un vínculo a la hoja de amidaments.
+
+El libro es totalmente editable: parciales, cantidades, importes, totales de capítulo,
+resumen, GG, BI e IVA son fórmulas de Excel. Celdas de entrada en azul; pendientes en
+amarillo; marcadores [●…] y [VERIFICAR] en rojo (convención del repositorio).
+
+Partidas de base: con --base <fichero.bc3> (Generador de Precios de CYPE, BEDEC de ITEC u
+otro banco en FIEBDC-3), las partidas con "ref_base" toman código, unidad, resumen, texto
+largo y descompuesto de la base (scripts/bc3.py). Con --bc3 se exporta además un .bc3 para
+importar en Arquímedes / TCQ.
+
+Salida por consola: resumen calculado en Python (mismo redondeo que las fórmulas) para
+cotejar con el Excel y para el informe del agente. Con --json, en JSON.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import math
+import re
+import sys
+from decimal import ROUND_HALF_UP, Decimal
+from pathlib import Path
+
+from openpyxl import Workbook
+from openpyxl.comments import Comment
+from openpyxl.drawing.image import Image as XLImage
+from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+from openpyxl.utils import get_column_letter
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+CONFIG = RAIZ / "config" / "despacho.json"
+
+# ---------------------------------------------------------------------------
+# Textos por idioma
+# ---------------------------------------------------------------------------
+TXT = {
+    "es": {
+        "h_datos": "Datos", "h_med_pres": "Presupuesto y mediciones", "h_med": "Mediciones",
+        "h_pres": "Presupuesto", "h_res": "Resumen", "h_fuentes": "Fuentes e hipótesis",
+        "tit_med_pres": "PRESUPUESTO Y MEDICIONES", "tit_med": "MEDICIONES",
+        "tit_pres": "PRESUPUESTO", "tit_res": "RESUMEN DE PRESUPUESTO",
+        "tit_fuentes": "FUENTES, CRITERIOS DE MEDICIÓN E HIPÓTESIS",
+        "codigo": "Código", "ud": "Ud", "resumen": "Resumen", "uds": "Uds.", "largo": "Longitud",
+        "ancho": "Anchura", "alto": "Altura", "parcial": "Parcial", "cantidad": "Cantidad",
+        "precio": "Precio", "importe": "Importe", "num": "Nº", "descripcion": "Descripción",
+        "capitulo": "Capítulo", "subcapitulo": "Subcapítulo",
+        "total_partida": "Total", "total_cap": "Total capítulo", "total_sub": "Total subcapítulo",
+        "pem": "PRESUPUESTO DE EJECUCIÓN MATERIAL (PEM)", "gg": "Gastos generales",
+        "bi": "Beneficio industrial", "suma": "Suma (PEM + GG + BI)",
+        "pbl_sin_iva": "PRESUPUESTO DE EJECUCIÓN POR CONTRATA (sin IVA)", "iva": "IVA",
+        "total": "PRESUPUESTO TOTAL (IVA incluido)", "pct": "%",
+        "asciende_pem": "Asciende el presupuesto de ejecución material a la expresada cantidad de",
+        "asciende_total": "Asciende el presupuesto total, IVA incluido, a la expresada cantidad de",
+        "control_letra": "Control del importe en letra",
+        "letra_ok": "Coincide con el importe calculado",
+        "letra_ko": "El importe ha cambiado: regenerar el texto en letra",
+        "sin_precio": "Partidas sin precio asignado",
+        "proyecto": "Proyecto", "emplazamiento": "Emplazamiento", "promotor": "Promotor / cliente",
+        "ref": "Ref. interna", "fase": "Fase / documento", "fecha": "Fecha", "autor": "Autor",
+        "fuente_precios": "Base de precios", "moneda": "Moneda",
+        "leyenda": "LEYENDA E INSTRUCCIONES DE EDICIÓN",
+        "ley_azul": "Texto azul: dato de entrada (dimensión, precio, porcentaje). Editable.",
+        "ley_negro": "Texto negro: fórmula. No sobrescribir.",
+        "ley_verde": "Texto verde: vínculo a otra hoja del libro.",
+        "ley_amarillo": "Relleno amarillo: dato pendiente o a verificar (p. ej. partida sin precio).",
+        "ley_rojo": "Texto rojo: marcador [●…] o [VERIFICAR] — dato que no consta en la documentación.",
+        "ley_filas": "Para añadir una línea de medición, inserte una fila ENTRE las líneas existentes de la partida (no debajo del total) y copie la fórmula del Parcial de la fila superior.",
+        "ley_deduc": "Las deducciones (huecos, etc.) se introducen con Uds. negativas.",
+        "ley_ejemplo": "Ejemplo de línea: «Tabique cocina» · Uds. 1 · Longitud 3,45 · Altura 2,60 → Parcial 8,97.",
+        "supuestos": "Hipótesis generales", "criterios": "Criterios de medición",
+        "fuente": "Fuente (plano / memoria / dato)", "criterio": "Criterio de medición",
+        "notas": "Notas / hipótesis", "estado": "Estado", "pendiente": "PENDIENTE", "ok": "OK",
+        "firma_lugar": "Barcelona", "firma_cargo": "El técnico redactor",
+        "euros": "EUROS", "con": "CON", "centimos": "CÉNTIMOS",
+        "pagina": "Página &P de &N",
+        "h_just": "Justificación de precios", "tit_just": "JUSTIFICACIÓN DE PRECIOS (DESCOMPUESTOS)",
+        "rend": "Rendimiento", "precio_total": "Precio total por", "base_pct": "s/ suma anterior",
+        "precio_base": "Precio en la base de origen",
+    },
+    "ca": {
+        "h_datos": "Dades", "h_med_pres": "Pressupost i amidaments", "h_med": "Amidaments",
+        "h_pres": "Pressupost", "h_res": "Resum", "h_fuentes": "Fonts i hipòtesis",
+        "tit_med_pres": "PRESSUPOST I AMIDAMENTS", "tit_med": "AMIDAMENTS",
+        "tit_pres": "PRESSUPOST", "tit_res": "RESUM DE PRESSUPOST",
+        "tit_fuentes": "FONTS, CRITERIS D'AMIDAMENT I HIPÒTESIS",
+        "codigo": "Codi", "ud": "Ut", "resumen": "Descripció", "uds": "Unitats", "largo": "Llargada",
+        "ancho": "Amplada", "alto": "Alçada", "parcial": "Parcial", "cantidad": "Amidament",
+        "precio": "Preu", "importe": "Import", "num": "Núm.", "descripcion": "Descripció",
+        "capitulo": "Capítol", "subcapitulo": "Subcapítol",
+        "total_partida": "Total", "total_cap": "Total capítol", "total_sub": "Total subcapítol",
+        "pem": "PRESSUPOST D'EXECUCIÓ MATERIAL (PEM)", "gg": "Despeses generals",
+        "bi": "Benefici industrial", "suma": "Suma (PEM + DG + BI)",
+        "pbl_sin_iva": "PRESSUPOST D'EXECUCIÓ PER CONTRACTE (sense IVA)", "iva": "IVA",
+        "total": "PRESSUPOST TOTAL (IVA inclòs)", "pct": "%",
+        "asciende_pem": "Puja el pressupost d'execució material a l'esmentada quantitat de",
+        "asciende_total": "Puja el pressupost total, IVA inclòs, a l'esmentada quantitat de",
+        "control_letra": "Control de l'import en lletra",
+        "letra_ok": "Coincideix amb l'import calculat",
+        "letra_ko": "L'import ha canviat: cal regenerar el text en lletra",
+        "sin_precio": "Partides sense preu assignat",
+        "proyecto": "Projecte", "emplazamiento": "Emplaçament", "promotor": "Promotor / client",
+        "ref": "Ref. interna", "fase": "Fase / document", "fecha": "Data", "autor": "Autor",
+        "fuente_precios": "Base de preus", "moneda": "Moneda",
+        "leyenda": "LLEGENDA I INSTRUCCIONS D'EDICIÓ",
+        "ley_azul": "Text blau: dada d'entrada (dimensió, preu, percentatge). Editable.",
+        "ley_negro": "Text negre: fórmula. No sobreescriure.",
+        "ley_verde": "Text verd: vincle a un altre full del llibre.",
+        "ley_amarillo": "Fons groc: dada pendent o per verificar (p. ex. partida sense preu).",
+        "ley_rojo": "Text vermell: marcador [●…] o [VERIFICAR] — dada que no consta a la documentació.",
+        "ley_filas": "Per afegir una línia d'amidament, inseriu una fila ENTRE les línies existents de la partida (no sota el total) i copieu la fórmula del Parcial de la fila superior.",
+        "ley_deduc": "Les deduccions (obertures, etc.) s'introdueixen amb Unitats negatives.",
+        "ley_ejemplo": "Exemple de línia: «Envà cuina» · Unitats 1 · Llargada 3,45 · Alçada 2,60 → Parcial 8,97.",
+        "supuestos": "Hipòtesis generals", "criterios": "Criteris d'amidament",
+        "fuente": "Font (plànol / memòria / dada)", "criterio": "Criteri d'amidament",
+        "notas": "Notes / hipòtesis", "estado": "Estat", "pendiente": "PENDENT", "ok": "OK",
+        "firma_lugar": "Barcelona", "firma_cargo": "El tècnic redactor",
+        "euros": "EUROS", "con": "AMB", "centimos": "CÈNTIMS",
+        "pagina": "Pàgina &P de &N",
+        "h_just": "Justificació de preus", "tit_just": "JUSTIFICACIÓ DE PREUS (DESCOMPOSTOS)",
+        "rend": "Rendiment", "precio_total": "Preu total per", "base_pct": "s/ suma anterior",
+        "precio_base": "Preu a la base d'origen",
+    },
+}
+
+# ---------------------------------------------------------------------------
+# Estilo gráfico
+# ---------------------------------------------------------------------------
+FUENTE = "Arial"
+AZUL, NEGRO, VERDE, ROJO, BLANCO = "0000FF", "000000", "008000", "FF0000", "FFFFFF"
+C_CAP = "1F3864"       # relleno capítulo (azul marino)
+C_SUB = "D9E1F2"       # relleno subcapítulo
+C_PART = "F2F2F2"      # relleno fila de partida
+C_CAB = "404040"       # cabecera de columnas
+C_AMAR = "FFFF00"
+FMT_DIM = '#,##0.00;-#,##0.00;""'
+FMT_NUM = "#,##0.00"
+FMT_EUR = '#,##0.00 "€"'
+FMT_PCT = "0.00%"
+
+fino = Side(style="thin", color="808080")
+medio = Side(style="medium", color="000000")
+B_TOP = Border(top=fino)
+B_TOP_M = Border(top=medio)
+B_BOT = Border(bottom=medio)
+
+RE_MARCADOR = re.compile(r"\[●[^\]]*\]|\[VERIFICAR[^\]]*\]")
+
+
+def f(bold=False, color=NEGRO, size=9, italic=False):
+    return Font(name=FUENTE, size=size, bold=bold, color=color, italic=italic)
+
+
+def relleno(color):
+    return PatternFill("solid", start_color=color, end_color=color)
+
+
+def color_texto(texto: str, defecto=NEGRO) -> str:
+    return ROJO if texto and RE_MARCADOR.search(str(texto)) else defecto
+
+
+def alto_fila(texto: str, ancho_col: float, pt_linea: float = 12.0) -> float:
+    """Estimación de altura para texto con ajuste (Arial 9)."""
+    if not texto:
+        return pt_linea
+    car_linea = max(10, int(ancho_col * 1.3))
+    lineas = 0
+    for parrafo in str(texto).split("\n"):
+        lineas += max(1, math.ceil(len(parrafo) / car_linea))
+    return max(pt_linea, lineas * pt_linea + 2)
+
+
+# ---------------------------------------------------------------------------
+# Redondeo y cálculo de control (idéntico a las fórmulas)
+# ---------------------------------------------------------------------------
+def r2(x: float) -> float:
+    return float(Decimal(repr(x)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+
+
+RE_EXPR_OK = re.compile(r"^[0-9.,+\-*/^()\sA-Z]*$")
+FUNCIONES_EXPR = {"PI": "math.pi", "SQRT": "math.sqrt", "RAIZ": "math.sqrt"}
+
+
+def validar_expresion(expr: str) -> str:
+    e = expr.strip().lstrip("=")
+    if not RE_EXPR_OK.match(e.upper()):
+        raise ValueError(f"expresión no admitida: {expr!r}")
+    for nombre in re.findall(r"[A-Za-z]+", e):
+        if nombre.upper() not in FUNCIONES_EXPR:
+            raise ValueError(f"función no admitida en expresión {expr!r}: {nombre} (solo PI(), SQRT())")
+    return e.replace(",", ".")
+
+
+def evaluar_expresion(expr: str) -> float:
+    e = validar_expresion(expr)
+    py = e.replace("^", "**")
+    py = re.sub(r"PI\(\)", "math.pi", py, flags=re.I)
+    py = re.sub(r"(SQRT|RAIZ)\(", "math.sqrt(", py, flags=re.I)
+    return float(eval(py, {"__builtins__": {}, "math": math}))  # noqa: S307 — expresión validada
+
+
+def expresion_excel(expr: str) -> str:
+    e = validar_expresion(expr)
+    return "=" + re.sub(r"RAIZ\(", "SQRT(", e, flags=re.I)
+
+
+def parcial_linea(l: dict) -> float:
+    if l.get("expresion"):
+        return evaluar_expresion(l["expresion"])
+    vals = [l.get(k) for k in ("uds", "largo", "ancho", "alto") if l.get(k) is not None]
+    return math.prod(vals) if vals else 0.0
+
+
+def es_linea_pct(d: dict) -> bool:
+    return d.get("tipo") == "%" or "porcentaje" in d
+
+
+def precio_unitario(p: dict) -> float | None:
+    """Precio de la partida: el del descompuesto si lo tiene (mismo redondeo que el Excel:
+    importe de cada línea a 2 decimales; líneas % sobre la suma de las anteriores)."""
+    desc = (p.get("descompuesto") or {}).get("lineas")
+    if not desc:
+        return p.get("precio")
+    importes = []
+    for d in desc:
+        if es_linea_pct(d):
+            importes.append(r2((d.get("porcentaje") or 0) * sum(importes)))
+        else:
+            if d.get("precio") is None or d.get("rendimiento") is None:
+                return None
+            importes.append(r2(d["rendimiento"] * d["precio"]))
+    return r2(sum(importes))
+
+
+# ---------------------------------------------------------------------------
+# Importe en letra (es / ca)
+# ---------------------------------------------------------------------------
+_ES_U = ["cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve", "diez",
+         "once", "doce", "trece", "catorce", "quince", "dieciséis", "diecisiete", "dieciocho",
+         "diecinueve", "veinte", "veintiuno", "veintidós", "veintitrés", "veinticuatro",
+         "veinticinco", "veintiséis", "veintisiete", "veintiocho", "veintinueve"]
+_ES_D = {3: "treinta", 4: "cuarenta", 5: "cincuenta", 6: "sesenta", 7: "setenta", 8: "ochenta", 9: "noventa"}
+_ES_C = {1: "ciento", 2: "doscientos", 3: "trescientos", 4: "cuatrocientos", 5: "quinientos",
+         6: "seiscientos", 7: "setecientos", 8: "ochocientos", 9: "novecientos"}
+
+
+def _es_0_999(n: int) -> str:
+    if n == 100:
+        return "cien"
+    c, resto = divmod(n, 100)
+    partes = [_ES_C[c]] if c else []
+    if resto:
+        if resto < 30:
+            partes.append(_ES_U[resto])
+        else:
+            d, u = divmod(resto, 10)
+            partes.append(_ES_D[d] + (f" y {_ES_U[u]}" if u else ""))
+    return " ".join(partes)
+
+
+def _apocope_es(t: str) -> str:
+    if t.endswith("veintiuno"):
+        return t[:-9] + "veintiún"
+    if t.endswith("uno"):
+        return t[:-3] + "un"
+    return t
+
+
+def _es_entero(n: int) -> str:
+    if n == 0:
+        return "cero"
+    mill, resto = divmod(n, 1_000_000)
+    miles, unid = divmod(resto, 1000)
+    partes = []
+    if mill:
+        partes.append("un millón" if mill == 1 else _apocope_es(_es_entero(mill)) + " millones")
+    if miles:
+        partes.append("mil" if miles == 1 else _apocope_es(_es_0_999(miles)) + " mil")
+    if unid:
+        partes.append(_es_0_999(unid))
+    return " ".join(partes)
+
+
+_CA_U = ["zero", "un", "dos", "tres", "quatre", "cinc", "sis", "set", "vuit", "nou", "deu", "onze",
+         "dotze", "tretze", "catorze", "quinze", "setze", "disset", "divuit", "dinou"]
+_CA_D = {2: "vint", 3: "trenta", 4: "quaranta", 5: "cinquanta", 6: "seixanta", 7: "setanta", 8: "vuitanta", 9: "noranta"}
+
+
+def _ca_0_999(n: int) -> str:
+    c, resto = divmod(n, 100)
+    partes = []
+    if c:
+        partes.append("cent" if c == 1 else f"{_CA_U[c]}-cents")
+    if resto:
+        if resto < 20:
+            partes.append(_CA_U[resto])
+        else:
+            d, u = divmod(resto, 10)
+            if not u:
+                partes.append(_CA_D[d])
+            else:
+                partes.append(_CA_D[d] + ("-i-" if d == 2 else "-") + _CA_U[u])
+    return " ".join(partes)
+
+
+def _ca_entero(n: int) -> str:
+    if n == 0:
+        return "zero"
+    mill, resto = divmod(n, 1_000_000)
+    miles, unid = divmod(resto, 1000)
+    partes = []
+    if mill:
+        partes.append("un milió" if mill == 1 else _ca_entero(mill) + " milions")
+    if miles:
+        partes.append("mil" if miles == 1 else _ca_0_999(miles) + " mil")
+    if unid:
+        partes.append(_ca_0_999(unid))
+    return " ".join(partes)
+
+
+def importe_en_letra(x: float, idioma: str) -> str:
+    cent_total = int(Decimal(repr(x)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP) * 100)
+    euros, cent = divmod(cent_total, 100)
+    t = TXT[idioma]
+    ent = _ca_entero if idioma == "ca" else (lambda n: _apocope_es(_es_entero(n)))
+    u_eur = t["euros"] if euros != 1 else t["euros"][:-1]          # EURO / EUROS
+    txt = f"{ent(euros)} {u_eur}"
+    if cent:
+        u_cent = t["centimos"] if cent != 1 else t["centimos"][:-1]  # CÉNTIMO / CÈNTIM
+        txt += f" {t['con']} {ent(cent)} {u_cent}"
+    return txt.upper()
+
+
+# ---------------------------------------------------------------------------
+# Validación del JSON
+# ---------------------------------------------------------------------------
+class ErrorDatos(ValueError):
+    pass
+
+
+def _num(v, donde):
+    if v is None:
+        return None
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        raise ErrorDatos(f"{donde}: se esperaba número, hay {v!r}")
+    return float(v)
+
+
+def validar(datos: dict) -> None:
+    if not isinstance(datos.get("capitulos"), list) or not datos["capitulos"]:
+        raise ErrorDatos("falta la lista 'capitulos' (no vacía)")
+    codigos = set()
+
+    def rec(cap, ruta):
+        if not cap.get("codigo") or not cap.get("titulo"):
+            raise ErrorDatos(f"{ruta}: capítulo sin 'codigo' o 'titulo'")
+        if not cap.get("partidas") and not cap.get("subcapitulos"):
+            raise ErrorDatos(f"{ruta} ({cap['codigo']}): capítulo sin partidas ni subcapítulos")
+        for i, s in enumerate(cap.get("subcapitulos", [])):
+            rec(s, f"{ruta}.subcapitulos[{i}]")
+        for j, p in enumerate(cap.get("partidas", [])):
+            d = f"{ruta} partida {p.get('codigo', j)}"
+            for campo in ("codigo", "ud", "resumen"):
+                if not p.get(campo):
+                    raise ErrorDatos(f"{d}: falta '{campo}'")
+            if p["codigo"] in codigos:
+                raise ErrorDatos(f"{d}: código de partida repetido")
+            codigos.add(p["codigo"])
+            _num(p.get("precio"), f"{d}.precio")
+            desc = p.get("descompuesto")
+            if desc is not None:
+                if not isinstance(desc, dict) or not desc.get("lineas"):
+                    raise ErrorDatos(f"{d}.descompuesto: se espera {{'lineas': [...]}} no vacío")
+                if p.get("precio") is not None:
+                    raise ErrorDatos(f"{d}: tiene 'precio' y 'descompuesto' a la vez; el precio sale del descompuesto")
+                for k, x in enumerate(desc["lineas"]):
+                    if not x.get("descripcion") and not x.get("codigo"):
+                        raise ErrorDatos(f"{d}.descompuesto.lineas[{k}]: falta 'codigo' o 'descripcion'")
+                    if es_linea_pct(x):
+                        v = _num(x.get("porcentaje"), f"{d}.descompuesto.lineas[{k}].porcentaje")
+                        if v is None or v > 1:
+                            raise ErrorDatos(f"{d}.descompuesto.lineas[{k}].porcentaje: fracción (0.02 = 2 %)")
+                    else:
+                        _num(x.get("rendimiento"), f"{d}.descompuesto.lineas[{k}].rendimiento")
+                        _num(x.get("precio"), f"{d}.descompuesto.lineas[{k}].precio")
+            if not p.get("lineas"):
+                raise ErrorDatos(f"{d}: sin líneas de medición (para una partida alzada: una línea con uds 1)")
+            for k, l in enumerate(p["lineas"]):
+                for campo in ("uds", "largo", "ancho", "alto"):
+                    _num(l.get(campo), f"{d}.lineas[{k}].{campo}")
+                if l.get("expresion"):
+                    validar_expresion(str(l["expresion"]))
+
+    for i, c in enumerate(datos["capitulos"]):
+        rec(c, f"capitulos[{i}]")
+    par = datos.get("parametros", {})
+    for k in ("gastos_generales", "beneficio_industrial", "iva"):
+        v = _num(par.get(k), f"parametros.{k}")
+        if v is not None and v > 1:
+            raise ErrorDatos(f"parametros.{k} = {v}: expresar como fracción (0.13, no 13)")
+
+
+# ---------------------------------------------------------------------------
+# Escritura de hojas
+# ---------------------------------------------------------------------------
+def cfg_despacho() -> dict:
+    try:
+        return json.loads(CONFIG.read_text(encoding="utf8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def ruta_logo(despacho: dict) -> Path | None:
+    """Logotipo para el Excel: config/logo_atrio.png (ruta de config/despacho.json). En los
+    listados de mediciones se inserta siempre que exista el fichero; el interruptor
+    'logotipo.activo' de la configuración rige solo para los escritos .docx."""
+    ruta = despacho.get("formato_documentos", {}).get("logotipo", {}).get("ruta", "config/logo_atrio.png")
+    p = RAIZ / ruta
+    return p if p.is_file() else None
+
+
+def preparar_hoja(ws, anchos: list[float], titulo_doc: str, proyecto: dict, t: dict, despacho: dict, horizontal=False):
+    for i, w in enumerate(anchos, start=1):
+        ws.column_dimensions[get_column_letter(i)].width = w
+    ultima = get_column_letter(len(anchos))
+    razon = despacho.get("despacho", {}).get("razon_social", "ATRIO PROJECT, S.L.")
+    logo = ruta_logo(despacho)
+    if logo:
+        img = XLImage(str(logo))
+        alto_px = 26
+        img.width = int(img.width * alto_px / img.height)
+        img.height = alto_px
+        ws.add_image(img, "A1")
+        ws.row_dimensions[1].height = 24
+    else:
+        ws["A1"] = razon
+        ws["A1"].font = f(bold=True, size=10, color=C_CAP)
+    ws[f"{ultima}1"] = titulo_doc
+    ws[f"{ultima}1"].font = f(bold=True, size=12, color=C_CAP)
+    ws[f"{ultima}1"].alignment = Alignment(horizontal="right")
+    tit = proyecto.get("titulo") or "[●TÍTULO DEL PROYECTO]"
+    ws["A2"] = tit
+    ws["A2"].font = f(bold=True, size=10, color=color_texto(tit))
+    empl = proyecto.get("emplazamiento") or "[●EMPLAZAMIENTO]"
+    ws["A3"] = empl
+    ws["A3"].font = f(size=9, color=color_texto(empl))
+    for col in range(1, len(anchos) + 1):
+        ws.cell(row=3, column=col).border = B_BOT
+    # Configuración de impresión
+    ws.page_setup.paperSize = ws.PAPERSIZE_A4
+    ws.page_setup.orientation = "landscape" if horizontal else "portrait"
+    ws.page_setup.fitToWidth = 1
+    ws.page_setup.fitToHeight = 0
+    ws.sheet_properties.pageSetUpPr.fitToPage = True
+    ws.page_margins.left = ws.page_margins.right = 0.5
+    ws.page_margins.top = 0.7
+    ws.page_margins.bottom = 0.7
+    ws.oddFooter.left.text = f"{razon} — {proyecto.get('ref_atrio', '')}".rstrip(" —")
+    ws.oddFooter.left.size = 8
+    ws.oddFooter.left.font = FUENTE
+    ws.oddFooter.right.text = t["pagina"]
+    ws.oddFooter.right.size = 8
+    ws.oddFooter.right.font = FUENTE
+    ws.oddHeader.right.text = titulo_doc
+    ws.oddHeader.right.size = 8
+    ws.oddHeader.right.font = FUENTE
+    ws.sheet_view.showGridLines = False
+
+
+def cabecera_columnas(ws, fila: int, textos: list[str], alin_der_desde: int):
+    for i, txt in enumerate(textos, start=1):
+        c = ws.cell(row=fila, column=i, value=txt)
+        c.font = f(bold=True, color=BLANCO)
+        c.fill = relleno(C_CAB)
+        c.alignment = Alignment(horizontal="right" if i >= alin_der_desde else "left", vertical="center")
+    ws.row_dimensions[fila].height = 16
+    ws.print_title_rows = f"{fila}:{fila}"
+    ws.freeze_panes = ws.cell(row=fila + 1, column=1)
+
+
+def fila_capitulo(ws, fila, ncols, codigo, titulo, nivel):
+    ws.cell(row=fila, column=1, value=codigo)
+    ws.cell(row=fila, column=3 if ncols > 7 or nivel >= 0 else 2, value=titulo)
+    for col in range(1, ncols + 1):
+        c = ws.cell(row=fila, column=col)
+        if nivel == 0:
+            c.fill = relleno(C_CAP)
+            c.font = f(bold=True, color=BLANCO, size=10)
+        else:
+            c.fill = relleno(C_SUB)
+            c.font = f(bold=True, color=C_CAP)
+    ws.row_dimensions[fila].height = 16
+
+
+class Escritor:
+    """Escribe el bloque de mediciones (y opcionalmente precios) recorriendo capítulos."""
+
+    def __init__(self, ws, t, con_precios: bool, ref_precio: dict | None = None):
+        self.ref_precio = ref_precio or {}      # código partida → "'Hoja'!F12" (descompuesto)
+        self.ws = ws
+        self.t = t
+        self.con_precios = con_precios
+        self.fila = 6
+        self.ncols = 11 if con_precios else 9
+        self.ref_cantidad: dict[str, str] = {}   # código partida → celda de cantidad
+        self.ref_importe: dict[str, str] = {}
+        self.ref_cap: dict[str, str] = {}        # código capítulo → celda total (solo con precios)
+        self.filas_partida: list[int] = []
+
+    def capitulo(self, cap: dict, nivel: int = 0):
+        ws, t = self.ws, self.t
+        fila_cap = self.fila
+        fila_capitulo(ws, fila_cap, self.ncols, cap["codigo"], cap["titulo"].upper() if nivel == 0 else cap["titulo"], nivel)
+        self.fila += 1
+        inicio = self.fila
+        for sub in cap.get("subcapitulos", []):
+            self.capitulo(sub, nivel + 1)
+        for p in cap.get("partidas", []):
+            self.partida(p)
+        fin = self.fila - 1
+        if self.con_precios:
+            etiqueta = f"{t['total_cap'] if nivel == 0 else t['total_sub']} {cap['codigo']} {cap['titulo']}"
+            c = ws.cell(row=self.fila, column=3, value=etiqueta)
+            c.font = f(bold=True, color=C_CAP)
+            c.alignment = Alignment(horizontal="right", wrap_text=True)
+            ws.row_dimensions[self.fila].height = alto_fila(etiqueta, 48)
+            tot = ws.cell(row=self.fila, column=11, value=f"=SUBTOTAL(9,K{inicio}:K{fin})")
+            tot.font = f(bold=True, color=C_CAP)
+            tot.number_format = FMT_EUR
+            for col in range(9, 12):
+                ws.cell(row=self.fila, column=col).border = B_TOP_M
+            self.ref_cap[cap["codigo"]] = f"K{self.fila}"
+            self.fila += 2
+        else:
+            self.fila += 1
+
+    def partida(self, p: dict):
+        ws, t = self.ws, self.t
+        r = self.fila
+        self.filas_partida.append(r)
+        ws.cell(row=r, column=1, value=p["codigo"]).font = f(bold=True)
+        ws.cell(row=r, column=2, value=p["ud"]).font = f(bold=True)
+        c = ws.cell(row=r, column=3, value=p["resumen"])
+        c.font = f(bold=True, color=color_texto(p["resumen"]))
+        c.alignment = Alignment(wrap_text=True, vertical="top")
+        for col in range(1, self.ncols + 1):
+            ws.cell(row=r, column=col).fill = relleno(C_PART)
+            ws.cell(row=r, column=col).alignment = Alignment(wrap_text=(col == 3), vertical="top")
+        ws.row_dimensions[r].height = alto_fila(p["resumen"], 48)
+        self.fila += 1
+        if p.get("descripcion"):
+            d = ws.cell(row=self.fila, column=3, value=p["descripcion"])
+            d.font = f(color=color_texto(p["descripcion"]))
+            d.alignment = Alignment(wrap_text=True, vertical="top", horizontal="justify")
+            ws.row_dimensions[self.fila].height = alto_fila(p["descripcion"], 48)
+            self.fila += 1
+        primera = self.fila
+        for l in p["lineas"]:
+            fl = self.fila
+            com = l.get("comentario", "")
+            cc = ws.cell(row=fl, column=3, value=com)
+            cc.font = f(italic=False, color=color_texto(com, "404040"))
+            cc.alignment = Alignment(indent=1, wrap_text=True, vertical="top")
+            if len(com) > 55:
+                ws.row_dimensions[fl].height = alto_fila(com, 46)
+            for col, k in zip(range(4, 8), ("uds", "largo", "ancho", "alto")):
+                v = l.get(k)
+                cel = ws.cell(row=fl, column=col, value=v)
+                cel.font = f(color=AZUL)
+                cel.number_format = FMT_DIM
+            if l.get("expresion"):
+                h = ws.cell(row=fl, column=8, value=expresion_excel(str(l["expresion"])))
+                h.font = f(color=AZUL)
+                h.comment = Comment(f"Expresión de medición: {l['expresion']}", "ATRIO")
+            else:
+                h = ws.cell(row=fl, column=8, value=f"=IF(COUNT(D{fl}:G{fl})=0,0,PRODUCT(D{fl}:G{fl}))")
+                h.font = f()
+            h.number_format = FMT_NUM
+            if l.get("nota"):
+                cc.comment = Comment(str(l["nota"]), "ATRIO")
+            self.fila += 1
+        ultima = self.fila - 1
+        ft = self.fila
+        ws.cell(row=ft, column=3, value=f"{t['total_partida']} {p['ud']}").alignment = Alignment(horizontal="right")
+        ws.cell(row=ft, column=3).font = f(bold=True)
+        q = ws.cell(row=ft, column=9, value=f"=ROUND(SUM(H{primera}:H{ultima}),2)")
+        q.font = f(bold=True)
+        q.number_format = FMT_NUM
+        q.border = B_TOP
+        ws.cell(row=ft, column=8).border = B_TOP
+        self.ref_cantidad[p["codigo"]] = f"I{ft}"
+        if self.con_precios:
+            precio = p.get("precio")
+            if p["codigo"] in self.ref_precio:
+                pc = ws.cell(row=ft, column=10, value="=" + self.ref_precio[p["codigo"]])
+                pc.font = f(bold=True, color=VERDE)
+            else:
+                pc = ws.cell(row=ft, column=10, value=precio)
+                pc.font = f(bold=True, color=AZUL)
+            pc.number_format = FMT_EUR
+            pc.border = B_TOP
+            if p["codigo"] in self.ref_precio:
+                pass
+            elif precio is None:
+                pc.fill = relleno(C_AMAR)
+                pc.comment = Comment("[●PRECIO] Sin precio en la documentación de partida.", "ATRIO")
+            elif p.get("fuente_precio"):
+                pc.comment = Comment(f"Fuente del precio: {p['fuente_precio']}", "ATRIO")
+            im = ws.cell(row=ft, column=11, value=f"=ROUND(I{ft}*J{ft},2)")
+            im.font = f(bold=True)
+            im.number_format = FMT_EUR
+            im.border = B_TOP
+            self.ref_importe[p["codigo"]] = f"K{ft}"
+        self.fila += 2  # línea en blanco entre partidas
+
+
+class EscritorPresupuestoITEC:
+    """Hoja «Pressupost» al modo TCQ: Núm | Codi | Ut | Descripció | Preu | Amidament | Import."""
+
+    def __init__(self, ws, t, hoja_med: str, ref_cantidad: dict, ref_precio: dict | None = None):
+        self.ref_precio = ref_precio or {}
+        self.ws, self.t = ws, t
+        self.hoja_med = hoja_med
+        self.ref_cantidad = ref_cantidad
+        self.fila = 6
+        self.ncols = 7
+        self.ref_cap: dict[str, str] = {}
+        self.ref_importe: dict[str, str] = {}
+
+    def capitulo(self, cap: dict, nivel: int = 0):
+        ws, t = self.ws, self.t
+        fila_capitulo(ws, self.fila, self.ncols, cap["codigo"], cap["titulo"].upper() if nivel == 0 else cap["titulo"], nivel)
+        # en esta hoja la descripción va en la columna D
+        val = ws.cell(row=self.fila, column=3).value
+        ws.cell(row=self.fila, column=3).value = None
+        ws.cell(row=self.fila, column=4).value = val
+        self.fila += 1
+        inicio = self.fila
+        for sub in cap.get("subcapitulos", []):
+            self.capitulo(sub, nivel + 1)
+        for n, p in enumerate(cap.get("partidas", []), start=1):
+            self.partida(n, p)
+        fin = self.fila - 1
+        etiqueta = f"{t['total_cap'] if nivel == 0 else t['total_sub']} {cap['codigo']} {cap['titulo']}"
+        c = ws.cell(row=self.fila, column=4, value=etiqueta)
+        c.font = f(bold=True, color=C_CAP)
+        c.alignment = Alignment(horizontal="right", wrap_text=True)
+        ws.row_dimensions[self.fila].height = alto_fila(etiqueta, 55)
+        tot = ws.cell(row=self.fila, column=7, value=f"=SUBTOTAL(9,G{inicio}:G{fin})")
+        tot.font = f(bold=True, color=C_CAP)
+        tot.number_format = FMT_EUR
+        for col in range(5, 8):
+            ws.cell(row=self.fila, column=col).border = B_TOP_M
+        self.ref_cap[cap["codigo"]] = f"G{self.fila}"
+        self.fila += 2
+
+    def partida(self, n: int, p: dict):
+        ws = self.ws
+        r = self.fila
+        ws.cell(row=r, column=1, value=n).font = f()
+        ws.cell(row=r, column=2, value=p["codigo"]).font = f(bold=True)
+        ws.cell(row=r, column=3, value=p["ud"]).font = f()
+        texto = p["resumen"] + (f"\n{p['descripcion']}" if p.get("descripcion") else "")
+        d = ws.cell(row=r, column=4, value=texto)
+        d.font = f(color=color_texto(texto))
+        d.alignment = Alignment(wrap_text=True, vertical="top", horizontal="justify")
+        ws.row_dimensions[r].height = alto_fila(texto, 55)
+        precio = p.get("precio")
+        if p["codigo"] in self.ref_precio:
+            pc = ws.cell(row=r, column=5, value="=" + self.ref_precio[p["codigo"]])
+            pc.font = f(color=VERDE)
+        else:
+            pc = ws.cell(row=r, column=5, value=precio)
+            pc.font = f(color=AZUL)
+        pc.number_format = FMT_EUR
+        if p["codigo"] in self.ref_precio:
+            pass
+        elif precio is None:
+            pc.fill = relleno(C_AMAR)
+            pc.comment = Comment("[●PREU] Sense preu a la documentació de partida.", "ATRIO")
+        elif p.get("fuente_precio"):
+            pc.comment = Comment(f"Font del preu: {p['fuente_precio']}", "ATRIO")
+        q = ws.cell(row=r, column=6, value=f"='{self.hoja_med}'!{self.ref_cantidad[p['codigo']]}")
+        q.font = f(color=VERDE)
+        q.number_format = FMT_NUM
+        im = ws.cell(row=r, column=7, value=f"=ROUND(E{r}*F{r},2)")
+        im.font = f(bold=True)
+        im.number_format = FMT_EUR
+        for col in (1, 2, 3, 5, 6, 7):
+            ws.cell(row=r, column=col).alignment = Alignment(vertical="top", horizontal="right" if col >= 5 else "left")
+        self.ref_importe[p["codigo"]] = f"G{r}"
+        self.fila += 1
+
+
+# ---------------------------------------------------------------------------
+# Cálculo de control
+# ---------------------------------------------------------------------------
+def calcular(datos: dict) -> dict:
+    par = datos.get("parametros", {})
+    gg = par.get("gastos_generales", 0.13)
+    bi = par.get("beneficio_industrial", 0.06)
+    iva = par.get("iva", 0.21)
+    partidas, capitulos = [], []
+
+    def rec(cap):
+        total = 0.0
+        for s in cap.get("subcapitulos", []):
+            total += rec(s)
+        for p in cap.get("partidas", []):
+            cant = r2(sum(parcial_linea(l) for l in p["lineas"]))
+            pu = precio_unitario(p)
+            imp = r2(cant * pu) if pu is not None else 0.0
+            partidas.append({"codigo": p["codigo"], "ud": p["ud"], "resumen": p["resumen"],
+                             "cantidad": cant, "precio": pu, "importe": imp,
+                             "descompuesto": bool((p.get("descompuesto") or {}).get("lineas")),
+                             "precio_base": p.get("precio_base")})
+            total += imp
+        return total
+
+    for c in datos["capitulos"]:
+        capitulos.append({"codigo": c["codigo"], "titulo": c["titulo"], "importe": r2(rec(c))})
+    pem = r2(sum(c["importe"] for c in capitulos))
+    incluir_gg_bi = par.get("incluir_gg_bi", True)
+    v_gg = r2(pem * gg) if incluir_gg_bi else 0.0
+    v_bi = r2(pem * bi) if incluir_gg_bi else 0.0
+    base = r2(pem + v_gg + v_bi)
+    v_iva = r2(base * iva)
+    return {"partidas": partidas, "capitulos": capitulos, "pem": pem, "gg": v_gg, "bi": v_bi,
+            "base_iva": base, "iva": v_iva, "total": r2(base + v_iva),
+            "sin_precio": [p["codigo"] for p in partidas if p["precio"] is None],
+            "difiere_de_base": [p["codigo"] for p in partidas
+                                if p["precio_base"] is not None and p["precio"] is not None
+                                and abs(p["precio"] - p["precio_base"]) > 0.011]}
+
+
+# ---------------------------------------------------------------------------
+# Hojas auxiliares
+# ---------------------------------------------------------------------------
+def hoja_datos(wb, datos, t, despacho, estilo, idioma):
+    ws = wb.active
+    ws.title = t["h_datos"]
+    proyecto = datos.get("proyecto", {})
+    preparar_hoja(ws, [28, 90], t["tit_med_pres"] if estilo == "cype" else t["tit_pres"], proyecto, t, despacho)
+    firmante = despacho.get("firmante", {})
+    autor = proyecto.get("autor") or ", ".join(x for x in [
+        firmante.get("nombre_completo"),
+        firmante.get("titulacion" if idioma == "ca" else "titulacion_es"),
+        f"col. {firmante.get('numero_colegiado')} {firmante.get('colegio')}" if firmante.get("numero_colegiado") else None,
+    ] if x)
+    filas = [
+        (t["proyecto"], proyecto.get("titulo") or "[●TÍTULO DEL PROYECTO]"),
+        (t["emplazamiento"], proyecto.get("emplazamiento") or "[●EMPLAZAMIENTO]"),
+        (t["promotor"], proyecto.get("promotor") or "[●PROMOTOR]"),
+        (t["ref"], proyecto.get("ref_atrio") or "[●REF]"),
+        (t["fase"], proyecto.get("fase") or "[●FASE]"),
+        (t["fecha"], proyecto.get("fecha") or "[●FECHA]"),
+        (t["autor"], autor or "[●AUTOR]"),
+        (t["fuente_precios"], proyecto.get("base_precios") or "[●BASE DE PRECIOS]"),
+        (t["moneda"], "EUR (€)"),
+    ]
+    r = 5
+    for k, v in filas:
+        ws.cell(row=r, column=1, value=k).font = f(bold=True)
+        c = ws.cell(row=r, column=2, value=v)
+        c.font = f(color=color_texto(v))
+        c.alignment = Alignment(wrap_text=True)
+        r += 1
+    r += 1
+    ws.cell(row=r, column=1, value=t["leyenda"]).font = f(bold=True, color=C_CAP, size=10)
+    r += 1
+    muestras = [("123,45", AZUL, None, t["ley_azul"]), ("Σ 456,78", NEGRO, None, t["ley_negro"]),
+                ("→ 456,78", VERDE, None, t["ley_verde"]), ("", NEGRO, C_AMAR, t["ley_amarillo"]),
+                ("[●DATO]", ROJO, None, t["ley_rojo"]), ("", NEGRO, None, t["ley_filas"]),
+                ("", NEGRO, None, t["ley_deduc"]), ("", NEGRO, None, t["ley_ejemplo"])]
+    for muestra, col, fill, texto in muestras:
+        m = ws.cell(row=r, column=1, value=muestra or None)
+        m.font = f(color=col)
+        if fill:
+            m.fill = relleno(fill)
+        c = ws.cell(row=r, column=2, value=texto)
+        c.font = f()
+        c.alignment = Alignment(wrap_text=True, vertical="top")
+        ws.row_dimensions[r].height = alto_fila(texto, 90)
+        r += 1
+
+
+def hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, ref_precio_col, idioma, control):
+    ws = wb.create_sheet(t["h_res"])
+    proyecto = datos.get("proyecto", {})
+    par = datos.get("parametros", {})
+    preparar_hoja(ws, [10, 62, 18, 10], t["tit_res"], proyecto, t, despacho)
+    cabecera_columnas(ws, 5, [t["capitulo"], t["resumen"], t["importe"], t["pct"]], 3)
+    r = 6
+    primera = r
+    n_cap = len(datos["capitulos"])
+    fila_pem = primera + n_cap + 1
+    for cap in datos["capitulos"]:
+        ws.cell(row=r, column=1, value=cap["codigo"]).font = f()
+        ws.cell(row=r, column=2, value=cap["titulo"].upper()).font = f()
+        c = ws.cell(row=r, column=3, value=f"='{hoja_pres}'!{ref_cap[cap['codigo']]}")
+        c.font = f(color=VERDE)
+        c.number_format = FMT_EUR
+        p = ws.cell(row=r, column=4, value=f"=IF($C${fila_pem}=0,0,C{r}/$C${fila_pem})")
+        p.font = f()
+        p.number_format = FMT_PCT
+        r += 1
+    ultima = r - 1
+    r += 1  # = fila_pem
+    ws.cell(row=r, column=2, value=t["pem"]).font = f(bold=True)
+    c = ws.cell(row=r, column=3, value=f"=SUM(C{primera}:C{ultima})")
+    c.font = f(bold=True)
+    c.number_format = FMT_EUR
+    for col in range(1, 5):
+        ws.cell(row=r, column=col).border = B_TOP_M
+    pc = ws.cell(row=r, column=4, value=f"=SUM(D{primera}:D{ultima})")
+    pc.font = f(bold=True)
+    pc.number_format = FMT_PCT
+    pem = f"C{r}"
+    r += 2
+    incluir = par.get("incluir_gg_bi", True)
+    filas_suma = [pem]
+    if incluir:
+        for clave, valor in (("gg", par.get("gastos_generales", 0.13)), ("bi", par.get("beneficio_industrial", 0.06))):
+            ws.cell(row=r, column=2, value=t[clave]).font = f()
+            pct = ws.cell(row=r, column=4, value=valor)
+            pct.font = f(color=AZUL)
+            pct.number_format = FMT_PCT
+            pct.fill = relleno(C_AMAR) if clave + "_verificar" in par else PatternFill()
+            v = ws.cell(row=r, column=3, value=f"=ROUND({pem}*D{r},2)")
+            v.font = f()
+            v.number_format = FMT_EUR
+            filas_suma.append(f"C{r}")
+            r += 1
+        ws.cell(row=r, column=2, value=t["pbl_sin_iva"]).font = f(bold=True)
+        s = ws.cell(row=r, column=3, value="=" + "+".join(filas_suma))
+        s.font = f(bold=True)
+        s.number_format = FMT_EUR
+        for col in range(2, 4):
+            ws.cell(row=r, column=col).border = B_TOP
+        base = f"C{r}"
+        r += 1
+    else:
+        base = pem
+    ws.cell(row=r, column=2, value=t["iva"]).font = f()
+    pi = ws.cell(row=r, column=4, value=par.get("iva", 0.21))
+    pi.font = f(color=AZUL)
+    pi.number_format = FMT_PCT
+    vi = ws.cell(row=r, column=3, value=f"=ROUND({base}*D{r},2)")
+    vi.font = f()
+    vi.number_format = FMT_EUR
+    iva_ref = f"C{r}"
+    r += 1
+    ws.cell(row=r, column=2, value=t["total"]).font = f(bold=True, size=10)
+    tt = ws.cell(row=r, column=3, value=f"={base}+{iva_ref}")
+    tt.font = f(bold=True, size=10)
+    tt.number_format = FMT_EUR
+    for col in range(1, 5):
+        ws.cell(row=r, column=col).border = B_TOP_M
+    total = f"C{r}"
+    r += 2
+    # Importe en letra (texto generado) + control de vigencia
+    for etiqueta, ref, valor in ((t["asciende_pem"], pem, control["pem"]), (t["asciende_total"], total, control["total"])):
+        texto = f"{etiqueta} {importe_en_letra(valor, idioma)}."
+        c = ws.cell(row=r, column=1, value=texto)
+        ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=4)
+        c.font = f(bold=True)
+        c.alignment = Alignment(wrap_text=True, vertical="top", horizontal="justify")
+        ws.row_dimensions[r].height = alto_fila(texto, 95)
+        r += 1
+        ws.cell(row=r, column=2, value=t["control_letra"]).font = f(italic=True, size=8, color="808080")
+        k = ws.cell(row=r, column=3, value=f'=IF(ROUND({ref},2)={valor:.2f},"{t["letra_ok"]}","{t["letra_ko"]}")')
+        k.font = f(italic=True, size=8, color="808080")
+        r += 2
+    ws.cell(row=r, column=2, value=t["sin_precio"]).font = f(italic=True, size=8, color="808080")
+    rng_ud, rng_pr = ref_precio_col
+    s = ws.cell(row=r, column=3, value=f"=SUMPRODUCT((LEN({rng_ud})>0)*(LEN({rng_pr})=0))")
+    s.font = f(italic=True, size=8, color="808080")
+    r += 3
+    firmante = despacho.get("firmante", {})
+    fecha = proyecto.get("fecha") or "[●FECHA]"
+    lf = ws.cell(row=r, column=2, value=f"{t['firma_lugar']}, {fecha}")
+    lf.font = f(color=color_texto(fecha))
+    r += 1
+    ws.cell(row=r, column=2, value=t["firma_cargo"]).font = f()
+    r += 4
+    ws.cell(row=r, column=2, value=firmante.get("nombre_completo", "[●FIRMANTE]")).font = f(bold=True)
+    r += 1
+    tit = firmante.get("titulacion" if idioma == "ca" else "titulacion_es", "")
+    col_txt = f"{tit} — col. {firmante.get('numero_colegiado', '[●]')} {firmante.get('colegio', '')}".strip()
+    ws.cell(row=r, column=2, value=col_txt).font = f()
+    return ws
+
+
+def hoja_fuentes(wb, datos, t, despacho, hoja_med, ref_cantidad, sin_precio, con_precios):
+    ws = wb.create_sheet(t["h_fuentes"])
+    proyecto = datos.get("proyecto", {})
+    preparar_hoja(ws, [13, 6, 40, 11, 34, 30, 40, 11], t["tit_fuentes"], proyecto, t, despacho, horizontal=True)
+    r = 5
+    for clave, lista in ((t["criterios"], datos.get("criterios_medicion", [])), (t["supuestos"], datos.get("supuestos", []))):
+        if not lista:
+            continue
+        ws.cell(row=r, column=1, value=clave).font = f(bold=True, color=C_CAP, size=10)
+        r += 1
+        for item in lista:
+            c = ws.cell(row=r, column=1, value=f"• {item}")
+            c.font = f(color=color_texto(item))
+            ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=8)
+            c.alignment = Alignment(wrap_text=True, vertical="top")
+            ws.row_dimensions[r].height = alto_fila(item, 175)
+            r += 1
+        r += 1
+    cab = r
+    for i, txt in enumerate([t["codigo"], t["ud"], t["resumen"], t["cantidad"], t["fuente"], t["criterio"], t["notas"], t["estado"]], start=1):
+        c = ws.cell(row=cab, column=i, value=txt)
+        c.font = f(bold=True, color=BLANCO)
+        c.fill = relleno(C_CAB)
+        c.alignment = Alignment(wrap_text=True, vertical="center")
+    ws.print_title_rows = f"{cab}:{cab}"
+    ws.freeze_panes = ws.cell(row=cab + 1, column=1)
+    r = cab + 1
+
+    def rec(cap):
+        nonlocal r
+        for s in cap.get("subcapitulos", []):
+            rec(s)
+        for p in cap.get("partidas", []):
+            notas = p.get("notas", "")
+            pendiente = bool(RE_MARCADOR.search(" ".join(str(x) for x in (notas, p.get("fuente", ""), p["resumen"], p.get("descripcion", ""))))
+                             or not p.get("fuente") or (con_precios and p["codigo"] in sin_precio))
+            vals = [p["codigo"], p["ud"], p["resumen"], f"='{hoja_med}'!{ref_cantidad[p['codigo']]}",
+                    p.get("fuente") or "[●FUENTE]", p.get("criterio", ""), notas,
+                    t["pendiente"] if pendiente else t["ok"]]
+            alto = 12
+            for i, v in enumerate(vals, start=1):
+                c = ws.cell(row=r, column=i, value=v)
+                c.alignment = Alignment(wrap_text=True, vertical="top")
+                c.font = f(color=VERDE if i == 4 else color_texto(str(v)))
+                if i == 4:
+                    c.number_format = FMT_NUM
+                if i in (3, 5, 6, 7):
+                    alto = max(alto, alto_fila(str(v), [0, 13, 6, 40, 11, 34, 30, 40][i - 1]))
+            est = ws.cell(row=r, column=8)
+            est.font = f(bold=True, color=ROJO if pendiente else VERDE)
+            if pendiente:
+                est.fill = relleno(C_AMAR)
+            ws.row_dimensions[r].height = alto
+            r += 1
+
+    for cap in datos["capitulos"]:
+        rec(cap)
+
+
+def hoja_justificacion(wb, datos, t, despacho) -> dict:
+    """Hoja de precios descompuestos. Devuelve código partida → referencia de su precio total."""
+    partidas = []
+
+    def rec(cap):
+        for s in cap.get("subcapitulos", []):
+            rec(s)
+        partidas.extend(p for p in cap.get("partidas", []) if (p.get("descompuesto") or {}).get("lineas"))
+
+    for c in datos["capitulos"]:
+        rec(c)
+    if not partidas:
+        return {}
+    ws = wb.create_sheet(t["h_just"])
+    nombre = t["h_just"]
+    preparar_hoja(ws, [13, 6, 56, 11, 11, 13], t["tit_just"], datos.get("proyecto", {}), t, despacho)
+    cabecera_columnas(ws, 5, [t["codigo"], t["ud"], t["descripcion"], t["rend"], t["precio"], t["importe"]], 4)
+    refs = {}
+    r = 6
+    for p in partidas:
+        for col in range(1, 7):
+            ws.cell(row=r, column=col).fill = relleno(C_PART)
+        ws.cell(row=r, column=1, value=p["codigo"]).font = f(bold=True)
+        ws.cell(row=r, column=2, value=p["ud"]).font = f(bold=True)
+        c = ws.cell(row=r, column=3, value=p["resumen"])
+        c.font = f(bold=True, color=color_texto(p["resumen"]))
+        c.alignment = Alignment(wrap_text=True, vertical="top")
+        ws.row_dimensions[r].height = alto_fila(p["resumen"], 56)
+        r += 1
+        primera = r
+        for d in p["descompuesto"]["lineas"]:
+            ws.cell(row=r, column=1, value=d.get("codigo")).font = f()
+            ws.cell(row=r, column=2, value="%" if es_linea_pct(d) else d.get("ud")).font = f()
+            desc = d.get("descripcion", "")
+            dc = ws.cell(row=r, column=3, value=desc)
+            dc.font = f(color=color_texto(desc))
+            dc.alignment = Alignment(wrap_text=True, vertical="top")
+            if len(desc) > 60:
+                ws.row_dimensions[r].height = alto_fila(desc, 56)
+            if es_linea_pct(d):
+                rc = ws.cell(row=r, column=4, value=d.get("porcentaje"))
+                rc.number_format = FMT_PCT
+                bc = ws.cell(row=r, column=5, value=f"=SUM(F{primera}:F{r - 1})" if r > primera else 0)
+                bc.font = f()
+                bc.comment = Comment(t["base_pct"], "ATRIO")
+            else:
+                rc = ws.cell(row=r, column=4, value=d.get("rendimiento"))
+                rc.number_format = "#,##0.000"
+                bc = ws.cell(row=r, column=5, value=d.get("precio"))
+                bc.font = f(color=AZUL)
+                if d.get("precio") is None:
+                    bc.fill = relleno(C_AMAR)
+            rc.font = f(color=AZUL)
+            bc.number_format = FMT_EUR
+            im = ws.cell(row=r, column=6, value=f"=ROUND(D{r}*E{r},2)")
+            im.font = f()
+            im.number_format = FMT_EUR
+            r += 1
+        etiqueta = f"{t['precio_total']} {p['ud']}"
+        ws.cell(row=r, column=3, value=etiqueta).font = f(bold=True)
+        ws.cell(row=r, column=3).alignment = Alignment(horizontal="right")
+        tot = ws.cell(row=r, column=6, value=f"=ROUND(SUM(F{primera}:F{r - 1}),2)")
+        tot.font = f(bold=True)
+        tot.number_format = FMT_EUR
+        tot.border = B_TOP_M
+        notas = [x for x in (p.get("fuente_precio") and f"{p['fuente_precio']}",
+                             p.get("precio_base") is not None and f"{t['precio_base']}: {p['precio_base']:.2f} €") if x]
+        if notas:
+            tot.comment = Comment("\n".join(notas), "ATRIO")
+        refs[p["codigo"]] = f"'{nombre}'!$F${r}"
+        r += 2
+    return refs
+
+
+# ---------------------------------------------------------------------------
+# Generación principal
+# ---------------------------------------------------------------------------
+def generar(datos: dict, salida: Path, estilo: str = "cype", idioma: str = "es", con_precios: bool | None = None,
+            base: Path | None = None, exportar_bc3: bool = False) -> dict:
+    avisos = []
+    if base:
+        from bc3 import Base, completar_desde_base
+        avisos = completar_desde_base(datos, Base(base))
+    validar(datos)
+    if con_precios is None:
+        con_precios = datos.get("parametros", {}).get("con_precios", True)
+    t = TXT[idioma]
+    despacho = cfg_despacho()
+    proyecto = datos.get("proyecto", {})
+    control = calcular(datos)
+    wb = Workbook()
+    hoja_datos(wb, datos, t, despacho, estilo, idioma)
+    ref_precio = hoja_justificacion(wb, datos, t, despacho) if con_precios else {}
+
+    anchos_med = [12, 6, 48, 8, 9, 9, 9, 11, 11]
+    if estilo == "cype" and con_precios:
+        nombre_med = t["h_med_pres"]
+        ws = wb.create_sheet(nombre_med)
+        preparar_hoja(ws, anchos_med + [11, 14], t["tit_med_pres"], proyecto, t, despacho, horizontal=True)
+        cabecera_columnas(ws, 5, [t["codigo"], t["ud"], t["resumen"], t["uds"], t["largo"], t["ancho"], t["alto"],
+                                  t["parcial"], t["cantidad"], t["precio"], t["importe"]], 4)
+        esc = Escritor(ws, t, con_precios=True, ref_precio=ref_precio)
+        for cap in datos["capitulos"]:
+            esc.capitulo(cap)
+        hoja_pres, ref_cap = nombre_med, esc.ref_cap
+        # en CYPE el precio está en la fila de total de la partida, la única con Cantidad (col. I)
+        rng = (f"'{nombre_med}'!$I$6:$I${esc.fila}", f"'{nombre_med}'!$J$6:$J${esc.fila}")
+    else:
+        nombre_med = t["h_med"]
+        ws = wb.create_sheet(nombre_med)
+        preparar_hoja(ws, anchos_med, t["tit_med"], proyecto, t, despacho, horizontal=False)
+        cabecera_columnas(ws, 5, [t["codigo"], t["ud"], t["resumen"], t["uds"], t["largo"], t["ancho"], t["alto"],
+                                  t["parcial"], t["cantidad"]], 4)
+        esc = Escritor(ws, t, con_precios=False)
+        for cap in datos["capitulos"]:
+            esc.capitulo(cap)
+        hoja_pres, ref_cap, rng = None, None, None
+        if con_precios:  # estilo itec
+            hoja_pres = t["h_pres"]
+            wp = wb.create_sheet(hoja_pres)
+            preparar_hoja(wp, [6, 13, 6, 58, 11, 11, 14], t["tit_pres"], proyecto, t, despacho)
+            cabecera_columnas(wp, 5, [t["num"], t["codigo"], t["ud"], t["descripcion"], t["precio"], t["cantidad"], t["importe"]], 5)
+            ep = EscritorPresupuestoITEC(wp, t, nombre_med, esc.ref_cantidad, ref_precio)
+            for cap in datos["capitulos"]:
+                ep.capitulo(cap)
+            ref_cap = ep.ref_cap
+            rng = (f"'{hoja_pres}'!$C$6:$C${ep.fila}", f"'{hoja_pres}'!$E$6:$E${ep.fila}")
+
+    if con_precios:
+        hoja_resumen(wb, datos, t, despacho, hoja_pres, ref_cap, rng, idioma, control)
+    hoja_fuentes(wb, datos, t, despacho, nombre_med, esc.ref_cantidad, control["sin_precio"], con_precios)
+
+    if ref_precio:  # la justificación de precios, al final (tras el resumen y las fuentes)
+        wj = wb[t["h_just"]]
+        wb._sheets.remove(wj)
+        wb._sheets.append(wj)
+    wb.properties.creator = despacho.get("despacho", {}).get("razon_social", "ATRIO PROJECT, S.L.")
+    wb.properties.title = proyecto.get("titulo", "")
+    wb.active = 1
+    salida.parent.mkdir(parents=True, exist_ok=True)
+    wb.save(salida)
+    control["salida"] = str(salida)
+    control["con_precios"] = con_precios
+    control["avisos"] = avisos
+    if exportar_bc3:
+        from bc3 import exportar
+        idx = {}
+
+        def rec(cap):
+            for s in cap.get("subcapitulos", []):
+                rec(s)
+            for p in cap.get("partidas", []):
+                idx[p["codigo"]] = p
+        for cap in datos["capitulos"]:
+            rec(cap)
+        control["bc3"] = str(exportar(datos, salida.with_suffix(".bc3"), lambda c: precio_unitario(idx[c])))
+    return control
+
+
+def informe_texto(c: dict) -> str:
+    def eur(x):
+        return f"{x:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
+    lineas = [f"Generado: {c['salida']}", "", "Partidas:"]
+    for p in c["partidas"]:
+        pr = "SIN PRECIO" if p["precio"] is None else eur(p["precio"])
+        cant = eur(p["cantidad"])[:-2]
+        lineas.append(f"  {p['codigo']:<14} {cant:>12} {p['ud']:<4} × {pr:>14} = {eur(p['importe']):>14}")
+    if c["con_precios"]:
+        lineas += ["", "Capítulos:"]
+        lineas += [f"  {k['codigo']:<6} {k['titulo'][:50]:<50} {eur(k['importe']):>16}" for k in c["capitulos"]]
+        lineas += ["", f"  PEM            {eur(c['pem']):>16}", f"  GG             {eur(c['gg']):>16}",
+                   f"  BI             {eur(c['bi']):>16}", f"  Base IVA       {eur(c['base_iva']):>16}",
+                   f"  IVA            {eur(c['iva']):>16}", f"  TOTAL          {eur(c['total']):>16}"]
+        if c["sin_precio"]:
+            lineas += ["", f"AVISO: {len(c['sin_precio'])} partida(s) sin precio: {', '.join(c['sin_precio'])}"]
+        if c.get("difiere_de_base"):
+            lineas += [f"AVISO: precio del descompuesto distinto del precio de la base en: {', '.join(c['difiere_de_base'])} (revisar redondeos o modificaciones)"]
+    for av in c.get("avisos", []):
+        lineas.append(f"AVISO base: {av}")
+    if c.get("bc3"):
+        lineas.append(f"Exportado FIEBDC-3: {c['bc3']}")
+    return "\n".join(lineas)
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description="Mediciones y presupuesto de obra (JSON → .xlsx editable, formato CYPE / ITEC).")
+    ap.add_argument("entrada", type=Path, help="JSON de mediciones (docs/FORMATO_MEDICIONES.md)")
+    ap.add_argument("-o", "--salida", type=Path, help="Fichero .xlsx (por defecto, junto al JSON)")
+    ap.add_argument("--estilo", choices=["cype", "itec"], help="Formato de listado (por defecto: parametros.estilo o cype)")
+    ap.add_argument("--idioma", choices=["es", "ca"], help="Idioma (por defecto: parametros.idioma o es)")
+    ap.add_argument("--sin-precios", action="store_true", help="Solo mediciones, sin precios ni resumen económico")
+    ap.add_argument("--base", type=Path, help="Base de precios .bc3 (CYPE / BEDEC) para las partidas con ref_base")
+    ap.add_argument("--bc3", action="store_true", help="Exportar también .bc3 (FIEBDC-3) para Arquímedes / TCQ")
+    ap.add_argument("--json", action="store_true", help="Informe de control en JSON")
+    a = ap.parse_args(argv)
+    try:
+        datos = json.loads(a.entrada.read_text(encoding="utf8"))
+    except (OSError, json.JSONDecodeError) as e:
+        print(f"ERROR leyendo {a.entrada}: {e}", file=sys.stderr)
+        return 2
+    par = datos.get("parametros", {})
+    estilo = a.estilo or par.get("estilo", "cype")
+    idioma = a.idioma or par.get("idioma", "ca" if estilo == "itec" else "es")
+    salida = a.salida or a.entrada.with_suffix(".xlsx")
+    try:
+        ctrl = generar(datos, salida, estilo, idioma, False if a.sin_precios else None,
+                       base=a.base or (RAIZ / par["base_bc3"] if par.get("base_bc3") else None), exportar_bc3=a.bc3)
+    except ErrorDatos as e:
+        print(f"ERROR en los datos: {e}", file=sys.stderr)
+        return 1
+    print(json.dumps(ctrl, ensure_ascii=False, indent=2) if a.json else informe_texto(ctrl))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

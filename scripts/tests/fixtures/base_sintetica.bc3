@@ -1,0 +1,11 @@
+~V|ATRIO TEST|FIEBDC-3/2020|Prueba|Base sintética de test|ANSI||2|||
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|BASE##||Base sintética|||0|
+~C|XTP010|m²|Tabique sintético de placa de yeso laminado|23.63|010126|0|
+~T|XTP010|Tabique sintético de prueba formado por placas de yeso laminado sobre perfilería de acero galvanizado. Incluye: Replanteo. Montaje.|
+~D|XTP010|xmt001\1\2.1\xmo001\1\0.5\%0200\1\2\|
+~C|xmt001|m²|Placa sintética 15 mm|5.20|010126|3|
+~C|xmo001|h|Oficial 1ª sintético|24.50|010126|1|
+~C|%0200|%|Medios auxiliares|||0|
+~C|XPT020|m²|Pintura plástica sintética sobre yeso|6.86|010126|0|
+~D|XPT020|xmo001\1\0.28\|

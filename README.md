@@ -22,13 +22,16 @@ No sustituye al profesional: **calcula plazos, califica el acto, diagnostica por
 │   ├── calcular_plazos.py     # Plazos art. 30 y 43.2 LPACAP con calendario de festivos                 [operativo]
 │   ├── extraer_pdf.py         # Texto/OCR de notificaciones + detección de datos clave → JSON          [operativo]
 │   ├── generar_docx.js        # .md estructurado → .docx formato ATRIO (Node.js + docx)                [operativo]
+│   ├── generar_mediciones.py  # JSON de mediciones → .xlsx editable formato CYPE / ITEC (+ .bc3)        [operativo]
+│   ├── bc3.py                 # Lectura de bases FIEBDC-3 (Generador de Precios, BEDEC) y exportación    [operativo]
 │   └── tests/                 # 43 tests (pytest): plazos, extracción, docx y plantillas
 ├── expedientes/
 │   └── _EJEMPLO/              # Caso real anonimizado para la prueba de la FASE 4
 ├── docs/
 │   ├── PROMPT_INICIAL.md      # Plan de construcción por fases
 │   └── FORMATO_MD.md          # Formato del .md estructurado que consume generar_docx.js
-├── .claude/commands/          # Comandos /nuevo, /analizar, /redactar, /plazo, /correo, /cronologia     [FASE 5]
+├── .claude/agents/mediciones.md  # Subagente de mediciones y presupuestos (Excel CYPE / ITEC)
+├── .claude/commands/          # Comandos /nuevo, /analizar, /redactar, /plazo, /correo, /cronologia, /mediciones
 ├── requirements.txt           # Dependencias Python (pdfplumber, pytesseract, Pillow)
 ├── requirements-dev.txt       # Dependencias de test (pytest, reportlab, python-docx)
 └── package.json               # Dependencia Node (docx)
@@ -56,6 +59,20 @@ Después, completar los campos `[●RELLENAR]` de `config/despacho.json` (NIF de
 3. **Análisis** (`/analizar AT2607`): ingesta → `FICHA.md` → `CRONOLOGIA.md` → calificación procedimental → diagnóstico por bloques → estrategia. El agente se detiene con las preguntas bloqueantes (la primera, siempre, la fecha de notificación).
 4. **Redacción** (`/redactar AT2607 <instrumento>`): si el instrumento pedido no es el procedente, el agente lo dice antes de redactar. Genera en `salida/` el escrito `.docx`, el correo al cliente, el índice de documentos y la nota interna con las comprobaciones previas al registro.
 5. **Registro**: lo hace el profesional, tras revisar y firmar.
+
+## Agente de mediciones y presupuestos
+
+Subagente `mediciones` (`.claude/agents/mediciones.md`), invocable con `/mediciones <REF> [cype|itec] [es|ca]`. A partir de planos, memorias técnicas o datos escritos:
+
+1. Inventaría las unidades de obra y las redacta como partidas al modo del **Generador de Precios de CYPE** o de **BEDEC/TCQ (ITEC)**: unidad normalizada, resumen, texto largo con «Incluye:» y criterio de medición.
+2. Si se le da una base **FIEBDC-3 (.bc3)** exportada de CYPE o de BEDEC, usa sus partidas reales (código, texto, descompuesto y precio): `python3 scripts/bc3.py buscar base.bc3 "tabique yeso"`. Sin base, no inventa códigos ni precios.
+3. Escribe el JSON de mediciones (`docs/FORMATO_MEDICIONES.md`) y genera el Excel:
+
+```bash
+python3 scripts/generar_mediciones.py expedientes/AT2607/mediciones/mediciones.json -o expedientes/AT2607/salida/AT2607_mediciones.xlsx --estilo cype --bc3
+```
+
+El Excel es totalmente editable (parciales, cantidades, importes, capítulos, resumen, GG, BI e IVA son fórmulas), con hojas de datos, presupuesto y mediciones (CYPE) o amidaments + pressupost (ITEC), resumen con importe en letra, justificación de precios y fuentes e hipótesis por partida. El logotipo se toma de `config/logo_atrio.png` si existe.
 
 ## Calendario de festivos
 

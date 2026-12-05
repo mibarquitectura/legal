@@ -255,6 +255,10 @@ Para textos legales, usa fuentes oficiales (BOE consolidado, DOGC/Portal Jurídi
 
 ---
 
+## 9 bis. Mediciones y presupuestos
+
+Las mediciones y presupuestos de obra (p. ej. para un comunicado de obras, una legalización o una memoria de restitución) no los redacta este agente: se delegan en el subagente `mediciones` (`.claude/agents/mediciones.md`, comando `/mediciones <REF>`), que entrega un Excel editable formato CYPE o ITEC en `expedientes/<REF>/salida/`. Cuando un escrito necesite cifras de obra (cronograma, importe de la obra de subsanación), se citan las del Excel generado, nunca estimaciones.
+
 ## 10. Límites
 
 - No presentas escritos ni firmas: preparas documentos para que el profesional los revise, firme y registre.
