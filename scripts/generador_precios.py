@@ -48,7 +48,8 @@ HOSTS = {"generadordeprecios.info", "www.generadordeprecios.info"}
 PAUSA_S = 1.0
 _ultima_peticion = 0.0
 
-RE_CODIGO_URL = re.compile(r"/([A-Z]{2,4}\d{3})_[^/]*\.html$")
+RE_CODIGO_URL = re.compile(r"/([0-9A-Z]{2,4}\d{3})_[^/]*\.html$")
+RE_CODIGO = re.compile(r"^[0-9A-Z]{2,4}\d{3}$")
 TIPOS_SECCION = {"materiales": "material", "mano de obra": "mano de obra", "maquinaria": "maquinaria",
                  "equipo y maquinaria": "maquinaria"}
 
@@ -175,10 +176,17 @@ def ficha(url: str, ci: float | None = None, refrescar: bool = False) -> dict:
     url = normalizar_url(url)
     pagina = descargar(url, refrescar)
     m = RE_CODIGO_URL.search(url)
-    if not m:
-        raise ErrorFicha(f"la URL no es la de una partida (código XXX000 en el nombre): {url}")
-    codigo = m.group(1)
     lineas = lineas_texto(pagina)
+    if m:
+        codigo = m.group(1)
+    elif re.search(r"(_\d+){2,}\.html$", url):
+        # Variantes (…_0_1_0_0.html): el código no figura en la URL, sí en la cabecera de la ficha.
+        cand = [l for i, l in enumerate(lineas) if RE_CODIGO.match(l) and "Precio" in lineas[i + 1:i + 12]]
+        if not cand:
+            raise ErrorFicha(f"la URL no es la de una partida (código XXX000 en el nombre ni en la ficha): {url}")
+        codigo = cand[0]
+    else:
+        raise ErrorFicha(f"la URL no es la de una partida (código XXX000 en el nombre): {url}")
     try:
         # bloque de cabecera de la ficha: «CÓDIGO / resumen / descripción / Precio / 70,62€ / m²»
         i_cod = next(i for i, l in enumerate(lineas)
