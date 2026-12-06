@@ -10,6 +10,8 @@ mediciones del expediente con estos argumentos: $ARGUMENTS
   bases .bc3). Si el usuario ha dado los datos en la conversación, pásaselos al subagente
   literalmente.
 - Estilo por defecto: `cype` en castellano; `itec` implica catalán salvo indicación.
+- Precios: por defecto `precios-en-blanco` (casillas vacías para el contratista); `sin-precios` solo si se pide.
+- Si faltan la REF o la documentación, indícalo y remite a `/ayuda-mediciones`.
 - Salida: `expedientes/<REF>/mediciones/mediciones.json` y
   `expedientes/<REF>/salida/<REF>_mediciones.xlsx` (y `.bc3` si se pide).
 

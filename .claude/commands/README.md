@@ -11,3 +11,4 @@ Comandos personalizados de uso diario (se crean en la FASE 5):
 | `/correo <REF>` | Correo al cliente. |
 | `/cronologia <REF>` | Muestra y actualiza la cronología. |
 | `/mediciones <REF> [cype\|itec] [es\|ca]` | Mediciones y presupuesto en Excel editable (subagente `mediciones`). |
+| `/ayuda-mediciones [duda]` | Guía de uso del agente de mediciones para los técnicos (`docs/GUIA_MEDICIONES.md`). |
