@@ -4,13 +4,19 @@ Base documental del agente `consulta-terrasses` (`.claude/agents/consulta-terras
 
 ## AVISO DE VIGENCIA (leer antes de usar)
 
-El texto de la Ordenança que hay en este corpus es el de la **aprobación definitiva de 20 de diciembre de 2013** (en vigor desde el 1 de enero de 2014). La Ordenança ha sido modificada después por acuerdos del Plenari del Consell Municipal de **1 de abril de 2016, 29 de junio de 2018 (BOPB 12-07-2018), 23 de diciembre de 2021 (BOPB 29-12-2021) y 25 de febrero de 2022**. Estas fechas proceden de una búsqueda web hecha el 2026-12-23; los textos modificados **no están en el corpus** y no se han podido descargar (hosts oficiales `bcnroc.ajuntament.barcelona.cat` y `bop.diba.cat` no accesibles desde el entorno).
+El texto de la Ordenança que hay en este corpus es el de la **aprobación definitiva de 20 de diciembre de 2013** (en vigor desde el 1 de enero de 2014). La Ordenança ha sido modificada después por acuerdos del Plenari del Consell Municipal de **1 de abril de 2016, 29 de junio de 2018 (BOPB 12-07-2018), 23 de diciembre de 2021 (BOPB 29-12-2021) y 25 de febrero de 2022**. Estas fechas proceden de una búsqueda web hecha el 2026-12-23; los textos modificados **no están en el corpus**. El 2026-12-23 se intentó descargarlos desde el entorno (hosts ya permitidos en la red del entorno) sin éxito: el repositorio jurídico municipal `bcnroc.ajuntament.barcelona.cat` responde con bloqueo por límite de peticiones a clientes automáticos y `bop.diba.cat` corta la conexión. Hay que descargarlos a mano desde un navegador.
 
 Consecuencias:
 
 1. Todo valor numérico (módulos, distancias, paso libre, horarios, plazos, sanciones) tomado de este corpus es **"según texto 2013"** y debe cotejarse con el texto consolidado vigente antes de usarse en un proyecto, una solicitud o un escrito. La modificación de 2018 afectó precisamente a las condiciones de ocupación y distancias; las de 2021-2022 a las terrazas en calzada.
 2. El Manual Operatiu (aprobado por decreto de Alcaldía de 26-02-2015) interpreta el texto de 2013; su calendario de implantación 2014-2018 es histórico.
 3. Las ordenaciones singulares del corpus pueden haber sido modificadas o sustituidas; comprobar la versión vigente en la web del distrito o en el BOPB.
+
+Dónde encontrarlos (localizado por búsqueda web, sin abrir):
+
+- Registro de la Ordenança en el repositorio municipal, con las versiones "text consolidat" 2018 y 2021 y la versión en castellano: `https://bcnroc.ajuntament.barcelona.cat/jspui/handle/11703/86856`
+- Modificación de 2018 (anuncio BOPB de 12-07-2018 y acuerdo en la Gaseta Municipal): registro `https://bcnroc.ajuntament.barcelona.cat/jspui/handle/11703/110274`
+- Anuncios BOPB relacionados: `https://bop.diba.cat/anuncio/ver-pdf/608303`, `.../469956`, `.../3724276`, `.../3897524` y `https://bop.diba.cat/anuncio/descargar-pdf/3248667`
 
 **Pendiente del despacho:** aportar el texto consolidado vigente de la Ordenança (y, si existen, las ordenaciones singulares actualizadas y las de otros ámbitos en los que se trabaje). Al incorporarlo: añadir PDF en `fuentes/`, extraer a `texto/`, rehacer `guia-rapida_*.md` y retirar este aviso.
 
