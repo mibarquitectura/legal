@@ -1,0 +1,4480 @@
+# Texto extraído de manual-operatiu_2022_text-refos.pdf (99 páginas). Los esquemas y planos solo están en el PDF.
+
+===== pàg. 1 =====
+A
+Ajuntament de Barcelona. Institut Municipal del Paisatge Urbà i la Qualitat de Vida
+
+  https://bop.diba.cat
+  ANUNCI
+
+L’ Alcaldessa de Barcelona en data 15 de juliol de 2022 ha adoptat la següent resolució:
+
+  Pàg. 1-99
+Primer. RESOLDRE les al·legacions formulades durant el tràmit d’informació pública de
+l’aprovació inicial de la Modificació del Manual Operatiu de Terrasses, aprovada per
+Decret d’Alcaldia de 26 de febrer de 2015, de conformitat amb l’informe emès per l’Institut
+
+  CVE 202210108126
+Municipal del Paisatge Urbà que es dona per reproduït i que s’incorpora a aquest acord a
+efectes de motivació..
+
+Segon. APROVAR DEFINITIVAMENT la modificació del Manual Operatiu de Terrasses,
+aprovat per Decret d’Alcaldia de 26 de febrer de 2015.
+
+Tercer. DEROGAR TOTALMENT la Instrucció Interpretativa de l’Ordenança de
+
+  Data 19-7-2022
+terrasses, aprovada per la Gerència Municipal el 4 de maig de 2022 i publicada a la
+Gaseta Municipal en la mateixa data.
+
+Quart. PUBLICAR el present acord així com el text íntegre de la Modificació del Manual
+
+  Butlletí Oficial de la Província de Barcelona
+Operatiu de Terrasses en el Butlletí Oficial de la Província de Barcelona (BOPB), en la
+Gaseta Municipal i a la seu electrònica de l’Ajuntament.
+
+Cinquè. NOTIFICAR aquest acord als interessats amb trasllat del text de la modificació i
+de l’informe resposta de les al·legacions.
+
+Barcelona, 18 de juliol de 2022
+
+El secretari delegat de l’Institut Municipal del Paisatge Urbà i la Qualitat de Vida, Alejandro
+Mateos Alonso
+  B
+
+  1
+
+===== pàg. 2 =====
+Projecte de decret de modificació del manual operatiu de l’Ordenança de terrasses,
+aprovat per Decret d’Alcaldia de 26 de febrer de 2015
+
+  A
+  https://bop.diba.cat
+Preàmbul
+
+El vigent manual operatiu de terrasses va ser aprovat per Decret d’Alcaldia el 26 de febrer de
+2015, en desenvolupament de l’acord del Plenari del Consell Municipal de 20 de desembre de
+2013, d’aprovació de l’Ordenança de terrasses. Des del moment de la seva aprovació el manual
+operatiu no ha sofert cap modificació, mentre que l’Ordenança de terrasses ha estat modificada
+per acords del Plenari del Consell Municipal de l’1 d’abril de 2016, 29 de juny de 2018, 23 de
+
+  Pàg. 2-99
+desembre de 2021 i 25 de febrer de 2022.
+
+La primera modificació de l’Ordenança de terrasses acordada pel Plenari del Consell Municipal l’1
+d’abril de 2016, va afectar a la composició de la Comissió Tècnica de Terrasses i al regim
+
+  CVE 202210108126
+transitori vigent.
+
+La segona modificació de l’Ordenança de terrasses acordada pel Plenari del Consell Municipal el
+29 de juny de 2018, va tenir una abast molt més ampli i va comportar entre d’altres la supressió de
+les ordenacions singulars i les distribucions prèvies en favor de noves figures: les zones de criteris
+territorials i les zones d’excel·lència, la flexibilització de les distàncies, la creació de la Ponència
+Tècnica de Terrasses, així com d’altres canvis procedimentals.
+
+  Data 19-7-2022
+La tercera modificació de l’Ordenança de terrasses acordada pel Plenari del Consell Municipal el
+23 de desembre de 2021, s’ha centrat en l’habilitació de la calçada com a espai apte per a
+l’atorgament de llicències de terrasses prèvia instal·lació de plataformes homologades.
+
+La darrera modificació de l’Ordenança de terrasses acordada pel Plenari del Consell Municipal el
+
+  Butlletí Oficial de la Província de Barcelona
+22 de febrer de 2022, únicament amplia el règim transitori aprovat a l’anterior modificació de 23 de
+desembre de 2021, a fi de facilitar l’adaptació al nou règim ordinari de les llicències de terrasses
+atorgades de forma extraordinària motivades per la situació de pandèmia viscuda.
+
+Els canvis soferts per l’Ordenança de terrasses fan pales la necessitat d’adaptar el manual
+operatiu a fi de que pugui continuar sent una eina útil per a l’aplicació d’aquesta.
+
+En aquest sentit i de conformitat amb els canvis efectuats a l’Ordenança de terrasses podem
+establir que els principals canvis que es donen al manual operatiu són els següents:
+
+En primer lloc, es suprimeix el Bloc IV referent a la redacció de les ordenacions singulars i
+distribucions prèvies i es suprimeixen igualment les mencions que es fan a aquestes figures en els
+diferents apartats del manual. S’elimina igualment el Bloc V que regulava el procés d’implantació
+de l’Ordenança.
+
+En segon lloc, s’incorporen al manual operatiu els criteris interpretatius tant a nivell escrit com
+  B
+
+gràfic, per a la correcta instal·lació de les terrasses a la calçada mitjançant plataformes.
+
+  2
+
+===== pàg. 3 =====
+Per últim, s’introdueixen modificacions pel que fa a la interpretació de la capacitat d’ocupació de
+les terrasses, augmentant els marges de flexibilitat de conformitat amb els canvis introduïts a
+
+  A
+l’Ordenança de terrasses.
+
+El contingut de la proposta de modificació del manual operatiu de l’Ordenança de terrasses, que
+
+  https://bop.diba.cat
+es presenta, afecta els següents apartats:
+
+1. Presentació del manual operatiu:
+
+1.1. S’afegeix al primer paràgraf de la presentació el següent redactat a fi de recollir les quatre
+
+  Pàg. 3-99
+modificacions aprovades pel Plenari Municipal de l’Ordenança de terrasses posteriors a
+l’aprovació del manual operatiu:
+
+  “i modificada per acords del Plenari del Consell Municipal de l’1 d’abril de 2016, 29 de juny
+
+  CVE 202210108126
+  de 2018, 23 de desembre de 2021 i 25 de febrer de 2022”.
+
+1.2. Es suprimeix el bloc IV: processos de redacció de les distribucions prèvies i ordenacions
+singulars al haver-se suprimit aquests instruments a l’Ordenança de terrasses.
+
+  Data 19-7-2022
+1.3. Es suprimeix el bloc V: procés d’implantació de l’ordenança.
+
+  Butlletí Oficial de la Província de Barcelona
+1.4. Es modifica la numeració del bloc annexos i documents de referència que passa a tenir el
+següent redactat:
+
+  “BLOC IV: ANNEXOS I DOCUMENTS DE REFERÈNCIA: en el quart i darrer bloc
+  s’annexen documents de referència per a una millor assistència en el procés d’intervenció.”
+
+2. Bloc I: síntesi i conceptes clau de l’ordenança
+
+2.1 Al subapartat 2.1 espais de localització: es suprimeixen les referències a les ordenacions
+singulars i les ordenacions prèvies als carrers de plataforma única, places, porxos, rambles i
+passeigs, front marítim, ports, platges, parcs i jardins, quedant el subapartat redactat de la forma
+següent:
+
+2.1 ESPAIS DE LOCALITZACIÓ
+Les terrasses es poden localitzar en diversos tipus d’espai, i en funció de la seva localització es determinaran les condicions generals de regulació.
+  B
+
+  ESPAIS DE LOCALITZACIÓ
+
+  3
+
+===== pàg. 4 =====
+CARRERS AMB
+  VORERES
+   Carrer en el qual la vorera i la calçada es troben a diferents nivells.
+
+  A
+  DIFERENCIADES DE
+  LA CALÇADA
+
+  https://bop.diba.cat
+   Carrer en el qual no hi ha desnivell entre la vorera i la calçada, tant si existeix una
+  CARRERS DE
+  diferenciació física entre la calçada i la vorera per a vianants com si no (existència de
+  PLATAFORMA
+  fitons, jardineres, etc.).
+  ÚNICA
+
+   Espai públic urbà ampli i descobert delimitat per la trama urbana.
+  PLACES
+
+  Pàg. 4-99
+   Espai (públic o privat) lliure d’ús públic cobert a causa de l’arquitectura d’una edificació.
+  PORXOS
+
+  CVE 202210108126
+   Vial per a vianants de secció ampla que habitualment consta d’arbrat i vorada central.
+  RAMBLES I
+  PASSEIGS
+
+  FRONT MARÍTIM,
+   Front marítim, platges, ports o espais de parcs i jardins.
+  PORTS, PLATGES,
+  PARCS I JARDINS
+
+  Data 19-7-2022
+   Tots aquells espais de domini públic i de titularitat privada o pública on sigui viable la
+  ALTRES ESPAIS
+  localització d’una terrassa (patis interiors d’ús públic, etc.).
+
+2.2 Al subapartat 2.2 tipus d’ordenació, es suprimeix, al haver quedat únicament l’ordenació estàndard
+
+  Butlletí Oficial de la Província de Barcelona
+  fruit de la supressió de les ordenacions singulars i les distribucions prèvies.
+2.3 Al subapartat 2.3 horaris de les terrasses, es suprimeix atès que aquesta matèria ja figura a
+  l’Ordenança de terrasses i es considera reiterativa.
+
+2.4 Com conseqüència de la supressió dels subapartats de l’anterior, el subapartat 2.4 s’enumera
+com a subapartat 2.2.
+
+3. Bloc II: regulació de les instal·lacions de les terrasses
+
+3.1 Apartat 3 Regulació general: normes aplicables a totes les terrasses
+
+3.1.1 Pel que fa al tipus de mòduls es suprimeix la frase: “En cas d’ordenacions singulars o distribucions
+prèvies, es podrien determinar mòduls de mides superiors” i s’introdueix el mòdul plataforma:
+  B
+
+  MÒDUL DE PLATAFORMA:
+  L’ocupació de les terrasses a la calçada ve determinada per un mòdul rectangular amb una superfície equivalent a la del mòdul bàsic (2,25m2).
+
+3.1.2 Pel que fa a la col·locació combinació dels mòduls s’introdueix la següent frase:
+
+  Els mòduls ubicats a les plataformes de calçada només poden ser bàsics, tant en plataformes en xamfrà, com en
+  plataformes en cordó.
+  4
+
+===== pàg. 5 =====
+3.1.3 El subapartat referent al nombre mínim de mòduls queda redactat de la següent manera:
+
+  NOMBRE MÍNIM DE MÒDULS:
+
+  A
+    Nombre mínim de mòduls per terrassa a vorera: 1 mòdul.
+    Nombre mínim de mòduls per terrassa en plataformes de calçada: 2 mòduls bàsics.
+
+  https://bop.diba.cat
+ 3.1.4 El subapartat referent al nivell de tolerància / capacitat d’ocupació queda redactat de la
+ següent manera:
+
+  NIVELL DE TOLERÀNCIA / CAPACITAT D’OCUPACIÓ:
+
+   En cas que la superfície de terrassa permeti N mòduls + 2/3 de mòdul (≤0,50 m), es permetrà una tolerància i s’arrodonirà la
+  fracció a l’alça, sempre que la distància ho permeti. Si la fracció correspon a menys de mig mòdul, no s’aplicarà l’arrodoniment a
+
+  Pàg. 5-99
+  l’alça.
+
+  Exemple: respectant totes les distàncies reguladores de l’Ordenança, dins la superfície de terrassa resultant hi caben 4 mòduls
+  bàsics + ¾ de mòdul bàsic. Aleshores la llicència serà per a 5 mòduls. La tolerància es repartirà entre els dos costats de la
+  terrassa.
+
+  CVE 202210108126
+   En el cas de voreres amb un ample superior a 4,5m es podrà admetre un augment de fins a un metre per a cadascun dels dos
+  laterals. En aquells casos que degut a la configuració de l’espai públic aquesta condició no es pugui implementar, es permetrà una
+  superació màxima de 2m de forma acumulada a un costat. Es mantindran en tot moment les distàncies d’accessos a veïns definides
+  en l’Ordenança.
+  En aquests casos no s’admeten jardineres ni mampares laterals.
+   En el cas de terrasses a calçada, la plataforma s’ubicarà preferentment davant del local i centrades. Es podrà admetre el seu
+
+  Data 19-7-2022
+  desplaçament sempre i quan es mantingui part de la terrassa dins de la projecció del front del local. No s’admetran terrasses
+  desvinculades dels locals.
+
+  Vegeu-ne l’explicació gràfica i detallada a l’annex d’aquest manual.
+
+ 3.1.5 El subapartat referent a la delimitació queda redactat de la següent manera:
+
+  Butlletí Oficial de la Província de Barcelona
+   L’ocupació de la terrassa en vorera ve delimitada per l’espai autoritzat i s’ha de marcar al paviment
+  amb una ratlla de pintura deleble, discontínua, de color blanc o d’un color prèviament autoritzat
+  que s’integri millor en el paisatge, d’un màxim de 0,50 m d’ample.
+   En les terrasses en vorera s’han de senyalitzar les cantonades, els canvis de direcció i les
+  delimitacions rectes amb trams de 0,20 m de llarg, repartides proporcionalment i separades un
+  mínim de 3 m i un màxim de 4,5 m.
+   La línia es pintarà des del límit de terrassa que correspongui per llicència cap enfora, deixant les
+  marques sempre visibles (vegeu-ne el gràfic) en terrasses en vorera.
+
+   En vorera, totes les terrasses estan obligades a delimitar el perímetre de la superfície concedida.
+
+   En el supòsit de les terrasses ubicades a la calçada l’ocupació de la terrassa ve delimitada per
+  l’espai interior dels elements perimetrals de la plataforma.
+
+   En el supòsit de combinació de terrassa a vorera i calçada, el tram de vorera s’ha de senyalitzar
+  B
+
+  segons s’indica a continuació, amb excepció de tot el tram contigu a la plataforma.
+
+   L’ample mínim de les jardineres en vorera serà de 0,30m (dibuix referent a les jardineres).
+
+S’incorpora la imatge gràfica corresponent a l’ample mínim de les jardineres en vorera.
+  5
+
+===== pàg. 6 =====
+JARDINERES
+
+  A
+  https://bop.diba.cat
+  L’ample mínim de les jardineres en vorera serà de 0,30 m
+
+3.1.6 Pel que fa als gràfics referents a les marques de les terrasses s’introdueix a la frase “Mides de
+
+  Pàg. 6-99
+les marques” l’afegit “de vorera” i a la frase: “Les marques de les terrasses es pintaran des de la
+superfície atorgada a la llicència cap enfora, sense que puguin ser tapades per cap element de la
+terrassa.” es modifica igualment afegint l’apartat “en vorera”: “Les marques de les terrasses en vorera
+es pintaran des de la superfície atorgada a la llicència cap enfora, sense que puguin ser tapades per
+
+  CVE 202210108126
+cap element de la terrassa.”
+
+3.1.7 Pel que fa a la capacitat d’ocupació, la capacitat mínima i màxima queda redactada de la
+següent manera:
+
+  CAPACITAT MÍNIMA / MÀXIMA:
+
+  o  Capacitat mínima: 1 mòdul (bàsic o reduït) en el cas de terrasses a voreres i 2 mòduls bàsics a calçada.
+
+  Data 19-7-2022
+  o  La capacitat màxima vindrà definida per:
+  1.  Les condicions d’accessibilitat que calgui aplicar per normativa segons la capacitat interior del local i de la terrassa..
+  2.  El nombre i la tipologia de sanitaris condiciona la capacitat total (annex V de l’Ordenança municipal de les activitats i
+  establiments de concurrència pública de Barcelona).
+  3.  Les limitacions de distàncies i ubicació establertes a la Ordenança de Terrasses,, tot respectant el caràcter orientatiu de les
+  distàncies contingudes a l’Annex I.
+
+  Butlletí Oficial de la Província de Barcelona
+  En el cas d’establiments assimilats als de restauració, inclosos els alimentaris especialistes amb degustació, els són
+  d’aplicació les obligacions establertes per la normativa sectorial que els resulti d’aplicació.
+
+  Tolerància de capacitat màxima: es permet arrodonir el nombre de mòduls a l’alça amb un increment d’un màxim de 3 persones més.
+
+3.1.8 Es suprimeix el subapartat referit a establiments de comerç alimentari especialista amb
+degustació
+
+3.1.9 Pel que fa al nivell de tolerància respecte de les superfícies d’implantació de la terrassa
+s’introdueix el següent paràgraf:
+  B
+
+  6
+
+===== pàg. 7 =====
+ En el cas de voreres amb un ample superior a 4,5m es podrà admetre un augment de fins a un metre per a cadascun dels dos
+  laterals. En aquells casos que degut a la configuració de l’espai públic aquesta condició no es pugui implementar, es permetrà
+  una superació màxima de 2m de forma acumulada a un costat. Es mantindran en tot moment les distàncies d’accessos a veïns
+
+  A
+  definides en l’Ordenança.
+
+  https://bop.diba.cat
+3.1.10 Pel que fa a les condicions per a la instal·lació de les instal·lacions elèctriques s’afegeix
+una frase al primer paràgraf: “i la urbanització integri el pas de la instal·lació corresponent.” Pel
+que fa a les instal·lacions elèctriques aèries es suprimeix la següent frase: “Les instal·lacions
+elèctriques aèries s’han de retirar diàriament en el moment del tancament de la terrassa.” i es
+suprimeixen els dos paràgrafs referents a les llicències amb transitorietat. Pel que fa a la sol·licitud
+de soterrament de les línies elèctriques i ancoratge de para-sols es substitueix al darrer paràgraf
+que passa a tenir el següent redactat: “Per a les instal·lacions elèctriques, s’aportarà el projecte
+
+  Pàg. 7-99
+elèctric de baixa tensió d’acord amb l’art. 8 de l’Ordenança de terrasses vigent.”
+
+Apartat 4 Requisits bàsics de localització i regulació respecte a l’entorn urbà.
+
+  CVE 202210108126
+3.1.11  El subapartat 4.1 requisits bàsics de localització queda redactat de la forma següent:
+
+4.1. REQUISITS BÀSICS DE LOCALITZACIÓ
+Per a terrasses en vorera:
+
+Les terrasses de vorera s’han de situar sempre al límit de la calçada, respectant les distàncies reguladores del punt 4.2.
+d’aquest manual, i no s’han de situar adossades a la façana, tret dels supòsits previstos a l’article 11.3 de l’OT. Per tant,
+en qualsevol espai d’ús o domini públic queda prohibida la situació de la terrassa adossada a la façana del local, llevat
+de les excepcions següents:
+
+  Data 19-7-2022
+EXCEPCIONS:
+
+Excepció 1: es podrà situar la terrassa adossada a façana en el cas de xamfrà si i només si es compleix tota la regulació de l’Ordenança i, amb
+especial atenció, les condicions dels elements de senyalització per tal de permetre a les persones cegues o amb dificultat visual seguir el seu camí
+sense dificultats.
+
+  Butlletí Oficial de la Província de Barcelona
+La disposició de terrasses adossades a la façana, la qual ha d’estar fonamentada, requereix, en tot cas, d’un informe favorable de la Ponència
+Tècnica de Terrasses i d’un informe favorable de l’Institut Municipal de Persones amb Discapacitat i que s’adoptin les mesures oportunes per
+garantir l’itinerari de vianants accessible, les quals s’han de fixar a la llicència corresponent, i el seu cost l’ha d’assumir el titular de la llicència.
+
+La longitud màxima de la terrassa a vorera ve determinada per la projecció de la façana que ocupa l’establiment.
+
+  L = amplada de la vorera
+  Terrassa amb mòdul bàsic: mínim L = 4,60 m
+  Terrassa amb mòdul reduït: mínim L = 3,40 m
+
+  d = 50% de L (justificadament entre el 40% i el
+  60%) i no inferior a 1,80 m
+  B
+
+  7
+
+===== pàg. 8 =====
+La terrassa a vorera se situarà al límit de la calçada, deixant les distàncies de separació mínimes que determina l’Ordenança.
+
+  A
+  https://bop.diba.cat
+  Pàg. 8-99
+  CVE 202210108126
+En carrers de vorera diferenciada s’ha de mantenir un espai lliure de pas, preferentment entre la façana i la terrassa que, de forma orientativa, és
+del 50% (justificadament entre el 40% i el 60%) de l’amplada total de la vorera.
+
+  Data 19-7-2022
+Es contempla una tolerància relativa a la longitud màxima de la terrassa:
+En cas que la superfície de terrassa permeti N mòduls + 2/3 de mòdul (o superior), s’arrodonirà la fracció a l’alça, sempre que la distància per
+col·locar un mòdul més no superi els 0,50 m.
+
+Exemple: respectant les totes distàncies reguladores de l’Ordenança, dins la superfície de terrassa resultant hi caben 4 mòduls bàsics + ¾ de
+mòdul bàsic. Aleshores la llicència serà per a 5 mòduls bàsics.
+
+  Butlletí Oficial de la Província de Barcelona
+  si la SUPERFÍCIE TERRASSA = N mòduls + 2/3 mòdul (o superior),
+  aleshores SUPERFÍCIE TERRASSA = N mòduls + 1
+
+  B
+
+  8
+
+===== pàg. 9 =====
+9
+  Butlletí Oficial de la Província de Barcelona  Data 19-7-2022  CVE 202210108126  Pàg. 9-99  https://bop.diba.cat
+  B  A
+
+===== pàg. 10 =====
+En el cas de voreres d’amplada superior a 4,5m, la distància que es pot sobrepassar respecte del front de façana pot arribar a ser fins a 1m, Allà on
+  la configuració de l’espai públic no permeti implementar-ho, es permetrà fins a un màxim de 2m de forma acumulada a un costat
+
+  A
+  https://bop.diba.cat
+  Pàg. 10-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+Les terrasses s’han d’instal·lar segons les condicions que es defineixen a la taula adjunta.
+
+  SITUACIÓ ESPECIAL (ESTABLIMENTS CONFRONTATS)
+  SITUACIÓ GENERAL
+  (art. 9)
+
+  Si la longitud d’ambdós espais ocupats de forma contínua per les
+  En els casos estàndard, la terrassa de vorera s’haurà
+  terrasses mesurada en paral·lel a la façana supera els 10 m, les
+  d’instal·lar dins de la delimitació autoritzada sense
+  terrasses hauran de mantenir entre elles una separació útil mínima
+  ultrapassar els límits interiors del local.
+  d’1,80 m, llevat que la llicència contingui disposicions diferents.
+
+  L = amplada vorera. Mínim L = 3,60 m
+  d = longitud d’ambdós espais ocupats de forma contínua per
+  B
+
+  10
+
+===== pàg. 11 =====
+A
+  https://bop.diba.cat
+  Pàg. 11-99
+  CVE 202210108126
+.
+
+Per a terrasses en calçada:
+
+Longitud orientativa de la plataforma:
+Si està situada en un cordó de serveis d’aparcament en línia serà, orientativament, d’un mínim de 4,4m i d’un màxim de 10,5m.
+Si està situada en aparcament de xamfrà, bateria o semibateria serà, orientativament, d’un mínim de 3,50m i d’un màxim de 6,50m.
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  11
+
+===== pàg. 12 =====
+A
+  https://bop.diba.cat
+  Pàg. 12-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+La terrassa a calçada podrà admetre el seu desplaçament sempre i quan es mantingui part de la terrassa dins la projecció del front del local i
+podrà ocupar el front d’accessos veïns. En cap cas s’admetran terrasses desvinculades dels locals.
+
+  B
+
+  12
+
+===== pàg. 13 =====
+SITUACIÓ ESPECIAL (ESTABLIMENTS CONFRONTATS)
+  SITUACIÓ
+  (art. 9)
+  GENERAL
+
+  A
+  Per raons de bon manteniment de la via pública, cal evitar les tirades
+  excessivament llargues de plataformes d’ampliació. És per això que,
+  orientativament, s’han d’evitar plataformes de més de 10,50 m
+
+  https://bop.diba.cat
+  Es recomana deixar una distància sense ocupar de 5m entre
+  plataformes contigües. Excepcionalment, en terrasses molt properes i
+  En els casos estàndard, la terrassa a calçada s’haurà a falta d’espai, es podrà reduir a un mínim de 2m. Quan no sigui
+  d’instal·lar davant del local i centrada.  possible, els operadors podran compartir una mateixa plataforma o
+  bé dues plataformes totalment annexes del mateix model i aparença,
+  tal i com s’indica en l’apartat anterior que, orientativament, tindrà una
+  longitud màxima de 10,50m.
+
+  Pàg. 13-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+La concessió de la plataforma no depèn exclusivament de l’amplada de la vorera.
+
+En tots els casos:
+
+A llarg d’un mateix eix viari, totes les terrasses s’hauran de disposar de manera que respectin l’homogeneïtzació estètica i funcional del carrer per
+tal que el conjunt de les terrasses quedi globalment integrat en la conceptualització del vial.
+
+  13
+
+===== pàg. 14 =====
+En cas de terrasses contigües a calçada, sigui en cordó o en xamfrà, caldrà utilitzar un model únic de plataforma inclosos els casos amb més d’un
+operador.
+
+  A
+En el cas que s’hagi concedit una terrassa a calçada davant d’un establiment que pugui disposar de terrassa, el local que ja disposava de terrassa
+manté les mateixes condicions fins al venciment de la concessió el 31 de desembre de l’any en curs. El local que demani la llicència amb
+posterioritat la podrà instal·lar a partir del següent període de vigència i hauran de respectar els criteris establerts en aquest manual.
+
+  https://bop.diba.cat
+En cas de concurrència, cada establiment tindrà preferència per ocupar el seu front de local.
+
+SITUACIONS ESPECIALS:
+
+Situació 1: Existeix una terrassa a vorera amb llicència. Al cap d’un temps s’instal·la una terrassa nova en situació contigua a l’existent. Com
+s’assumeix la distància de separació entre les dues terrasses?
+
+  Pàg. 14-99
+    El local que ja disposava de llicència manté les mateixes condicions fins al venciment d’aquesta llicència (31 de desembre) i per
+  tant, inicialment, no modifica la seva superfície de terrassa.
+
+    Durant aquest temps, el local que ha arribat més tard assumirà el 100% de la distància de separació (1,80 m) fins que venci la vigència
+  de la llicència del local existent.
+
+  CVE 202210108126
+    Un cop s’hagi de renovar la llicència, la distància de separació (1,80 m) serà assumida de forma solidària entre els dos locals i durant
+  tot el proper exercici a partir de l’1 de gener de l’any següent.
+
+En qualsevol situació on hi hagi la sol·licitud de terrassa en un espai de front del local ocupat per una altra terrassa serà resolt d’acord amb un
+criteri anàleg.
+
+  Data 19-7-2022
+3.1.12 El subapartat 4.2 regulació respecte a l’espai públic urbà queda redactat de la forma
+següent:
+
+a) Pel que fa carrers amb voreres diferenciades de la calçada:
+
+  Butlletí Oficial de la Província de Barcelona
+  TERRASSES A VORERA
+
+ ESPAI LLIURE DE PAS PER ALS VIANANTS ENTRE LA FAÇANA I LA TERRASSA: no inferior al 50% de l’ample total de la vorera, amb un
+  mínim d’1,80 m. Justificadament es pot adoptar una altra distribució de l’espai lliure, mantenint lliure entre el 40 i el 60%. Per modificar els
+  percentatges esmentats, caldrà informe favorable de la Ponència Tècnica de Terrasses.
+
+ SEPARACIÓ MÍNIMA RESPECTE A LA CALÇADA segons la casuística específica:
+
+  1. Carrers sense aparcament:
+  A. La terrassa se situarà a 0,80 m de l’encintat si no s’hi col·loquen jardineres de separació.
+
+  B.  La terrassa se situarà a 0,60 m de l’encintat si s’hi col·loquen jardineres, que han d’estar dins de la superfície d’ocupació de la
+  terrassa.
+  B
+
+  14
+
+===== pàg. 15 =====
+2. Carrers amb aparcament en línia (o aparcament de motos):
+  A. La terrassa se situarà a 0,80 m de l’encintat en tots els casos (amb o sense jardineres).
+
+  A
+  3. Carrers amb aparcament en bateria o semibateria:
+  B. La terrassa se situarà a 0,80m de l’encintat en tots els casos (amb o sense jardineres).
+
+  https://bop.diba.cat
+  Pàg. 15-99
+  CVE 202210108126
+ Cada tram de vial entre cruïlles ha de ser homogeni pel que fa a la situació de les terrasses.
+
+ Els possibles canvis entre les terrasses adossades a la façana o a la vorada estan determinats per les transicions entre el carrer i el xamfrà,
+  amb un mínim de distància entre terrasses contigües d’1,80 m o el que la norma d’accessibilitat vigent estipuli com a pas mínim
+  accessible a la via pública.
+
+  Data 19-7-2022
+ No està permesa la instal·lació de mobiliari auxiliar.
+
+ En cas d’agrupació (instal·lació de terrassa en plataforma i vorera a l’hora), els mòduls situats a la vorera es situaran a 80cm de la vorada per
+  deixar accés a les taules als cambrer i clients.
+
+TERRASSES A CALÇADA
+
+  Butlletí Oficial de la Província de Barcelona
+Cal tenir en compte les consideracions exposades en l’apartat anterior 4.1 Requisits bàsics de localització i a l’apartat 5.3 Regulació dels elements
+de les terrasses (apartat Condicions d’instal·lació i ubicació de les plataformes)
+
+  B
+
+b) Pel que fa a carrers de plataforma única es suprimeix el segon paràgraf en que es feia
+referència a que: “Els carrers de plataforma única amb trànsit de vehicles i sense separació visual entre
+calçada i vorera seran objecte de distribució prèvia o ordenació singular.” I s’introdueix la següent frase al
+  15
+
+===== pàg. 16 =====
+final: “No es col·locaran plataformes en carrers de plataforma única. Es podrà concedir terrassa en els espais
+que estiguin marcats com a zona d’aparcament, sempre i quan es delimiti amb fitons.”
+
+  A
+c) Pel que fa a places, porxos, rambles i passeigs, front marítim, ports, platges, parcs i jardins es
+suprimeix la menció de que: “sempre seran objecte de distribució prèvia o ordenació singular.”
+
+  https://bop.diba.cat
+3.1.13  El subapartat 4.3. REGULACIÓ RESPECTE ALS ELEMENTS URBANS queda redactat de la forma
+  següent:
+
+Se suprimeixen, per raons de coherència normativa i de tècnica jurídica, les referències als articles d’aquest
+subapartat atès que han quedat obsolets.
+
+  Pàg. 16-99
+  4.3. REGULACIÓ RESPECTE ALS ELEMENTS URBANS
+  (art. 10)
+
+  Les limitacions de distàncies i ubicació establertes a la Ordenança de Terrasses, tot respectant el caràcter orientatiu de les distàncies
+
+  CVE 202210108126
+  contingudes a l’Annex I.
+
+  En aquest apartat es defineix la regulació de les distàncies mínimes de les terrasses al mobiliari urbà, l’arbrat i altres elements urbans.
+
+  Amb la intenció de simplificar-ne la comprensió i atesa la pluralitat de situacions urbanes per a cada cas, s’ha elaborat una fitxa per a
+  cada element regulat on es descriu la regulació en si mateixa i les possibles situacions urbanes que puguin establir-se.
+
+  a)  Pel que fa a la regulació bàsica respecte als elements urbans es suprimeix la
+
+  Data 19-7-2022
+  referència a la pàgina de l’annex 1 que es reprodueix en els diferent elements.
+
+b)  Pel que fa als elements de senyalització s’introdueix el següent paràgraf:
+   Terrasses a calçada:
+
+  1. Les terrasses sense para-sols: 0,20 m
+
+  Butlletí Oficial de la Província de Barcelona
+  2. Les terrasses amb para-sols: un mínim de 4 m o la distància suficient per no obstaculitzar la lectura dels rètols, segons
+  les indicacions de la Direcció General de Transports i Mobilitat.
+
+c) Pel que fa als guals quedarà redactat de la forma següent :
+
+    Guals a carrers on es permet l’aparcament: 1,50 m a cada costat del gual.
+    Guals a voreres sense aparcament permès:
+
+  1. Carrers amb un sol sentit de circulació: 1,5m al costat on no s’impedeix la visibilitat per a la incorporació dels vehicles a
+  la circulació, i 3m a l’altre costat, i 5m sense elements fixes que dificultin la visibilitat a ambdós costats.
+  2. Carrers amb doble sentit de circulació: 3m a cada costat del gual, i 5m sense elements fixes que dificultin la visibilitat a
+  ambdós costats.
+
+   Terrasses a calçada:
+  1. En el costat contrari al sentit de circulació es deixaran 5m per permetre la visió dels cotxes que venen.
+  2. 1,5m a l’altre costat.
+
+  Els 5m s’estableixen per a permetre la visió de la sortida de vehicles del gual, per tant, en cap cas pot ser ocupada per
+  para-sols ni jardineres altes.
+  B
+
+d) Pel que fa a les parades de bus quedarà redactat de la forma següent :
+
+    Aquesta regulació és d’aplicació per a totes les parades d’autobús, amb o sense marquesina.
+    Frontalment, s’ha de deixar tot l’ample de la vorera fins a un límit lliure de:
+  1. 3 m del punt de parada senyalitzat en el sentit de la circulació, i 5m sense elements fixes que dificultin la
+  visibilitat.
+  16
+
+===== pàg. 17 =====
+2. 20m en l’altre sentit del bus.
+    Terrasses a calçada:
+  1. 6m del punt de parada senyalitzat en el sentit de la circulació.
+
+  A
+  2. 30m en l’altre sentit del bus.
+
+e) Pel que fa als accessos metro quedarà redactat de la forma següent :
+
+  https://bop.diba.cat
+    Davant les escales d’accés es deixarà lliure tot l’ample de la vorera fins a un mínim lliure de 15m.
+    En els laterals de les escales d’accés es deixarà 1m lliures, i 5m sense elements fixes que dificultin la visibilitat
+  a la part posterior.
+    En el costat de les escales on se situa el punt d’informació de la parada es deixarà 1m lliure, i 5m sense
+  elements fixes que dificultin la visibilitat davant el panell informatiu.
+    Davant dels ascensors d’accés es deixaran 5m lliures, i en els seus laterals, 1m, i 5m sense elements fixes que
+  dificultin la visibilitat a la part posterior.
+
+  Pàg. 17-99
+    Zones d’evacuació: es deixarà 1m de distància respecte a les distancies de seguretat marcades per l’SPEIS.
+    Escales mecàniques: distàncies assimilables a les de l’ascensor (5m frontalment i 1m als laterals), i 5m sense
+  elements fixes que dificultin la visibilitat a la part posterior.
+    Terrasses a calçada: no s’ocuparà l’espai del cordó de serveis que queda davant l’espai lliure de vorera d’acord amb la
+  descripció anterior.
+
+  CVE 202210108126
+f)  Pel que fa als carrils bici quedarà redactat de la forma següent :
+
+    Les terrasses s’hauran de separar 1m dels carrils bici situats sobre la vorera.
+    Els carrils bici que estan sobre la calçada es consideren com un carril de trànsit normal, per tant, cal deixar
+  0,80m de distància si no hi ha jardineres i 0,60m si hi ha jardineres.
+    Terrasses a calçada: són incompatibles amb els carrils bici.
+
+g) Pel que fa als aparcament reservats per a persones amb disminució, es substitueix la paraula
+
+  Data 19-7-2022
+  “disminució” per la de “discapacitat” i queda redactat de la següent forma:
+
+  APARCAMENTS
+  RESERVATS PER A    Les terrasses de vorera s’hauran de separar frontalment tot l’ample de la vorera fins a un mínim lliure
+  PERSONES AMB  igual a la totalitat de la plaça d’aparcament i no inferior a 2 m.
+  DISCAPACITAT    Les terrasses de calçada s’hauran de separar 20cm respecte el límit de la plaça d’aparcament, que
+
+  Butlletí Oficial de la Província de Barcelona
+  annex A1  inclou el corresponent espai de transferència.
+  (art. 10.1.i)
+
+h) Pel que fa a elements de recollida de brossa s’introdueix el següent paràgraf:
+  Terrasses a calçada: en el cas de terrasses en cordó de serveis caldrà separar-se 2,60m en el
+  sentit de circulació i 5,70m en sentit contrari. En el cas de xamfrà caldrà respectar una
+  distància de 2m respecte qualsevol punt dels contenidors.
+
+i) Pel que fa a aparcaments de bicicletes i parades de bicing quedarà redactat de la forma següent :
+
+    Totes les terrasses s’hauran de separar dels aparcaments de bicicletes i parades de Bicing segons les indicacions
+  següents:
+    Aparcament bicicletes: s’haurà de deixar una separació mínima d’1m lateralment i 2m frontalment.
+    Bicing: s’haurà de deixar una separació mínima d’1m lateralment a cadascun dels extrems. A més, també s’haurà de
+  deixar 1m respecte el lector del Bicing.
+    Terrasses a calçada: s’haurà de deixar lateralment un mínim d’1 m en el cas de Bicing. En el cas d’aparcament de
+  bicicletes situats a la vorera, no s’ocuparà l’espai del cordó de serveis que queda davant.
+  B
+
+j) Pel que fa a altres elements urbans s’introdueix el següent paràgraf:
+
+  TERRASSES A CALÇADA:
+
+    Caldrà assegurar que aquesta sigui accessible de manera que la situació d’algun element urbà al seu davant no en dificulti
+  l’accés.
+
+  17
+
+===== pàg. 18 =====
+  En el cas de passos de vianants, caldrà deixar lliures 1,5m en el sentit de circulació i 5m en sentit contrari.
+
+  A
+3.1.14  El subapartat 4.4 REGULACIÓ RESPECTE ALS EDIFICIS es modifica de la següent forma:
+
+  https://bop.diba.cat
+Se suprimeixen, per raons de coherència normativa i de tècnica jurídica, les referències als articles d’aquest
+subapartat atès que han quedat obsolets.
+
+a) Pel que fa a la regulació bàsica als edificis es suprimeix la menció a la pàgina de l’annex.
+
+b) Pel que fa als accessos a les escales d’edificis, s’introdueix la següent frase: “Aquesta limitació
+no afecta les terrasses a calçada.”
+
+  Pàg. 18-99
+c) La frase “accessos a les escales d’edificis” es modifica per la frase: “terrasses a vorera:
+accessos a les escales d’edificis”
+
+d) Pel que fa als edificis o elements catalogats es suprimeix la següent frase: “Les ordenacions
+
+  CVE 202210108126
+singulars seran objecte d’estudi específic, segons cada cas.”
+
+3.2 L’Apartat 5 Regulació dels elements pròpies de les terrasses queda redactat de la següent
+forma:
+  Els elements admesos i els elements prohibits de la terrassa, així com les seves característiques, únicament són els descrits en
+  l’Ordenança, per la qual cosa és important la lectura i comprensió d’aquest apartat, en el qual es detalla quins elements es permeten i
+  quins es prohibeixen a les terrasses, així com la seva tipologia morfològica i la seva situació respecte a la terrassa.
+
+  Data 19-7-2022
+3.2.1 Pel que fa al subapartat 5.1 elements admesos i elements prohibits a les terrasses
+s’introdueixen els següents canvis:
+
+a) Pel que fa als elements admesos s’introdueix la següent frase als elements bàsics: “i, així mateix,
+la plataforma sobre la que s’ubiquen les taules i cadires de les terrasses a calçada.”
+
+  Butlletí Oficial de la Província de Barcelona
+b) Pel que fa als elements prohibits s’introdueixen les frases: “Paravents en terrasses a calçada.” i “Les
+jardineres entre la calçada i la vorera en terrasses a calçada”.
+
+3.2.2 Pel que fa al subapartat 5.2 tipus d’elements instal·lats a les terrasses s’introdueixen els
+següents canvis:
+a) Al primer paràgraf es suprimeix la frase: “ i sobre els quals se’n detallarà la regulació al punt 6.3
+d’aquest manual.”
+b) S’introdueix a l’apartat de taules i cadires la següent frase: “L’ocupació de les terrasses a la
+calçada ve determinada per un mòdul rectangular amb una superfície equivalent a la del mòdul
+bàsic, la qual correspon a una superfície de 2.25 m2”.:
+c) A l’apartat jardineres i testos, s’afegeix un títol a l’encapçalament, amb la denominació
+“JARDINERES A VORERA”, i s’amplia a 60 cm la distància de separació de les jardineres
+respecte el vial i que figura al dibuix.
+  B
+
+  18
+
+===== pàg. 19 =====
+A
+  https://bop.diba.cat
+  Pàg. 19-99
+d) S’introdueix el concepte de plataforma:
+
+  “Plataforma: element sobre la que s’ubiquen les taules i cadires de les terrasses en
+  calçada.”
+
+  CVE 202210108126
+3.2.3 Pel que fa al subapartat 5.3 regulació dels elements de les terrasses queda redactat de la
+següent forma:
+
+  La plantilla de sol·licitud de llicència inclourà una llista de control perquè el titular indiqui quins elements instal·larà a la terrassa (para-
+  sols, estufes, faristols, pissarres, jardineres, etc.). El districte facilitarà una fitxa per tal que el titular especifiqui els elements i les seves
+  característiques. Caldrà emplenar la llista de control i indicar quins elements s’instal·laran a la terrassa en qüestió.
+
+  El tràmit de sol·licitud de llicència de terrassa del portal de tràmits de l’Ajuntament inclou la plantilla de la sol·licitud que han
+
+  Data 19-7-2022
+  d’utilitzar els interessats.
+
+a) Es suprimeix el model de sol·licitud de llicència per a terrassa.
+
+b) Pel que fa a les característiques dels elements de les terrasses al subapartat de taules i
+cadires: es suprimeix la frase: “(excepte en el cas d’ordenacions singulars, prèvia autorització expressa de
+
+  Butlletí Oficial de la Província de Barcelona
+l’Administració)”.
+c) Pel que fa a les característiques dels elements de les terrasses al subapartat de Para-sols:
+queda redactat de la següent forma:
+
+  Ús: cal especificar la voluntat d’instal·lar para-sols a la sol·licitud de llicència (si escau). Si els elements urbans de l’entorn (senyalització
+  vertical o altres) no permeten la instal·lació de para-sols per manca de visibilitat o altres impediments, la terrassa no podrà tenir-ne.
+
+  Necessitat de declaració responsable:
+  1. Para-sols ancorats: caldrà la declaració responsable signada per un tècnic competent i el titular de la terrassa. El tècnic competent serà
+  l’instal·lador del para-sol. En cas que la mateixa casa de venda del para-sol sigui qui l’instal·la, la declaració responsable la signarà la
+  mateixa casa de venda mitjançant un certificat. En el cas de plataformes a calçada, la declaració responsable d’aquesta inclourà, si
+  s’escau, l’ancoratge dels para-sols.
+  2. Para-sols no ancorats: si no es vol ancorar el para-sol (suport de contrapès), no serà necessària cap declaració responsable.
+
+  Han de ser fàcilment desmuntables.
+
+  Retirada: s’han de retirar diàriament de l’espai d’ús públic a partir de l’hora de tancament de l’activitat de la terrassa (excepte autorització
+  expressa de l’Administració).
+  B
+
+  Ancoratge: el districte corresponent és qui estableix les condicions en les quals es permet l’ancoratge d’aquest element al paviment i les
+  dels elements de protecció dels buits de l’espai públic quan es retiren els para-sols. El districte establirà les condicions específiques de la
+  instal·lació. Un cop concedida la llicència per part del districte, caldrà tramitar davant de l’ACEFAT el permís d’obres corresponent.
+
+  Dimensions:
+  1. Han de deixar una alçada lliure mínima de 2,20 m.
+  2. No poden sobrepassar els 3,50 m d’alçada màxima (incloent-hi tots els elements).
+
+  19
+
+===== pàg. 20 =====
+La projecció en planta del para-sol no pot superar els límits de delimitació de la terrassa (incloent-hi les distàncies assenyalades per
+  protegir l’arbrat).
+  Dimensions específiques per als para-sols de terrasses en calçada:
+
+  A
+  1. No pot haver-hi cap punt del para-sol a menys de 20cm del límit exterior de la plataforma. El límit per la banda de la vorera ha de coincidir
+  amb el límit de superfície concedida per llicència.
+
+  https://bop.diba.cat
+  2. No es podran col·locar para-sols quan les condicions de seguretat viària així ho aconsellin.
+
+   Material: les cobertes dels para-sols han de ser de materials tèxtils o similars, suportats per elements lleugers. El material tèxtil no
+  podrà ser propagador de flama si hi ha estufes o elements d’il·luminació propers. Per tal de certificar el material no propagador de
+  flama, s’adjuntarà a la sol·licitud de llicència una declaració responsable del tècnic competent i el titular per tal d’acreditar-ho.
+
+d) Pel que fa a l’apartat de paravents s’introdueix la següent frase: “Està prohibit col·locar paravents a
+
+  Pàg. 20-99
+plataformes a calçada.”
+
+e) Pel que fa a l’apartat de mampares s’introdueix la següent frase: “a la llicència, als criteris
+territorials o a les zones d’excel·lència” i es suprimeix la frase: “en una ordenació singular.”
+
+  CVE 202210108126
+f) Pel que fa a l’apartat de jardineres i testos queda redactat de la següent forma:
+
+  a.  Ús: aquest element només pot constituir la separació física de la terrassa respecte a la calçada, en carrers de voreres
+  diferenciades de la calçada. En casos especials de criteris territorials o zones d’excel·lència o bé previstos expressament a
+  la llicència es pot autoritzar aquest element a places i carrers de plataforma única sense trànsit de vehicles.
+
+  b. Material: el material ha de ser uniforme per a cada terrassa.
+
+  c.  Dimensions: màxim 0,50 m d’amplada i 0,80 m d’alçada, poden arribar a 0.90m en el cas de jardineres longitudinals sobre
+
+  Data 19-7-2022
+  plataformes a calçada.
+
+  d. Requisits d’integració: han de contenir plantes i han de ser naturals, vives i d’una alçada màxima respecte al paviment d’1,40 m.
+
+  e. Manteniment: és obligat el bon manteniment de les plantes i la seva conservació.
+
+  f.  Localització: aquests elements estan expressament prohibits com a delimitadors laterals permanents (excepte en
+
+  Butlletí Oficial de la Província de Barcelona
+  aquells casos previstos expressament a la llicència, als criteris territorials o a les zones d’excel·lència). En terrasses a
+  calçada no es podran col·locar jardineres entre la plataforma i la vorera. Quan es tracti de terrasses en plataformes
+  úniques no serà possible col·locar-ne si impedeixen maniobres de bombers.
+
+ JARDINERES DE LES PLATAFORMES:
+ Les jardineres de les plataformes han d’estar homologades juntament amb la plataforma i formar part del Recull d’Elements Urbans de
+ l’Ajuntament de Barcelona.
+Es col·locaran a 20cm respecte el límit de la plataforma.
+Les jardineres altes només es poden instal·lar en el límit de la plataforma que doni a un carril bus o un carril de circulació, i han d’estar
+correctament ancorades a la plataforma per fer la funció de barana.
+Per evitar generar barreres visuals excessives, es limita l’ús de jardineres altes al 50% de la llargada d’un front de plataforma. Les jardineres altes
+s’han de combinar amb trams de jardineres baixa i/o barana. S’entén per jardinera alta la que compta amb 90cm d’alçada. S’entén per jardinera
+baixa la que compta amb un màxim de 45cm d’alçada.
+
+En vies amb limitació de velocitat a 30km/h i amb només un carril de circulació, no es poden instal·lar jardineres altes en la separació amb el carril
+de circulació. S’ha d’utilitzar, si s’escau, la barana i/o les jardineres baixes.
+Es poden col·locar jardineres baixes o elements limitadors en els límits laterals de plataformes (perpendicular a la voreres) per separar-la dels
+cotxes aparcats, quan aquesta estigui enmig d’un cordó d’estacionament de cotxes, o càrrega i descàrrega. Per contra, per tal de permetre l’accés
+als vehicles, no es poden instal·lar jardineres longitudinalment en plataformes que limitin amb un cordó d’estacionament o càrrega i descàrrega.
+En el límit amb el carril de circulació dels xamfrans, es poden instal·lar jardineres baixes en combinació amb barana i cal evitar la instal·lació de
+  B
+
+jardineres altes.
+
+g) Pel que fa al mobiliari auxiliar per als serveis de la terrassa s’introdueix al primer paràgraf la
+frase: “a la llicència, als criteris territorials o a les zones d’excel·lència” i es suprimeix la frase: “en una
+ordenació singular”
+
+  20
+
+===== pàg. 21 =====
+h) Pel que fa a la retirada de les estufes s’introdueix la següent frase: “excepte que la llicència,
+els criteris territorials o les zones d’excel·lència permetin deixar-los a l’espai d’ús públic en
+
+  A
+el es condicions que assenyali” i es suprimeix la frase: “excepte en el cas d’ordenacions
+singulars, prèvia autorització expressa de l’administració.”
+
+  https://bop.diba.cat
+i) Pel que fa a la retirada de les pissarres, faristols o elements de funcionalitat equivalent
+s’introdueix la següent frase: “excepte que la llicència, els criteris territorials o les zones
+d’excel·lència permetin deixar-los a l’espai d’ús públic en el es condicions que assenyali” i
+es suprimeix la frase: “excepte en el cas d’ordenacions singulars, prèvia autorització expressa de
+l’administració.”.
+
+  Pàg. 21-99
+j) S’introdueix un nou subapartat anomenat: “Condicions d’instal·lació i ubicació de les plataformes
+(art. 28bis i 28ter) amb el següent redactat:
+
+  a. Ús: obligatòria quan la terrassa s’ubica, totalment o parcialment a la calçada i ha d’estar prevista expressament a la llicència.
+
+  CVE 202210108126
+  b.  Necessitat de declaració responsable: Cal que la persona sol·licitant de la llicència presenti una declaració responsable en la
+  qual assumeix el muntatge correcte de la plataforma i la integritat d’aquesta instal·lació, acompanyada d’un document
+  tècnic/projecte tècnic emès per un/a tècnic/a competent. Així mateix, ha de comunicar a l’Ajuntament la finalització dels
+  treballs per a la instal·lació de la plataforma dins dels 15 dies següents a l’acabament i ha d’adjuntar un certificat final de
+  muntatge emès pel tècnic/a competent.
+
+  c. Retirada: no s’ha de retirar diàriament de l’espai públic
+
+  d. Dimensions:
+
+  Data 19-7-2022
+  Plataformes a cordó de serveis: La longitud de la plataforma ha de tenir un mínim de 4,40m i un màxim de 10,50m. L’amplada serà fins a
+  20cm del límit del cordó de serveis o del carril on s’instal·li. En el cas en què aquest límit no estigui pintat, s’entén com a límit una distància
+  de 2m respecte la vorera.
+  Plataformes a xamfrà/bateria/semibateria: L’amplària de la plataforma ha de tenir un mínim de 3,50m i un màxim de 6,50m. L’amplada serà
+  fins a 20cm del límit de la línia d’aparcament.
+
+  Butlletí Oficial de la Província de Barcelona
+  e.  Localització: La plataforma s’ha d’instal·lar a la calçada, d’acord amb la llicència concedida. En cap cas es pot instal·lar
+  en carrers de plataforma única. En els carrers de calçada segregada amb voreres de menys de 7cm d’alçada s’ha
+  d’estudiar el cas concret per tal de garantir-ne l’accessibilitat.
+  Han de deixar una distància mínima de 30cm respecte la vorera per a la lliure circulació de l’aigua i només es poden cobrir per la peça de
+  transició susceptible d’enregistrament d’acord amb el model de plataforma homologada. En el cas que existeixi un embornal en el tram
+  concedit per a la col·locació de la plataforma, aquesta distància ha de ser de 40cm.
+  No es poden col·locar plataformes sobre cap tapa de registre de serveis a excepció dels embornals en la línia de rigola susceptibles
+  d’enregistrament des de la plataforma.
+
+  f.  Requisits integració: La plataforma ha de ser unitària en materials, accessoris instal·lats i colors per a cada unitat. En
+  cas de terrasses contigües, sigui en cordó o en xamfrà, cal utilitzar un model únic de plataforma inclosos els casos amb més
+  d’un operador.
+
+  g. Condicions de la instal·lació:
+Les plataformes han de disposar d’una barana i/o jardinera com a element separador quan limitin amb un carril de circulació. No es pot instal·lar
+cap element separador en el límit interior o zona de transició entre vorera i plataforma.
+La distància mínima de qualsevol element de mobiliari sobreposat a la plataforma respecte el límit de la plataforma ha de ser de 20cm.
+La rampa d’accés des de la vorera no ha de superar el pendent màxim del 10%. En sentit longitudinal, el pendent de la plataforma no ha de
+superar el pendent del carrer.
+Cal instal·lar un element limitador als límits laterals de les plataformes (perpendiculars a la vorera) quan aquesta estigui situada enmig d’un
+cordó d’estacionament de cotxes, o càrrega i descàrrega . Caldrà donar continuïtat a la barana.
+  B
+
+Tenir en compte totes les consideracions que s’estableixen de les jardineres de les plataformes.
+
+4. Bloc III: protocol de tramitació de llicències municipals
+
+4.1 Apartat 6 Conceptes bàsics sobre la llicència municipal de terrasses.
+  21
+
+===== pàg. 22 =====
+4.1.1 A l’apartat celebracions ocasionals i actes festius populars es suprimeix a la primera línia del
+paràgraf la paraula “nova”.
+
+  A
+4.1.2 Es suprimeix el paràgraf referit a la derogació de les llicències de cap de setmana.
+
+  https://bop.diba.cat
+4.2 Apartat 7 Protocol de tramitació de la llicència i les seves fases.
+
+4.2.1 El subapartat referent a la documentació que el sol·licitant ha de presentar queda redactat
+de la següent forma:
+
+  Pàg. 22-99
+  Documentació que el sol·licitant ha de presentar
+
+  En la fase de sol·licitud, la persona interessada haurà de presentar una documentació annexa, juntament amb l’imprès normalitzat
+  degudament emplenat.
+
+  1.  Caldrà presentar la documentació següent:
+
+  CVE 202210108126
+4.2.2 Pel que fa a la documentació adjunta a presentar s’introdueix un darrer paràgraf:
+  En el cas de noves sol·licituds o modificacions de llicències en zones d’excel·lència o criteris territorials, no caldrà aportar el croquis
+  acotat de la superfície de la terrassa on s’indiquin i se senyalitzin els elements urbans existents i la seva distància respecte de la
+  terrasses.
+
+4.2.3 Pel que fa al termini per a la presentació de sol·licituds queda redactat de la forma següent:
+
+  Data 19-7-2022
+1. TERMINI:
+
+  Les sol·licituds de llicència de terrassa que no estiguin sotmeses a un procediment d’assignació per concurrència es poden presentar en
+  qualsevol moment de l’any, i la seva temporalitat dependrà del tipus de llicència que s’hagi sol·licitat.
+
+  Butlletí Oficial de la Província de Barcelona
+  Contràriament, les sotmeses a un procediment d’assignació per concurrència de sol·licituds es poden presentar fins al 15 de setembre de
+  cada any (en cas de ser festiu es prorroga fins al dia hàbil següent)
+
+  Termini de presentació de la sol·licitud de llicència per a espais sotmesos a
+  concurrència de sol·licituds:
+  Fins al 15 de setembre de cada any
+  (en cas de ser festiu, es prorroga fins al dia hàbil següent)
+
+  Es recomana presentar la sol·licitud abans del 15/09 per si existeix deficiència documental.
+
+Els decrets que regulen el procediment d’assignació per concurrència de sol·licituds poden fixar transitòriament un termini diferent per a la seva
+implantació inicial.
+
+4.2.4 Pel que fa a la llista de sol·licituds admeses i notificació queda redactat de la forma següent:
+
+  1. LLISTA DE SOL·LICITUDS ADMESES I NOTIFICACIÓ: en el cas de sol·licituds de llicència que afectin a espais amb concurrència de
+  B
+
+  sol·licituds, un cop transcorregut el termini de presentació establert, s’ha de procedir a la confirmació de la llista de sol·licituds
+  admeses. Aquesta llista s’ha de notificar a les persones interessades.
+
+4.2.5 Es suprimeix el paràgraf referent a que: “Les llicències antigues també hauran de presentar
+aquesta documentació per tal de poder actualitzar la base de dades”.
+  22
+
+===== pàg. 23 =====
+4.2.6 Pel que fa a la fase de tramitació (apartat 7.2) queda redactat de la forma següent:
+
+  7.2 FASE DE TRAMITACIÓ
+
+  A
+  (art. 46-48)
+
+  https://bop.diba.cat
+  En aquesta fase els tècnics competents realitzen la tramitació interna i proposen resolucions que són elevades a les figures decisòries
+  competents per a la seva aprovació.
+
+Les etapes que els serveis tècnics municipals han de seguir en aquesta fase també depenen del tipus d’espai per al qual s’hagi sol·licitat la
+llicència, segons es tracti o no d’un espai sotmès a una concurrència de sol·licituds:
+
+  Pàg. 23-99
+  NO EXISTEIX POSSIBILITAT DE CONCURRÈNCIA DE SOL·LICITUDS PER A UN MATEIX ESPAI
+  (casos de vorera diferenciada de la calçada on la terrassa se situa davant del local)
+
+  L’ESPAI ESTÀ SOTMÈS A UNA CONCURRÈNCIA DE SOL.LICITUDS
+
+  CVE 202210108126
+  Caldrà presentar la documentació següent:
+
+  TRAMITACIÓ PAS A PAS
+
+  Data 19-7-2022
+  a) Pel que fa al pas 4 necessitat d’un informe de la Ponència Tècnica de Terrasses (PTT)
+  queda redactat de la següent forma:
+
+    INFORME DE LA PONÈNCIA TÈCNICA DE TERRASSES: El servei tècnic pot demanar, de forma motivada, un informe a la Ponència
+  Tècnica de Terrasses en els casos següents:
+  1.  Si existeixen dubtes en la interpretació dels aspectes tècnics continguts en l’Ordenança o en els seus annexos.
+
+  Butlletí Oficial de la Província de Barcelona
+  2.  Si els materials o els colors proposats puguin suposar un impacte significatiu sobre les condicions paisatgístiques o
+  patrimonials de l’entorn.
+
+  3.  Si cal precisar distàncies o situacions específiques respecte a monuments o edificis protegits.
+
+  b) Pel que fa al pas 5 condicions bàsiques queda redactat de la següent forma:
+
+  1. Caldrà incloure-hi condicions generals i específiques, si escau.
+
+  2. En aquest apartat es concretarà la permissivitat o la prohibició d’instal·lar els diferents elements de la terrassa.
+
+    ASSIGNACIÓ DELS ESPAIS I MÒDULS EN ESPAIS AMB CONCURRÈNCIA DE SOL.LICITUDS: per assignar els espais i els mòduls,
+  s’hauran de seguir els criteris següents:
+
+  1.  Si el nombre de sol·licitants acceptats és coincident amb el nombre de llicències d’assignació existent, i no hi ha peticions que
+  representin variacions respecte a l’actual, no s’ha de fer cap modificació en l’assignació de llicències en l’exercici posterior.
+  2.  El nombre mínim de mòduls de l’assignació no pot ser inferior a 4 per establiment.
+  3.  Els mòduls han d’estar agrupats en una mateixa delimitació de l’espai de terrassa o en delimitacions contigües entre elles.
+  Es concretaran per Decret de la Comissió de Govern les regles per a l’assignació dels espais.
+  B
+
+4.2.7 Pel que fa a la fase de resolució (apartat 7.3). El subapartat referent als terminis i notificació
+de la resolució queda redactat de la següent forma:
+
+  Terminis i notificació de la resolució
+
+  El termini de resolució és de 15 dies si no es requereix o s’ha sol·licitat informe de la Ponència Tècnica de Terrasses.
+  23
+
+===== pàg. 24 =====
+El termini de resolució és de 30 dies si es requereix informe de la Ponència Tècnica de Terrasses.
+  La manca de resolució i notificació s’ha d’entendre com a denegació de la sol·licitud.
+
+  A
+4.2.8 Pel que fa a la fase de seguiment (apartat 7.4) es suprimeix la frase:
+
+  https://bop.diba.cat
+  “Des de l’entrada en vigor de l’Ordenança i durant els 3 primers anys (de l’1 de gener de 2014 al 31 de desembre de 2016), les
+  campanyes informatives i d’inspecció seran continuades per tal de facilitar als titulars dels establiments l’adaptació progressiva de les
+  seves terrasses.”
+
+4.2.9 Pel que fa a la fase de renovació automàtica (apartat 7.5) s’han efectuat les següents
+modificacions:
+
+  Pàg. 24-99
+a) Es canvia la frase: “Les llicències semestrals des de l’1 de maig” per la frase “Les llicències de
+temporada des de l’1 de maig”.
+
+b) Es suprimeix la menció a distribució prèvia o ordenació singular i es substitueix per la de “amb
+concurrència de sol·licituds”.
+
+  CVE 202210108126
+c) Es suprimeix el darrer apartat referent al procés de renovació.
+
+4.3 Apartat 8 Protocol de tramitació de les ordenacions singulars i distribucions prèvies:
+s’introdueix esmena de supressió de tot l’apartat.
+
+  Data 19-7-2022
+4.4 Apartat 9 tràmits (revocació, transmissió i altres): es numera com a apartat 8 fruit de la
+eliminació de l’anterior apartat 8.
+
+4.4.1 Al subapartat referent a l’extinció es suprimeix el darrer paràgraf.
+
+4.5 Apartat 10 Comissió Tècnics de Terrasses: es numera com a apartat 9 fruit de la eliminació de
+
+  Butlletí Oficial de la Província de Barcelona
+l’anterior apartat 8.
+
+4.5.1 Pel que fa al primer paràgraf s’elimina la paraula “nova”.
+
+4.5.2 Pel fa a les funcions de la Comissió Tècnica de Terrasses el punt 5 queda redactat de la
+següent forma:
+
+  5.  Elaborar un informe anual amb la memòria detallada de l’activitat de la CTT. Aquesta memòria inclourà tots els informes
+  contemplats en l’art 46.5, així com un apartat de l’anàlisi dels terminis de resolució i atorgament de llicències. La memòria es
+  presentarà a la Comissió del Consell Municipal corresponent.
+
+4.5.6 Pel que fa a la composició de la Comissió Tècnica de Terrasses s’introdueix esmena de
+supressió.
+
+5. Bloc IV: redacció de les ordenacions singulars i distribucions prèvies. S’introdueix
+esmena de supressió de tots els apartats del bloc IV.
+  B
+
+6. Bloc VI: procés d’implantació de l’Ordenança. S’introdueix esmena de supressió de tots els
+apartats del bloc V.
+
+7. Bloc VI: Annexos i documents de referència. Es numera com a bloc IV fruit de la supressió
+dels blocs IV i V, respectivament.
+
+  24
+
+===== pàg. 25 =====
+Se suprimeixen, per raons de coherència normativa i de tècnica jurídica, les referències als articles d’aquest
+Bloc que han quedat obsolets.
+
+  A
+7.1 Apartat A1 02. Elements de senyalització. A la interpretació gràfica s’introdueix la diferenciació
+
+  https://bop.diba.cat
+entre terrasses a vorera i a calçada.
+
+7.1.1 Senyalització vertical per al trànsit paral·lela a la calçada. Es modifica la darrera frase
+incorporant “a vorera”: “La terrassa a vorera es podrà instal·lar igualment SENSE para-sols.”
+
+7.1.2 Senyalització vertical per al trànsit paral·lel a la calçada. Es modifica la darrera frase
+incorporant “a vorera i/o calçada”: “La terrassa a vorera i/o calçada es podrà instal·lar igualment
+
+  Pàg. 25-99
+SENSE para-sols.”
+
+7.1.3 Senyalització vertical per als vianants. Es modifica la darrera frase incorporant la paraula “a
+vorera”: “La terrassa a vorera es podrà instal·lar igualment SENSE para-sols.”
+
+  CVE 202210108126
+7.2 Apartat A1 03. Guals d’accés a vehicles. El subapartat de “referència a: articulat de
+l’ordenança” queda redactat de la següent forma:
+
+  Per terrasses a vorera:
+  d.1. guals a carrers on es permet l’aparcament: 1,50 m a cada costat del gual.
+  d.2. guals a voreres sense aparcament permès:
+  d.2.1. Carrers amb un sol sentit de circulació: 1,5m al costat on no s’impedeix la visibilitat per a la incorporació dels vehicles a la
+  circulació, i 3m a l’altre costat, i 5m sense elements fixes que dificultin la visibilitat a ambdós costats.
+
+  Data 19-7-2022
+  d.2.2. Carrers amb doble sentit de circulació: 3m a cada costat del gual, i 5m sense elements fixes que dificultin la visibilitat a ambdós
+  costats.
+  Per terrasses a calçada:
+  d.3.1 1,5 m en el costat del sentit de circulació.
+  d.3.2 5m al costat contrari del sentit de la circulació per tal que no impedeixi la visibilitat per a la incorporació de vehicles de circulació.
+
+  Butlletí Oficial de la Província de Barcelona
+7.2.1 A la interpretació gràfica s’introdueix la diferenciació entre terrasses a vorera i a calçada. Al
+gràfic de terrasses a calçada el text queda redactat de la següent forma: Els 5m s’estableixen per
+a permetre la visió de la sortida de vehicles del gual, per tant, en cap cas pot ser ocupada per
+para-sols ni jardineres altes.
+7.3 Apartat A1 04. Parades d’autobús. El subapartat de “referència a: articulat de l’ordenança”
+queda redactat de la següent forma:
+
+  Per terrasses a vorera:
+  Parades d’autobús amb o sense marquesina: frontalment tot l’ample de la vorera fins a un mínim lliure de:
+  e.1. des del punt de parada senyalitzat en el sentit de circulació: 3 m , i 5m sense elements fixes que dificultin la visibilitat a la part
+  posterior.
+  e.2. des de l’altre sentit de l’autobús: 20 m
+  Per terrasses a calçada:
+  e.3. des del punt de parada senyalitzat en el sentit de circulació: 6m
+  e.4. des de l’altre sentit de l’autobús: 30m
+
+7.3.1 A la interpretació gràfica s’introdueix la diferenciació entre terrasses a vorera i a calçada. Al
+gràfics de terrasses a calçada anomenats: “Parada amb marquesina i punt de parada solidari a
+  B
+
+la marquesina” i “Diverses marquesines i diversos punts de parada distanciats de les
+marquesines” s’introdueix la frase: “En el cas que existeixi plataforma de bus, es podrà col·locar
+la terrassa fins a 2m d’aquesta plataforma.”
+
+  25
+
+===== pàg. 26 =====
+7.4 Apartat A1 06. Estacions de metro. El subapartat de “referència a: articulat de l’ordenança”
+queda redactat de la següent forma:
+
+  A
+  Accessos de les estacions de metro:
+  Per terrasses a vorera:
+
+  https://bop.diba.cat
+  g.1. tot l’ample de la vorera fins a un mínim lliure de 15 m davant les escales d’accés i 5 m davant l’accés dels ascensors.
+  g.2. 1 m en els laterals d’escales i ascensors i 5m a la part posterior sense elements fixes que dificultin la visibilitat.
+  g.3. 1 m en el costat on se situa el punt d’informació i 5m sense elements fixes que dificultin la visibilitat.
+  Per terrasses a calçada.
+  No s’ocuparà l’espai del cordó de serveis que queda davant l’espai lliure de vorera d’acord amb la descripció anterior.
+
+7.4.1 A la interpretació gràfica s’introdueix la diferenciació entre terrasses a vorera i a calçada. Al
+gràfic de terrassa a calçada anomenat: “Caixa d’ascensor d’accés al metro” queda redactat de
+
+  Pàg. 26-99
+la següent forma:
+  “En el cas d’escales mecàniques (ja siguin de metro o d’altres serveis de la ciutat)
+  s’aplicaran les mateixes distàncies que regulen els ascensors del metro a la zona frontal de
+  calçada.
+
+  CVE 202210108126
+  Les sortides de pàrquing, ja siguin rampes, escales o ascensors, són assimilables a les
+  caixes d’ascensor del metro i no a les escales.”
+
+7.5 Apartat A1 07. Carrils bici (sobre la vorera). Al subapartat de “referència a: articulat de
+l’ordenança” es suprimeix la frase: “situats sobre la vorera: 1m”.
+
+  Data 19-7-2022
+7.5.1 A la interpretació gràfica s’introdueix la diferenciació entre terrasses a vorera i a calçada. Al
+final dels gràfics de terrasses a vorera s’introdueix la frase: “En cap cas no es travessarà cap carril
+bici per anar a una terrassa.”. Al gràfic de terrasses a calçada el text queda redactat de la següent
+forma:
+
+  Butlletí Oficial de la Província de Barcelona
+  Carril bici sobre la vorera o calçada
+  No s’hi pot instal·lar cap terrassa.
+
+7.6 Apartat A1 08. Estacionament reservat per a persones amb discapacitat. S’introdueix esmena
+de modificació de la denominació d’aquest apartat substituint la paraula “disminució” per
+“discapacitat”.
+
+7.6.1 El subapartat de “referència a: articulat de l’ordenança” queda redactat de la següent forma:
+
+  Accessos i espais contigus a places d’estacionament reservat per a persones amb
+  discapacitat:
+  Per terrasses a vorera: frontalment, tot l’ample de la vorera fins a un mínim lliure de la
+  totalitat de la plaça d’aparcament, no inferior a 2 m. Lateralment, 0,5 m a cada costat en
+  estacionament en línia i 1m en estacionament en bateria.
+  Per terrasses a calçada: 20cm
+  B
+
+7.6.2 A la interpretació gràfica s’introdueix la diferenciació entre terrasses a vorera i a calçada.
+
+7.7 Apartat A1 09. Elements de recollida d’escombraries. El subapartat de “referència a: articulat
+de l’ordenança” queda redactat de la següent forma:
+
+  26
+
+===== pàg. 27 =====
+Per terrasses a vorera:
+  Elements de recollida d’escombraries: frontalment, tot l’ample de la vorera fins a un mínim
+  lliure d’1,50 m
+
+  A
+  Per terrasses a calçada:
+  Per contenidors alineats a vial:
+
+  https://bop.diba.cat
+  h.1 2m de distància en el sentit de circulació
+  h.2 5,7m de distància en el sentit contrari al de circulació
+  Per contenidors a xamfrà:
+  h.3 Caldrà deixar 2m des de qualsevol punt dels contenidors.
+
+7.7.1 A la interpretació gràfica s’introdueix la diferenciació entre terrasses a vorera i a calçada. Al
+gràfic de terrasses a calçada anomenat: “Contenidors en el xamfrà” s’introdueix la següent frase:
+
+  Pàg. 27-99
+“La terrassa haurà d’estar mínim a 2m de qualsevol punt dels contenidors”.
+
+7.8 Apartat A1.10 Cruïlles de vials perpendiculars. Se suprimeix atès que ha quedat sense
+contingut i no té cap correspondència a l’Ordenança de terrasses vigent.
+
+  CVE 202210108126
+En conseqüència, se renumeren totes fitxes gràfiques posteriors.
+
+7.9 Apartat A1 10. (antic A1 11.). Bicing i aparcaments de bicicletes. El subapartat de “referència
+a: articulat de l’ordenança” queda redactat de la següent forma:
+
+  Aparcaments de bicicletes: s’haurà de deixar una separació mínima d’1m lateralment i 2m
+
+  Data 19-7-2022
+  frontalment.
+  Bicing: s’haurà de deixar una separació mínima d’1m lateralment a cadascun dels extrems.
+  A més, també s’haurà de deixar 1m respecte el lector del Bicing.
+  Terrasses a calçada: S’haurà de deixar lateralment un mínim d’1 m en el cas de Bicing. En
+  el cas d’aparcament de bicicletes situats a la vorera, no s’ocuparà l’espai del cordó de
+  serveis que queda davant.
+
+  Butlletí Oficial de la Província de Barcelona
+7.9.1 A la interpretació gràfica s’introdueix la diferenciació entre terrasses a vorera i a calçada.
+
+7.10 Apartat A1 11. (antic A1.12) Accessos a Escales d’edificis (veïns). Al subapartat de
+“referència a: articulat de l’ordenança” s’introdueix a l’inici la frase: “Per terrasses a vorera:”
+
+7.11 Apartat A1.12 (antic A1.13) Edificis, monuments o elements catalogats, que no experimenta
+cap variació.
+
+7.12 Apartat A1 13. (antic A1.14) Altres elements urbans. El subapartat de “referència a: articulat
+de l’ordenança” queda redactat de la següent forma:
+
+  Per terrasses a vorera:
+  Altres elements urbans no descrits anteriorment: 1 m, distància que pot ser modificada,
+  previ informe de la Comissió Tècnica de Terrasses
+  Per terrasses a calçada:
+  B
+
+  Caldrà assegurar que la terrassa sigui accessible de manera que la situació d’algun
+  element urbà al seu davant no en dificulti l’accés.
+
+  En el cas dels bancs: No s’ocuparà l’espai del cordó de serveis que queda davant l’espai
+  lliure de vorera d’acord amb la descripció anterior.
+
+  27
+
+===== pàg. 28 =====
+En els passos de vianants: caldrà deixar lliures 1,5m en el sentit de circulació i 5m en sentit
+  contrari.
+
+  A
+7.12.1 A la interpretació gràfica s’introdueix la diferenciació entre terrasses a vorera i a calçada.
+Dintre dels gràfics de terrasses a calçada el text del gràfic referent a passos de vianants queda
+
+  https://bop.diba.cat
+redactat de la següent forma:
+
+  “En els passos de vianants caldrà deixar 1,5m en el sentit de circulació i 5m en el sentit
+  contrari.
+  Els 5m s’estableixen per a permetre la visió, per tant, en cap cas pot ser ocupada per para-
+  sols ni jardineres altes.”
+
+  Pàg. 28-99
+7.12.2 Dintre dels gràfics de terrasses a calçada el text del gràfic anomenat: “elements urbans:
+banc” queda redactat de la següent forma:
+
+  CVE 202210108126
+  “ELEMENTS URBANS: BANC
+
+  No s’ocuparà l’espai del cordó de serveis que queda davant l’espai lliure de vorera d’acord
+  amb les distàncies de separació.”
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  28
+
+===== pàg. 29 =====
+Text consolidat
+
+Maig de 2022
+1
+  DOCUMENT FINAL
+  ORDENANÇA DE TERRASSES DE BARCELONA
+  MANUAL OPERATIU
+
+  Butlletí Oficial de la Província de Barcelona  Data 19-7-2022  CVE 202210108126  Pàg. 29-99  https://bop.diba.cat
+  B  A
+
+===== pàg. 30 =====
+ÍNDEX
+
+  A
+BLOC I: SÍNTESI I CONCEPTES CLAU DE L’ORDENANÇA ...................................................................................................... 4
+
+  https://bop.diba.cat
+  1. Objecte i àmbit d’aplicació de l’Ordenança .................................................................................................................................................................................................................4
+  2. Conceptes generals relatius a la instal·lació de terrasses.......................................................................................................................................................................................5
+
+BLOC II: REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES................................................................................... 6
+  3. Regulació general: normes aplicables a totes les terrasses...................................................................................................................................................................................6
+  4. Requisits bàsics de localització i regulació respecte a l’entorn urbà................................................................................................................................................................11
+
+  Pàg. 30-99
+  5. Regulació dels elements propis de les terrasses.....................................................................................................................................................................................................25
+
+BLOC III: PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS...............................................................................32
+  6. Conceptes bàsics sobre la llicència municipal de terrasses...............................................................................................................................................................................32
+  7. Protocol de tramitació de la llicència i les seves fases.........................................................................................................................................................................................33
+
+  CVE 202210108126
+  8. Altres tràmits (revocació, transmissió i altres).........................................................................................................................................................................................................39
+  9. Comissió Tècnica de Terrasses.....................................................................................................................................................................................................................................42
+
+BLOC IV: ANNEXOS I DOCUMENTS DE REFERÈNCIA...........................................................................................................43
+  A1. Fitxes gràfiques de regulació............................................................................................................................................................................................................................................43
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  2
+
+===== pàg. 31 =====
+PRESENTACIÓ DEL MANUAL OPERATIU
+
+  A
+El present manual operatiu acompanya l’Ordenança de terrasses de l’Ajuntament de Barcelona, aprovada definitivament el 20 de desembre de
+2013 i amb data d’entrada en vigor l’1 de gener de 2014, i modificada per acords del Plenari del Consell Municipal de l’1 d’abril de 2016, 29 de juny
+de 2018, 23 de desembre de 2021 i 25 de febrer de 2022. Aquesta Ordenança té per finalitat establir el règim jurídic aplicable a la instal·lació i el
+
+  https://bop.diba.cat
+funcionament de les terrasses en els espais lliures d’ús públic de la ciutat de Barcelona i regular la intervenció administrativa en aquest àmbit.
+
+L’objectiu concret d’aquest manual operatiu és presentar de forma concisa i esquemàtica els trets principals de l’Ordenança per tal de facilitar-ne
+l’aplicació.
+
+El present manual s’estructura en sis blocs:
+
+BLOC I: SÍNTESI I CONCEPTES CLAU DE L’ORDENANÇA DE TERRASSES: en aquest primer bloc es descriu l’Ordenança de forma sintètica pel
+que fa a:
+
+  Pàg. 31-99
+   El seu objecte i àmbit d’aplicació
+   Els conceptes generals relatius a la instal·lació de terrasses
+................................................................................................ ...........
+
+BLOC II: REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES: en el segon bloc es detallen els paràmetres de regulació i les
+
+  CVE 202210108126
+especificacions concretes per a cada cas. Es tracta d’una interpretació gràfica de les normes reguladores de terrasses per simplificar-ne la
+comprensió.
+
+   Regulació general: es defineixen les normes generals aplicables a totes les terrasses, sigui quina sigui la seva naturalesa.
+   Requisits bàsics de localització i regulació respecte a l’entorn urbà: explicació i croquis de l’articulat amb referència a la localització i
+  els paràmetres de distància, ja siguin respecte a l’entorn immediat de la terrassa, respecte als elements urbans o respecte als edificis
+  existents.
+   Regulació dels elements propis de les terrasses: es defineixen de forma específica els elements bàsics i els accessoris de les
+  terrasses, així com la seva permissivitat o prohibició.
+
+  Data 19-7-2022
+................................................................. ............................ ..............
+
+BLOC III: PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS: en el tercer bloc es detallen els processos que cal seguir des del moment
+en què un titular d’un establiment vol sol·licitar una llicència fins al moment en què es resol la seva sol·licitud.
+
+   Conceptes bàsics sobre la llicència municipal de terrasses: descripció dels conceptes bàsics relatius a la llicència.
+   Comissió Tècnica de Terrasses: descripció de la comissió i les seves funcions durant la tramitació.
+   Sol·licitud de la llicència i requisits: descripció del procediment de sol·licitud d’una llicència de terrasses.
+
+  Butlletí Oficial de la Província de Barcelona
+   Tramitació i resolució: descripció del procediment de tramitació i resolució d’una llicència de terrasses.
+   Altres tràmits: descripció d’altres tràmits com la renovació o la transmissió de llicències, entre d’altres.
+...................................................................... .....................................
+
+BLOC IV: ANNEXOS I DOCUMENTS DE REFERÈNCIA: en el sisè i darrer bloc s’annexen documents de referència per a una millor assistència en
+el procés d’intervenció.
+
+   A1. Fitxes gràfiques de regulació de distàncies de les terrasses.  B
+
+  PRESENTACIÓ MANUAL OPERATIU  3
+
+===== pàg. 32 =====
+BLOC I: SÍNTESI I CONCEPTES CLAU DE L’ORDENANÇA
+1. Objecte i àmbit d’aplicació de l’Ordenança
+
+  A
+Objecte (art. 1)
+
+L’objecte de l’Ordenança de terrasses de Barcelona és establir el règim jurídic aplicable a la instal·lació i el funcionament de les terrasses en els
+
+  https://bop.diba.cat
+espais lliures d’ús públic de la ciutat de Barcelona i regular la intervenció administrativa en aquest àmbit.
+
+Àmbit d’aplicació (art. 3)
+
+Aquesta Ordenança és d’aplicació a totes les terrasses o instal·lacions accessòries dels establiments de restauració o assimilats, ubicades al terme
+municipal de Barcelona.
+
+A continuació es detallen els espais o sòls que són objecte d’aplicació d’aquesta ordenança:
+
+  Pàg. 32-99
+  ESPAIS OBJECTE D’APLICACIÓ
+
+  CVE 202210108126
+  DE TITULARITAT PÚBLICA   Carrers, places, avingudes, passeigs, passatges, fronts marítims i altres espais exteriors.
+
+   Espais lliures sense restriccions a l’ús públic en virtut de disposicions urbanístiques, de convenis o de
+  DE TITULARITAT PRIVADA
+  qualsevol altre títol o concepte.
+
+Les condicions i les característiques dels elements de les terrasses previstes a l’Ordenança també són d’aplicació a les instal·lacions de terrasses
+
+  Data 19-7-2022
+següents:
+
+  1. Aquelles terrasses d’activitats complementàries a les activitats principals desenvolupades a l’empara d’una concessió administrativa
+  municipal.
+
+  Exemples: mercats, centres cívics, poliesportius... sempre que les activitats complementàries de l’activitat principal tinguin accés directe
+  des del carrer. En cas contrari no s’hi podrà instal·lar una terrassa.
+
+  Butlletí Oficial de la Província de Barcelona
+  2. Aquelles terrasses que s’autoritzin a parcs i jardins municipals, encara que l’atorgament de la llicència sigui competència de l’àrea de
+  Parcs i Jardins.
+
+  3. Aquelles terrasses que s’autoritzin als fronts marítims, ports i platges.
+
+  4. Concessions d’altres administracions.
+
+  L’Ordenança de terrasses NO ÉS D’APLICACIÓ en ESPAIS PRIVATS D’ÚS PRIVAT.
+  B
+
+  BLOC I : SÍNTESI I CONCEPTES CLAU DE L’ORDENANÇA  4
+
+===== pàg. 33 =====
+2. Conceptes generals relatius a la instal·lació de terrasses
+
+Definicions bàsiques: (art. 5)
+
+TERRASSA: espai lliure degudament autoritzat i delimitat on s’ubiquen els elements bàsics i accessoris, vinculat i complementari a un establiment
+
+  A
+de restauració o assimilat situat en planta baixa o en altres situacions amb accés directe i exclusiu des de l’espai públic i on es duen a terme les
+mateixes activitats i s’ofereixen els mateixos productes que a l’establiment del qual depenen.
+
+  https://bop.diba.cat
+ACTIVITAT COMPLEMENTÀRIA: activitat que depèn d’una activitat principal (restaurants/bars d’hotels, de centres cívics, de poliesportius, de
+mercats, etc.).
+
+NOTA: Si es tracta d’una activitat complementària a una activitat principal, per poder instal·lar-hi una terrassa és imprescindible que l’activitat
+complementària tingui accés directe des de l’espai públic.
+
+Si l’activitat complementària està, per exemple, dins d’un hotel, podrà tenir terrassa si i només si l’activitat complementària té accés directe des
+de l’espai públic. Es considera accés directe quan l’activitat complementària té façana al mateix espai públic.
+
+  Pàg. 33-99
+Espai lliure d’ús públic: espai obert de titularitat pública o privada que, d’acord amb les determinacions del planejament urbanístic o altres
+instruments jurídics, no té restriccions a l’ús públic. Els porxos queden inclosos expressament en aquest concepte
+
+2.1. ESPAIS DE LOCALITZACIÓ
+
+  CVE 202210108126
+Les terrasses es poden localitzar en diversos tipus d’espai, i en funció de la seva localització es determinaran les condicions generals de regulació.
+
+  ESPAIS DE LOCALITZACIÓ
+
+  CARRERS AMB VORERES
+  DIFERENCIADES DE LA   Carrer en el qual la vorera i la calçada es troben a diferents nivells.
+  CALÇADA
+
+  Data 19-7-2022
+  CARRERS DE   Carrer en el qual no hi ha desnivell entre la vorera i la calçada, tant si existeix una diferenciació física entre
+  PLATAFORMA ÚNICA  la calçada i la vorera per a vianants com si no (existència de fitons, jardineres, etc.).
+
+  PLACES   Espai públic urbà ampli i descobert delimitat per la trama urbana.
+
+  Butlletí Oficial de la Província de Barcelona
+  PORXOS   Espai (públic o privat) lliure d’ús públic cobert a causa de l’arquitectura d’una edificació.
+
+  RAMBLES I PASSEIGS   Vial per a vianants de secció ampla que habitualment consta d’arbrat i vorada central.
+
+  FRONT MARÍTIM, PORTS,
+  PLATGES, PARCS I   Front marítim, platges, ports o espais de parcs i jardins.
+  JARDINS
+
+   Tots aquells espais de domini públic i de titularitat privada o pública on sigui viable la localització d’una
+  ALTRES ESPAIS
+  terrassa (patis interiors d’ús públic, etc.).
+
+2.2.  EMMAGATZEMATGE DELS ELEMENTS DE LA TERRASSA
+
+L’emmagatzematge dels elements de la terrassa serà bé al mateix local de l’establiment, bé a un espai annex tipus magatzem.
+
+En cas de no disposar d’un magatzem per als elements de la terrassa, les taules, les cadires i els para-sols podran quedar apilats i ben recollits a
+  B
+
+l’exterior, dins de l’espai delimitat de la terrassa, fins a l’hora de tancament del local, sense causar molèsties a la via pública.
+
+  BLOC I : SÍNTESI I CONCEPTES CLAU DE L’ORDENANÇA  5
+
+===== pàg. 34 =====
+BLOC II: REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES
+3.  Regulació general: normes aplicables a totes les terrasses
+
+  A
+Totes les instal·lacions a què fa referència l’Ordenança i, per tant, aquest manual estan sotmeses a unes premisses comunes que es detallen a
+continuació.
+
+  https://bop.diba.cat
+  NORMES APLICABLES A TOTES LES TERRASSES
+
+  LLICÈNCIA MUNICIPAL   Totes les terrasses necessiten una llicència municipal i la corresponent llicència d’activitat.
+
+  MÒDUL BÀSIC:
+
+  Pàg. 34-99
+   Correspon a una taula i quatre cadires, amb un mínim d’ocupació d’1,50 m x 1,50 m
+
+  Aquestes mides dels mòduls són les mínimes, per tant no
+  s’accepten mòduls bàsics inferiors a 1,50 x 1,50 m.
+
+  CVE 202210108126
+  En ordenacions estàndard només es podrà augmentar la mida del
+  mòdul si el titular ho sol·licita.
+
+  MÒDUL REDUÏT:
+
+  Data 19-7-2022
+  TIPUS DE MÒDULS
+  (art. 6)
+   Correspon a una taula i dues cadires, amb una ocupació mínima de 0,80 m x 1,50 m.
+
+   Aquest mòdul només es podrà sol·licitar excepcionalment per qüestions de manca d’espai.
+
+  Butlletí Oficial de la Província de Barcelona
+  MÒDUL DE PLATAFORMA:
+
+   L’ocupació de les terrasses a la calçada ve determinada per un mòdul rectangular amb una superfície
+  equivalent a la del mòdul bàsic (2,25m2).
+  B
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  6
+
+===== pàg. 35 =====
+COL·LOCACIÓ I COMBINACIÓ DE MÒDULS:
+
+   No es permet la combinació de diferents orientacions de mòduls reduïts. La combinació de mòduls bàsics i
+
+  A
+  mòduls reduïts en una mateixa terrassa requerirà d’un informe previ de la Comissió de Terrasses, sempre
+  que es respecti l’espai delimitat i la capacitat d’ocupació.
+   El mòdul reduït sorgeix únicament i exclusivament per aportar una solució a voreres de secció reduïda.
+
+  https://bop.diba.cat
+  Pàg. 35-99
+  CVE 202210108126
+   Els mòduls reduïts es col·locaran PREFERENTMENT amb la mida llarga (1,50 m) en paral·lel a la façana.
+
+  Data 19-7-2022
+  COL·LOCACIÓ I
+  COMBINACIÓ DELS
+  MÒDULS
+  (art. 6)
+
+  Butlletí Oficial de la Província de Barcelona
+   Per qüestions d’entorn es permet situar el mòdul amb un gir de 90º si el districte valora correctament el
+  polígon resultant pel que fa a l’homogeneïtat de la via pública (vegeu-ne el gràfic més avall).
+
+  B
+
+   Els mòduls ubicats a les plataformes de calçada només poden ser bàsics, tant en plataformes en
+  xamfrà, com en plataformes en cordó.
+
+BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  7
+
+===== pàg. 36 =====
+NOMBRE MÍNIM DE MÒDULS:
+
+   Nombre mínim de mòduls per terrassa a vorera: 1 mòdul.
+
+  A
+   Nombre mínim de mòduls per terrassa en plataformes de calçada: 2 mòduls bàsics.
+
+  https://bop.diba.cat
+  NIVELL DE TOLERÀNCIA / CAPACITAT D’OCUPACIÓ:
+
+   En cas que la superfície de terrassa permeti N mòduls + 2/3 de mòdul (≤0,50 m), es permetrà una tolerància
+  i s’arrodonirà la fracció a l’alça, sempre que la distància ho permeti. Si la fracció correspon a menys de mig
+  mòdul, no s’aplicarà l’arrodoniment a l’alça.
+
+  Exemple: respectant totes les distàncies reguladores de l’Ordenança, dins la superfície de terrassa
+  COL·LOCACIÓ I
+  resultant hi caben 4 mòduls bàsics + ¾ de mòdul bàsic. Aleshores la llicència serà per a 5 mòduls. La
+  COMBINACIÓ DELS
+  tolerància es repartirà entre els dos costats de la terrassa.
+
+  Pàg. 36-99
+  MÒDULS
+  (art. 6)
+   En el cas de voreres amb un ample superior a 4,5m es podrà admetre un augment de fins a un metre per a
+  cadascun dels dos laterals. En aquells casos que degut a la configuració de l’espai públic aquesta condició
+  no es pugui implementar, es permetrà una superació màxima de 2m de forma acumulada a un costat. Es
+  mantindran en tot moment les distàncies d’accessos a veïns definides en l’Ordenança.
+
+  CVE 202210108126
+  En aquests casos no s’admeten jardineres ni mampares laterals.
+
+   En el cas de terrasses a calçada, la plataforma s’ubicarà preferentment davant del local i centrades. Es
+  podrà admetre el seu desplaçament sempre i quan es mantingui part de la terrassa dins de la projecció del
+  front del local. No s’admetran terrasses desvinculades dels locals.
+
+  Vegeu-ne l’explicació gràfica i detallada a l’annex d’aquest manual.
+
+  Data 19-7-2022
+   L’ocupació de la terrassa en vorera ve delimitada per l’espai autoritzat i s’ha de marcar al paviment amb una
+  ratlla de pintura deleble, discontínua, de color blanc o d’un color prèviament autoritzat que s’integri millor
+  en el paisatge, d’un màxim de 0,50 m d’ample.
+   En les terrasses en vorera s’han de senyalitzar les cantonades, els canvis de direcció i les delimitacions
+  rectes amb trams de 0,20 m de llarg, repartides proporcionalment i separades un mínim de 3 m i un màxim
+  de 4,5 m.
+
+  Butlletí Oficial de la Província de Barcelona
+   La línia es pintarà des del límit de terrassa que correspongui per llicència cap enfora, deixant les marques
+  DELIMITACIÓ  sempre visibles (vegeu-ne el gràfic) en terrasses en vorera.
+  (art. 7)
+   En vorera, totes les terrasses estan obligades a delimitar el perímetre de la superfície concedida.
+
+   En el supòsit de les terrasses ubicades a la calçada l’ocupació de la terrassa ve delimitada per l’espai
+  interior dels elements perimetrals de la plataforma.
+
+   En el supòsit de combinació de terrassa a vorera i calçada, el tram de vorera s’ha de senyalitzar segons
+  s’indica a continuació, amb excepció de tot el tram contigu a la plataforma.
+
+Mides de les marques de vorera:
+  B
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  8
+
+===== pàg. 37 =====
+Les marques de les terrasses en vorera es pintaran des de la superfície atorgada a la llicència cap enfora, sense que puguin ser tapades per cap
+element de la terrassa.
+
+  JARDINERES
+
+  A
+  https://bop.diba.cat
+  L’ample mínim
+  de les jardineres
+  en vorera serà
+  de 0,30 m
+
+  Pàg. 37-99
+  MESURA DE LA CAPACITAT D’OCUPACIÓ:
+
+   Nombre i tipologia de mòduls (bàsic o reduït) = nombre de cadires = capacitat de la terrassa.
+
+  CVE 202210108126
+  CAPACITAT MÍNIMA / MÀXIMA:
+
+   Capacitat mínima: 1 mòdul (bàsic o reduït) en el cas de terrasses a voreres i 2 mòduls bàsics a calçada.
+
+   La capacitat màxima vindrà definida per:
+
+  1.  Les condicions d’accessibilitat que calgui aplicar per normativa segons la capacitat interior
+  del local i de la terrassa..
+  2.  El nombre i la tipologia de sanitaris condiciona la capacitat total (annex V de l’Ordenança
+  municipal de les activitats i establiments de concurrència pública de Barcelona ).
+
+  Data 19-7-2022
+  3.  Les limitacions de distàncies i ubicació establertes a la Ordenança de Terrasses, tot
+  respectant el caràcter orientatiu de les distàncies contingudes a l’Annex I.
+
+  En el cas d’establiments assimilats als de restauració, inclosos els alimentaris
+ CAPACITAT D’OCUPACIÓ  especialistes amb degustació, els són d’aplicació les obligacions establertes per la
+  normativa sectorial que els resulti d’aplicació.
+
+  Butlletí Oficial de la Província de Barcelona
+  Tolerància de capacitat màxima: es permet arrodonir el nombre de mòduls a l’alça amb un increment
+  d’un màxim de 3 persones més.
+
+  NIVELL DE TOLERÀNCIA RESPECTE DE LES SUPERFÍCIES D’IMPLANTACIÓ DE LA TERRASSA:
+
+   En cas que la superfície de terrassa permeti N mòduls + 2/3 de mòdul (o superior), es permetrà una
+  tolerància i s’arrodonirà la fracció a l’alça.
+
+  Exemple: respectant totes les distàncies reguladores de l’Ordenança, dins la superfície de terrassa
+  resultant hi caben 4 mòduls bàsics + ¾ de mòdul bàsic. Aleshores la llicència serà per a 5 mòduls .
+
+   En el cas de voreres amb un ample superior a 4,5m es podrà admetre un augment de fins a un metre per a
+  cadascun dels dos laterals. En aquells casos que degut a la configuració de l’espai públic aquesta condició
+  no es pugui implementar, es permetrà una superació màxima de 2m de forma acumulada a un costat. Es
+  mantindran en tot moment les distàncies d’accessos a veïns definides en l’Ordenança.
+
+  MARC LEGAL CONCURRENT:
+  INSTAL·LACIONS
+  ELÈCTRIQUES
+  B
+
+   El subministrament elèctric que dóna servei a una terrassa se sotmet a les reglamentacions vigents per a
+  (art. 8)
+  les instal·lacions de baixa tensió i les instal·lacions en espai d’ús públic.
+
+ BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  9
+
+===== pàg. 38 =====
+CONDICIONS PER A LA INSTAL·LACIÓ:
+
+   El soterrament de la instal·lació elèctrica només es podrà realitzar amb autorització expressa del districte
+  (autorització inclosa expressament a la llicència) si les condicions del subsòl ho permeten i la urbanització
+  integri el pas de la instal·lació corresponent.
+
+  A
+   Amb l’autorització del districte, el titular de la llicència haurà de gestionar l’execució de les obres davant de
+  l’ACEFAT i complir les condicions que se li especifiquin. Pot ser que es denegui el soterrament per les
+
+  https://bop.diba.cat
+  condicions del subsòl.
+
+   La instal·lació que dóna suport a l’enllumenat s’ha de realitzar de manera que quan es tanqui l’establiment
+  permeti deixar totalment aïllada l’alimentació elèctrica de la terrassa.
+
+   La instal·lació elèctrica de la terrassa s’ha de desconnectar des del quadre general de l’establiment de
+  restauració o assimilat de forma independent a la resta d’instal·lacions dels locals.
+
+  Pàg. 38-99
+   Les instal·lacions elèctriques aèries no estan permeses si la terrassa està situada a una distància superior a
+  4 m de la façana.
+
+   Les instal·lacions elèctriques aèries no poden creuar la calçada.
+
+  CVE 202210108126
+  SOL·LICITUD DE SOTERRAMENT DE LES LÍNIES ELÈCTRIQUES i ANCORATGE DE PARA-SOLS:
+
+   Procés de sol·licitud de permís d’obres per al soterrament de línies elèctriques i/o l’ancoratge de para-sols:
+
+  1. Un cop obtinguda l’autorització expressa del districte (que consta a la llicència), el titular haurà de
+  gestionar el permís d’obres davant de l’ACEFAT.
+
+  2. La documentació necessària que demana l’ACEFAT per a la tramitació del permís de connexió de
+  servei d’electricitat soterrada per a terrassa (longitud de rasa <25 m) és la següent:
+
+  Data 19-7-2022
+  a)  Documentació que demana la mateixa Ordenança de terrasses:
+   Presentar la llicència municipal de la terrassa, d’acord amb l’art. 38 (s’haurien d’actualitzar les
+  llicències antigues d’acord amb l’art. 48c) juntament amb el plànol de situació dels elements
+  que integren la terrassa: taules, cadires, para-sols, jardineres, estufes, elements publicitaris i
+  altres elements descrits a l’art 17.
+
+  Butlletí Oficial de la Província de Barcelona
+  b)  Documentació que demana l’Ordenança d'obres i instal·lacions de serveis en el domini
+  públic municipal, art. 24/25, per a ramals i rases de serveis de particulars:
+   Plànol a escala 1:500 del traçat de la rasa, incloent-hi seccions tipus del prisma o de la
+  canonada que es vol instal·lar amb detall dels gruixos dels paviments afectats de vorera i/o de
+  calçada, així com els sobreamples de la reposició de paviments.
+
+   Plànol de detall d’elements singulars (arquetes), si escau.
+
+   Pressupost de l’obra civil.
+
+   Assumpció de la direcció d’obra externa.
+
+   Per a les instal·lacions elèctriques, s’aportarà el projecte elèctric de baixa tensió d’acord amb
+  l’art. 8 de l’Ordenança de terrasses vigent
+  B
+
+BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  10
+
+===== pàg. 39 =====
+4.  Requisits bàsics de localització i regulació respecte a l’entorn urbà
+
+Per poder instal·lar una terrassa ocupant l’espai d’ús públic, és d’obligació disposar de la llicència corresponent. Per obtenir la llicència, cal complir
+la regulació que articula l’Ordenança de terrasses de Barcelona i seguir les condicions de localització que s’hi especifiquen. En aquest apartat es
+detallen els requisits i paràmetres d’ordenació de les terrasses pel que fa a les distàncies i separacions mínimes respecte a l’espai públic i respecte
+als elements urbans situats a la via pública.
+
+  A
+4.1. REQUISITS BÀSICS DE LOCALITZACIÓ
+
+  https://bop.diba.cat
+Per a terrasses en vorera:
+
+Les terrasses de vorera s’han de situar sempre al límit de la calçada, respectant les distàncies reguladores del punt 4.2. d’aquest manual, i no s’han
+de situar adossades a la façana, tret dels supòsits previstos a l’article 11.3 de l’OT. Per tant, en qualsevol espai d’ús o domini públic queda prohibida
+la situació de la terrassa adossada a la façana del local, llevat de les excepcions següents:
+
+EXCEPCIONS:
+
+  Pàg. 39-99
+Excepció 1: es podrà situar la terrassa adossada a façana en el cas de xamfrà si i només si es compleix tota la regulació de l’Ordenança i, amb
+especial atenció, les condicions dels elements de senyalització per tal de permetre a les persones cegues o amb dificultat visual seguir el seu camí
+sense dificultats.
+
+La disposició de terrasses adossades a la façana, la qual ha d’estar fonamentada, requereix, en tot cas, d’un informe favorable de la Ponència
+Tècnica de Terrasses i d’un informe favorable de l’Institut Municipal de Persones amb Discapacitat i que s’adoptin les mesures oportunes per
+
+  CVE 202210108126
+garantir l’itinerari de vianants accessible, les quals s’han de fixar a la llicència corresponent, i el seu cost l’ha d’assumir el titular de la llicència.
+
+La longitud màxima de la terrassa a vorera ve determinada per la projecció de la façana que ocupa l’establiment.
+
+  L = amplada de la vorera
+
+  Terrassa amb mòdul bàsic: mínim L = 4,60 m
+
+  Data 19-7-2022
+  Terrassa amb mòdul reduït: mínim L = 3,40 m
+
+  d = 50% de L (justificadament entre el 40% i el 60%)
+  i no inferior a 1,80 m
+
+La terrassa a vorera se situarà al límit de la calçada, deixant les distàncies de separació mínimes que determina l’Ordenança.  Butlletí Oficial de la Província de Barcelona
+  B
+
+En carrers de vorera diferenciada s’ha de mantenir un espai lliure de pas, preferentment entre la façana i la terrassa que, de forma orientativa, és del
+50% (justificadament entre el 40% i el 60%) de l’amplada total de la vorera.
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  11
+
+===== pàg. 40 =====
+Es contempla una tolerància relativa a la longitud màxima de la terrassa:
+En cas que la superfície de terrassa permeti N mòduls + 2/3 de mòdul (o superior), s’arrodonirà la fracció a l’alça, sempre que la distància per
+col·locar un mòdul més no superi els 0,50 m.
+
+Exemple: respectant les totes distàncies reguladores de l’Ordenança, dins la superfície de terrassa resultant hi caben 4 mòduls bàsics + ¾ de mòdul
+bàsic. Aleshores la llicència serà per a 5 mòduls bàsics.
+
+  A
+  si la SUPERFÍCIE TERRASSA = N mòduls + 2/3 mòdul (o superior),
+
+  https://bop.diba.cat
+  aleshores SUPERFÍCIE TERRASSA = N mòduls + 1
+
+  Pàg. 40-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  12
+
+===== pàg. 41 =====
+En el cas de voreres d’amplada superior a 4,5m, la distància que es pot sobrepassar respecte del front de façana pot arribar a ser fins a 1m.
+Allà on la configuració de l’espai públic no permeti implementar-ho, es permetrà fins a un màxim de 2m de forma acumulada a un costat.
+
+  A
+  https://bop.diba.cat
+  Pàg. 41-99
+  CVE 202210108126
+  Data 19-7-2022
+Les terrasses s’han d’instal·lar segons les condicions que es defineixen a la taula adjunta:
+
+  SITUACIÓ ESPECIAL (ESTABLIMENTS CONFRONTATS)
+  SITUACIÓ GENERAL
+
+  Butlletí Oficial de la Província de Barcelona
+  (art. 9)
+
+  Si la longitud d’ambdós espais ocupats de forma contínua per les
+  En els casos estàndard, la terrassa de vorera s’haurà
+  terrasses mesurada en paral·lel a la façana supera els 10 m, les
+  d’instal·lar dins de la delimitació autoritzada sense
+  terrasses hauran de mantenir entre elles una separació útil mínima
+  ultrapassar els límits interiors del local.
+  d’1,80 m, llevat que la llicència contingui disposicions diferents.
+
+  L = amplada vorera. Mínim L = 3,60 m
+  d = longitud d’ambdós espais ocupats de forma contínua per les terrasses
+  B
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  13
+
+===== pàg. 42 =====
+Per a terrasses en calçada:
+
+Longitud orientativa de la plataforma:
+Si està situada en un cordó de serveis d’aparcament en línia serà orientativament d’un mínim 4,4m i màxim d’un 10,5m.
+Si està situada en aparcament de xamfrà, bateria o semibateria serà orientativament d’un mínim 3,50m i màxim d’un 6,50m.
+
+  A
+  https://bop.diba.cat
+  Pàg. 42-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  14
+
+===== pàg. 43 =====
+La terrassa a calçada podrà admetre el seu desplaçament sempre i quan es mantingui part de la terrassa dins la projecció del front del local i podrà
+ocupar el front d’accessos de veïns. En cap cas s’admetran terrasses desvinculades dels locals.
+
+  A
+  https://bop.diba.cat
+  Pàg. 43-99
+  SITUACIÓ GENERAL  SITUACIÓ ESPECIAL (ESTABLIMENTS CONFRONTATS)
+
+  CVE 202210108126
+  Per raons de bon manteniment de la via pública, cal evitar les tirades excessivament
+  llargues de plataformes d’ampliació. És per això que, orientativament, s’han d’evitar
+  En els casos estàndard, la terrassa a  plataformes de més de 10,50 m
+  calçada s’haurà d’instal·lar davant del  Es recomana deixar una distància sense ocupar de 5m entre plataformes contigües.
+  local i centrada.  Excepcionalment, en terrasses molt properes i a falta d’espai, es podrà reduir a un mínim
+  de 2m. Quan no sigui possible, els operadors podran compartir una mateixa plataforma o
+  bé dues plataformes totalment annexes del mateix model i aparença, tal i com s’indica
+  en l’apartat anterior que, orientativament, tindrà una longitud màxima de 10,50m.
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+La concessió de la plataforma no depèn exclusivament de l’amplada de la vorera.
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  15
+
+===== pàg. 44 =====
+En tots els casos:
+
+A llarg d’un mateix eix viari, totes les terrasses s’hauran de disposar de manera que respectin l’homogeneïtzació estètica i funcional del carrer per tal
+que el conjunt de les terrasses quedi globalment integrat en la conceptualització del vial.
+En cas de terrasses contigües a calçada, sigui en cordó o en xamfrà, caldrà utilitzar un model únic de plataforma inclosos els casos amb més d’un
+
+  A
+operador.
+
+En el cas que s’hagi concedit una terrassa a calçada davant d’un establiment que pugui disposar de terrassa, el local que ja disposava de terrassa
+
+  https://bop.diba.cat
+manté les mateixes condicions fins al venciment de la concessió el 31 de desembre de l’any en curs. El local que demani la llicència amb
+posterioritat la podrà instal·lar a partir del següent període de vigència i hauran de respectar els criteris establerts en aquest manual.
+En cas de concurrència, cada establiment tindrà preferència per ocupar el seu front de local.
+
+SITUACIONS ESPECIALS:
+
+Situació 1: Existeix una terrassa a vorera amb llicència. Al cap d’un temps s’instal·la una terrassa nova en situació contigua a l’existent. Com
+s’assumeix la distància de separació entre les dues terrasses?
+
+  Pàg. 44-99
+   El local que ja disposava de llicència manté les mateixes condicions fins al venciment d’aquesta llicència (31 de desembre) i per
+  tant, inicialment, no modifica la seva superfície de terrassa.
+
+   Durant aquest temps, el local que ha arribat més tard assumirà el 100% de la distància de separació (1,80 m) fins que venci la vigència de
+
+  CVE 202210108126
+  la llicència del local existent.
+
+   Un cop s’hagi de renovar la llicència, la distància de separació (1,80 m) serà assumida de forma solidària entre els dos locals i durant tot el
+  proper exercici a partir de l’1 de gener de l’any següent.
+
+En qualsevol situació on hi hagi la sol·licitud de terrassa en un espai de front del local ocupat per una altra terrassa serà resolt d’acord amb un criteri
+anàleg.
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  16
+
+===== pàg. 45 =====
+4.2. REGULACIÓ RESPECTE A L’ESPAI PÚBLIC URBÀ
+
+La regulació de la localització de les terrasses està condicionada al tipus d’espai on s’ubica la terrassa i el seu entorn immediat. A continuació es
+detallen les condicions específiques de localització segons els espais descrits a l’apartat 2.1. d’aquest manual.
+
+  A
+  TERRASSES A VORERA
+
+  https://bop.diba.cat
+   ESPAI LLIURE DE PAS PER ALS VIANANTS ENTRE LA FAÇANA I LA TERRASSA: no inferior al 50% de
+  l’ample total de la vorera, amb un mínim d’1,80 m. Justificadament es pot adoptar una altra distribució de
+  l’espai lliure, mantenint lliure entre el 40 i el 60%. Per modificar els percentatges esmentats, caldrà informe
+  favorable de la Ponència Tècnica de Terrasses.
+
+   SEPARACIÓ MÍNIMA RESPECTE A LA CALÇADA segons la casuística específica:
+
+  1. Carrers sense aparcament:
+
+  Pàg. 45-99
+  A. La terrassa se situarà a 0,80 m de l’encintat si no s’hi col·loquen jardineres de separació.
+
+  B.  La terrassa se situarà a 0,60 m de l’encintat si s’hi col·loquen jardineres, que han d’estar dins de
+  la superfície d’ocupació de la terrassa.
+
+  CVE 202210108126
+  Data 19-7-2022
+  CARRERS AMB
+  VORERES
+  DIFERENCIADES
+  DE LA CALÇADA
+
+  Butlletí Oficial de la Província de Barcelona
+  (art.10 i 11)  2. Carrers amb aparcament en línia (o aparcament de motos):
+  A. La terrassa se situarà a 0,80 m de l’encintat en tots els casos (amb o sense jardineres).
+
+  3. Carrers amb aparcament en bateria o semi bateria:
+  B. La terrassa se situarà a 0,80 m de l’encintat en tots els casos (amb o sense jardineres).
+
+  B
+
+   Cada tram de vial entre cruïlles ha de ser homogeni pel que fa a la situació de les terrasses.
+
+   Els possibles canvis entre les terrasses adossades a la façana o a la vorada estan determinats per les
+  transicions entre el carrer i el xamfrà, amb un mínim de distància entre terrasses contigües d’1,80 m o el que
+  la norma d’accessibilitat vigent estipuli com a pas mínim accessible a la via pública.
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  17
+
+===== pàg. 46 =====
+ No està permesa la instal·lació de mobiliari auxiliar.
+
+   En cas d’agrupació (instal·lació de terrassa en plataforma i vorera alhora), els mòduls situats a la vorera es
+  situaran a 0,80 m de la vorada per deixar accés a les taules als cambrer i clients.
+
+  A
+  https://bop.diba.cat
+  TERRASSES A CALÇADA
+
+   Cal tenir en compte les consideracions exposades en l’apartat anterior 4.1 Requisits bàsics de
+  localització i a l’apartat 5.3 Regulació dels elements de les terrasses (apartat Condicions d’instal·lació i
+  ubicació de les plataformes).
+
+  Pàg. 46-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  18
+
+===== pàg. 47 =====
+REGULACIÓ BÀSICA DELS ALTRES ESPAIS DE LOCALITZACIÓ
+
+   Regulació: en carrers de plataforma única amb trànsit de vehicles que disposen de separació visual al
+  paviment o d’elements de diferenciació (fitons, jardineres o altres) és d’aplicació la regulació corresponent
+  a carrers amb voreres diferenciades de la calçada.
+
+  A
+   Ocupació: en carrers de plataforma única sense trànsit de vehicles s’autoritzen les terrasses sempre que
+
+  https://bop.diba.cat
+  permetin un espai mínim de pas per a vehicles d’emergència i respectin les condicions d’accessibilitat a
+  façanes.
+
+  Pàg. 47-99
+  CARRERS DE
+  PLATAFORMA ÚNICA
+  (art. 12)
+
+  CVE 202210108126
+   Ocupació: en carrers de plataforma única, la terrassa no pot ocupar més del 35% de l’ample del carrer.
+
+  Data 19-7-2022
+  Qualsevol altra solució diferent a aquest esquema haurà de ser aprovada per la CTT.
+
+  No es col·locaran plataformes en carrers de plataforma única. Es podrà concedir terrassa en els espais que
+  estiguin marcats com a zona d’aparcament, sempre i quan es delimiti amb fitons.
+
+  Butlletí Oficial de la Província de Barcelona
+  PLACES
+   Ocupació: en cap cas, el conjunt de terrasses de la plaça no podrà ocupar més del 50% de la superfície
+  (art. 13)
+  lliure i trepitjable de la plaça (en aquest càlcul no computa la part de circulació dels vehicles ni els parcs
+  infantils, etc.).
+
+   Ocupació: s’haurà de deixar sempre una distància d’1,80 m de separació entre la terrassa i la façana
+  PORXOS
+  interior i contínua del porxo.
+  (art. 14)
+   Elements permesos: en els porxos només es poden situar taules, cadires, faristols i estufes.
+
+   Ocupació: el conjunt de terrasses autoritzat a les rambles i als passeigs no pot ocupar més del 50% de
+  RAMBLES I PASSEIGS
+  l’ample de la rambla o el passeig central.
+  (art. 15)
+   Homogeneïtat: quan només sigui possible situar les terrasses a un dels dos costats, s’ha de mantenir
+  B
+
+  aquesta distribució al llarg de tota la rambla o passeig.
+
+FRONT MARÍTIM, PORTS,
+  PLATGES, PARCS I   Competència de la regulació: el nombre i la ubicació de les terrasses que es poden autoritzar en el front
+  JARDINS  marítim, els ports, les platges i els parcs i jardins vénen regulats per les condicions específiques de les
+  (art. 16)  concessions administratives d’aquests espais.
+
+BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  19
+
+===== pàg. 48 =====
+4.3. REGULACIÓ RESPECTE ALS ELEMENTS URBANS
+(art. 10)
+Limitacions de distàncies i ubicació establertes a la Ordenança de Terrasses, tot respectant el caràcter orientatiu de les distàncies contingudes a l’Annex I.
+
+En aquest apartat es defineix la regulació de les distàncies mínimes de les terrasses al mobiliari urbà, l’arbrat i altres elements urbans.
+
+  A
+Amb la intenció de simplificar-ne la comprensió i atesa la pluralitat de situacions urbanes per a cada cas, s’ha elaborat una fitxa per a cada element
+regulat on es descriu la regulació en si mateixa i les possibles situacions urbanes que puguin establir-se.
+
+  https://bop.diba.cat
+SITUACIONS ESPECIALS:
+
+Quan canvia l’entorn pròxim a establiment i aquest canvi es produeix amb posterioritat a l’atorgament de la seva llicència de terrassa (aparició de
+guals nous, aparició d’aparcaments de minusvàlids, etc.), el districte haurà d’informar al titular de la llicència de les modificacions. El districte en
+valorarà la preferència i la prioritat i emetrà un informe al titular amb la resolució.
+
+  REGULACIÓ BÀSICA RESPECTE ALS ELEMENTS URBANS
+
+  Pàg. 48-99
+   En cas de no instal·lar protector d’escocells, s’haurà de deixar una distància de 0,20 m des del forat de
+  l’escocell als elements de terrassa que es trobin pròxims.
+
+   En cas d’instal·lar el protector d’escocells, haurà de ser el model normalitzat per l’Ajuntament de Barcelona,
+  dissenyat especialment per a aquesta finalitat.
+
+  CVE 202210108126
+  ESCOCELLS DELS   Quan el protector estigui normalitzat, serà instal·lat per Parcs i Jardins en aquelles terrasses que ho hagin
+  ARBRES  sol·licitat mitjançant instància.
+  annex A1
+   Tan bon punt s’hagi instal·lat el protector, no hi és d’aplicació cap distància mínima.
+
+   En cas que es desitgi col·locar el protector, mentre no s’hagi instal·lat s’haurà de deixar la distància de
+  0,20m des de l’escocell als elements de terrassa que quedin pròxims i la superfície de l’escocell ha de
+  quedar fora de la delimitació de terrassa.
+
+  Data 19-7-2022
+   La despesa que suposi la instal·lació del protector anirà a càrrec del titular de la terrassa.
+
+   No està permès tapar els escocells dels arbres.
+
+  ELEMENTS
+   Es deixarà una distància de 0,20 m respecte al perímetre exterior de l’element d’enllumenat.
+  D’ENLLUMENAT PÚBLIC
+
+  Butlletí Oficial de la Província de Barcelona
+   Senyalització vertical de trànsit situada en paral·lel a la vorada: 0,20 m
+
+   Senyalització vertical de panells informatius situats en perpendicular a la vorada:
+
+  1. Les terrasses sense para-sols: 0,20 m
+  2. Les terrasses amb para-sols: un mínim de 4 m o la distància suficient per no obstaculitzar la lectura
+  ELEMENTS DE  dels rètols, segons les indicacions de la Direcció General de Transports i Mobilitat.
+  SENYALITZACIÓ
+  annex A1
+   Senyalització vertical per a vianants: 2 m
+
+   Terrasses a calçada:
+
+  1. Les terrasses sense para-sols: 0,20 m
+  2. Les terrasses amb para-sols: un mínim de 4 m o la distància suficient per no obstaculitzar la lectura
+  dels rètols, segons les indicacions de la Direcció General de Transports i Mobilitat.
+
+   Guals a carrers on es permet l’aparcament: 1,50 m a cada costat del gual
+  B
+
+   Guals a voreres sense aparcament permès:
+  GUALS
+  annex A1  1. Carrers amb un sol sentit de circulació: 1,50 m al costat on no s’impedeix la visibilitat per a la
+  incorporació dels vehicles a la circulació i 3 m a l’altre costat. A ambdós costats: 5m sense
+  elements fixes que dificultin la visibilitat.
+
+  2. Carrers amb doble sentit de circulació: 3 m a cada costat del gual i 5m sense elements fixes que
+  dificultin la visibilitat a ambdós costats.
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  20
+
+===== pàg. 49 =====
+ Terrasses a calçada:
+
+  1. En el costat contrari al sentit de circulació es deixaran 5m per permetre la visió dels cotxes que
+  venen.
+  2. 1,5m a l’altre costat.
+
+  A
+  Els 5m s’estableixen per a permetre la visió de la sortida de vehicles del gual, per tant, en cap cas pot ser
+  ocupada per para-sols ni jardineres altes.
+
+  https://bop.diba.cat
+   Aquesta regulació és d’aplicació per a totes les parades d’autobús, amb o sense marquesina.
+
+   Frontalment, s’ha de deixar tot l’ample de la vorera fins a un límit lliure de:
+  PARADES BUS  1. 3 m del punt de parada senyalitzat en el sentit de la circulació i 5m sense elements fixes que dificultin la
+  annex A1  visibilitat.
+  2. 20 m en l’altre sentit del bus.
+
+  Pàg. 49-99
+   Terrasses a calçada:
+  1. 6m del punt de parada senyalitzat en el sentit de la circulació
+  2. 30m en l’altre sentit del bus
+
+  CVE 202210108126
+  PARADES TRAMVIA   A les parades de tramvia, frontalment s’ha de deixar tot l’ample de la vorera fins a un mínim lliure de 5 m
+  annex A1  respecte a les dimensions màximes definides per la pròpia parada.
+
+   Davant de les escales d’accés es deixarà lliure tot l’ample de la vorera fins a un mínim lliure de 15 m.
+
+   En els laterals de les escales d’accés es deixaran 1 m lliures i 5m sense elements fixes que dificultin la
+
+  Data 19-7-2022
+  visibilitat a la part posterior.
+
+   En el costat de les escales on se situa el punt d’informació de la parada es deixarà 1 m lliure i 5m sense
+  ACCESSOS METRO
+  annex A1
+  elements fixes que dificultin la visibilitat davant el panell informatiu.
+
+   Davant dels ascensors d’accés es deixaran 5 m lliures, i en els seus laterals, 1 m; i 5 m sense elements fixes
+  que dificultin la visibilitat a la part posterior.
+
+  Butlletí Oficial de la Província de Barcelona
+   Zones d’evacuació: es deixarà 1 m de distància respecte a les distàncies de seguretat marcades per l’SPEIS.
+
+   Escales mecàniques: distàncies assimilables a les de l’ascensor (5 m frontalment i 1 m als laterals) i 5m
+  sense elements fixes que dificultin la visibilitat a la part posterior.
+
+   Terrasses a calçada: no s’ocuparà l’espai del cordó de serveis que queda davant l’espai lliure de vorera
+  d’acord amb la descripció anterior.
+
+    Les terrasses s’hauran de separar 1 m dels carrils bici situats sobre la vorera.
+  CARRILS BICI
+  annex A1    Els carrils bici que estan sobre la calçada es consideren com un carril de trànsit normal, per tant cal
+  deixar 0,80 m de distància si no hi ha jardineres i 0,60 m si hi ha jardineres.
+
+    Terrasses a calçada: són incompatibles amb els carrils bici.
+
+  APARCAMENTS   Les terrasses de vorera s’hauran de separar frontalment tot l’ample de la vorera fins a un mínim lliure igual
+  RESERVATS PER A  a la totalitat de la plaça d’aparcament i no inferior a 2 m.
+  B
+
+  PERSONES AMB
+  DISCAPACITAT   Les terrasses de calçada s’hauran de separar 20cm respecte el límit de la plaça d’aparcament, que
+  annex A1  inclou el corresponent espai de transferència.
+
+BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  21
+
+===== pàg. 50 =====
+ Les terrasses hauran de deixar lliure, en tot cas, l’accés des de la vorera als contenidors de brossa.
+
+   Les terrasses s’hauran de separar 1,50 m lateralment dels límits específics on s’inclouen els elements de
+  ELEMENTS DE  recollida de brossa.
+ RECOLLIDA DE BROSSA
+
+  A
+  annex A1
+   Terrasses a calçada: en el cas de terrasses en cordó de serveis caldrà separar-se 2,60m en el sentit de
+
+  https://bop.diba.cat
+  circulació i 5,70m en sentit contrari. En el cas de xamfrà caldrà respectar una distància de 2m respecte
+  qualsevol punt dels contenidors.
+
+   Aparcament bicicletes: s’haurà de deixar una separació mínima d’1 m lateralment i 2 m frontalment.
+  APARCAMENTS DE
+ BICICLETES I PARADES
+  DE BICING   Bicing: s’haurà de deixar una separació mínima d’1 m lateralment a cadascun dels extrems. A més, també
+  annex A1  s’haurà de deixar 1m respecte el lector del Bicing.
+
+  Pàg. 50-99
+   Terrasses a calçada: s’haurà de deixar lateralment un mínim d’1 m en el cas de Bicing. En el cas
+  d’aparcament de bicicletes situats a la vorera, no s’ocuparà l’espai del cordó de serveis que queda davant.
+
+  CVE 202210108126
+   Les terrasses s’hauran de separar 1 m respecte al perímetre de tots els elements urbans (papereres, bancs,
+  caixes elèctriques, passos de vianants, etc.) que no estiguin regulats específicament.
+
+   Les terrasses s’hauran de separar 1 m a cada costat dels encaminadors per a persones amb dificultat visual.
+
+   Aquesta distància podrà ser modificada per la Comissió de Govern, previ informe de la Comissió
+  Tècnica de Terrasses.
+
+  Data 19-7-2022
+  ALTRES ELEMENTS   Les terrasses s’hauran de separar 0,80 m dels fitons com a límit de vorera quan estiguin
+  URBANS  específicament col·locats per aquest motiu.
+  annex A1
+   Les terrasses s’hauran de separar 0,20 m dels fitons com a element urbà quan estiguin col·locats per altres
+  motius (impedir aparcament de motos, etc.).
+
+   Terrasses a calçada:
+
+  Butlletí Oficial de la Província de Barcelona
+  1. Caldrà assegurar que aquesta sigui accessible de manera que la situació d’algun element urbà al
+  seu davant no en dificulti l’accés.
+  2. En el cas de passos de vianants, caldrà deixar lliures 1,5m en el sentit de circulació i 5m en
+  sentit contrari.
+
+  B
+
+BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  22
+
+===== pàg. 51 =====
+4.4. REGULACIÓ RESPECTE ALS EDIFICIS
+
+Les terrasses també estan subjectes a regulació respecte als edificis, que es detalla a continuació, juntament amb uns esquemes gràfics per tal de
+simplificar-ne la comprensió.
+
+  A
+  REGULACIÓ BÀSICA RESPECTE ALS EDIFICIS
+
+  https://bop.diba.cat
+  ACCESSOS A LES    Frontalment, ha de quedar lliure tot l’ample de la vorera, fins a un mínim lliure de 5 m.
+  ESCALES D’EDIFICIS
+  annex A1    Lateralment, cal deixar una distància de 2 m des de l’eix de la porta d’accés. Per tant, cal deixar 1 m a
+  cada costat en relació amb l’eix de la porta d’accés a l’escala.
+
+    Aquesta limitació no afecta les terrasses a calçada.
+
+  Pàg. 51-99
+EDIFICIS, MONUMENTS O    La regulació bàsica a aquests elements és una separació mínima de 2 m.
+ELEMENTS CATALOGATS
+  annex A1    En qualsevol cas, la regulació final vindrà determinada per l’Alcaldia a proposta del districte i previ
+  informe de la Comissió Tècnica de Terrasses.
+
+  CVE 202210108126
+Tot i que la projecció de la façana de l’establiment determini la longitud de la terrassa, en cas que hi hagi un accés de veïns contigu s’hauran de
+respectar les distàncies de seguretat descrites a la taula i al gràfic adjunts, per així permetre l’evacuació dels veïns amb total seguretat en cas
+necessari.
+
+TERRASSES A VORERA: ACCESSOS A LES ESCALES D’EDIFICIS
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  23
+
+===== pàg. 52 =====
+EDIFICIS O ELEMENTS CATALOGATS
+
+En els edificis, monuments o elements catalogats, es reservarà una distància de 2m en tot el seu perímetre segons els casos següents:
+
+  A
+  EDIFICIS  aplicació norma
+  NIVELLS A i B
+  CATALOGATS
+
+  https://bop.diba.cat
+  ELEMENTS  aplicació norma
+  SEMPRE
+  CATALOGATS
+
+En el cas d’elements aïllats, és important permetre la visió de l’element en perspectiva, sense que la terrassa o el conjunt de terrasses que l’envolten
+
+  Pàg. 52-99
+n’obstaculitzin la visibilitat.
+
+El districte competent serà qui decideixi la limitació de situar dues terrasses a dos costats contigus d’un element o monument catalogat, si escau,
+per mantenir-ne la perspectiva visual lliure d’obstacles.
+
+  CVE 202210108126
+En qualsevol dels casos, qualsevol terrassa que afecti un edifici, monument o element catalogat haurà de ser revisada per l’Alcaldia a través de la
+Comissió Tècnica de Terrasses i, per tant, s’haurà d’ajustar a les determinacions que estableixin aquests òrgans.
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  24
+
+===== pàg. 53 =====
+5.  Regulació dels elements propis de les terrasses
+
+Els elements admesos i els elements prohibits de la terrassa, així com les seves característiques, únicament són els descrits en l’Ordenança, per la
+qual cosa és important la lectura i comprensió d’aquest apartat, en el qual es detalla quins elements es permeten i quins es prohibeixen a les
+
+  A
+terrasses, així com la seva tipologia morfològica i la seva situació respecte a la terrassa.
+
+  https://bop.diba.cat
+5.1.  ELEMENTS ADMESOS I ELEMENTS PROHIBITS A LES TERRASSES
+
+A continuació es llisten els elements admesos i els elements prohibits a les terrasses. Els detalls de la seva morfologia es descriuen al punt 5.2 i 5.3
+d’aquest manual.
+
+  ELEMENTS ADMESOS I ELEMENTS PROHIBITS (art. 17)
+
+  ELS ELEMENTS DE LA TERRASSA EN CAP CAS ES PODEN RECOLZAR, LLIGAR O ANCORAR A L’ARBRAT O ALS ALTRES ELEMENTS URBANS
+
+  Pàg. 53-99
+    Elements bàsics de les terrasses: taules i cadires i, així mateix, la plataforma sobre la que s’ubiquen les
+  taules i cadires de les terrasses a calçada.
+
+    Elements accessoris de les terrasses: elements desmuntables com para-sols, paravents, jardineres,
+  ELEMENTS ADMESOS  testos, mobiliari auxiliar, il·luminació, estufes, mampares, pissarres, faristols o altres elements
+
+  CVE 202210108126
+  d’informació dels productes de l’establiment (vegeu el punt 6.3)
+
+    Les terrasses localitzades a porxos únicament admeten estufes i faristols com a elements accessoris.
+
+    Elements acústics externs o de megafonia
+
+    Neveres i elements de cocció
+
+  Data 19-7-2022
+    Il·luminació amb efectes de color o intermitències
+
+  ELEMENTS PROHIBITS    Actuacions en viu
+
+  Butlletí Oficial de la Província de Barcelona
+    Aparells i sistemes d’emissió i reproducció d’audiovisuals
+
+    Paravents en terrasses a calçada.
+
+    Les jardineres entre la calçada i la vorera en terrasses a calçada
+
+  B
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  25
+
+===== pàg. 54 =====
+5.2.  TIPUS D’ELEMENTS INSTAL·LATS A LES TERRASSES
+
+Per tal d’evitar confusions, a continuació es defineixen els elements propis de les terrasses, als quals fa referència l’Ordenança de terrasses de
+Barcelona i el present manual.
+
+  A
+Taules i cadires: elements on s’acomoden els clients de l’establiment.
+
+  https://bop.diba.cat
+  Mòdul bàsic: el conjunt format per 1 taula i 4 cadires, amb una ocupació mínima d’1,50 m x 1,50 m.
+
+  Mòdul reduït: el conjunt format per 1 taula i 2 cadires, amb una ocupació mínima de 0,80 m x 1,50 m. Aquest mòdul únicament es podrà
+  sol·licitar quan l’ample de la vorera no permeti col·locar-hi el mòdul bàsic.
+
+  L’ocupació de les terrasses a la calçada ve determinada per un mòdul rectangular amb una superfície equivalent a la del mòdul bàsic, la
+  qual correspon a una superfície de 2.25 m2.
+
+Plataforma: element sobre la que s’ubiquen les taules i cadires de les terrasses en calçada.
+
+  Pàg. 54-99
+Para-sol: element que es col·loca per protegir-se dels raigs del sol o de la pluja.
+
+Paravent: element (que en aquest cas haurà de ser solidari al para-sol) que serveix per resguardar-se de l'aire.
+
+  CVE 202210108126
+Mampara: plafó rígid muntat sobre una estructura que separa vàries estances.
+
+Jardinera i test: peces que contenen elements naturals de jardineria.
+
+Mobiliari auxiliar per als serveis de la terrassa: mobiliari que conté estris auxiliars de l’establiment localitzats a la terrassa.
+
+Il·luminació: tots aquells elements que proporcionin llum amb electricitat.
+
+Estufa: element que proporciona escalfor.
+
+  Data 19-7-2022
+Pissarra, faristol o elements de funcionalitat equivalent: elements per anunciar l’oferta de serveis localitzats a la terrassa.
+
+Bujol de recollida selectiva de residus: contenidor per recollir la brossa selectiva.
+
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  26
+
+===== pàg. 55 =====
+5.3. REGULACIÓ DELS ELEMENTS DE LES TERRASSES
+
+La plantilla de sol·licitud de llicència inclourà una llista de control perquè el titular indiqui quins elements instal·larà a la terrassa (para-sols, estufes,
+faristols, pissarres, jardineres, etc.). El districte facilitarà una fitxa per tal que el titular especifiqui els elements i les seves característiques. Caldrà
+emplenar la llista de control i indicar quins elements s’instal·laran a la terrassa en qüestió.
+
+  A
+El tràmit de sol·licitud de llicència de terrassa del portal de tràmits de l’Ajuntament inclou la plantilla de la sol·licitud que han d’utilitzar els
+interessats.
+
+  https://bop.diba.cat
+Els elements que s’instal·lin a les terrasses han de complir les característiques específiques següents:
+
+  CARACTERÍSTIQUES DELS ELEMENTS DE LES TERRASSES (1/3)
+
+    Material: seran preferentment d’alumini, d’acer inoxidable, fusta o material tèxtil.
+
+    Color: l’Ordenança no especifica tendència, preferència o obligatorietat de colors.
+
+  Pàg. 55-99
+    Retirada: totes les taules i cadires s’han de retirar diàriament de l’espai d’ús públic a partir de l’hora
+  de tancament de l’establiment Mentre l’establiment de la terrassa romangui obert, es permet l’apilament
+  TAULES I CADIRES  temporal de taules i cadires a l’espai d’ús públic sense obstaculitzar en cap cas l’espai de pas davant la
+  (art. 19/32/33)  façana.
+
+  CVE 202210108126
+    Requisits del model: han de disposar d’elements de protecció (tacs de goma als peus i punts de
+  contacte) per tal de minimitzar-ne el soroll.
+
+    Complements: si es volen lligar les taules i cadires amb cadenes o similars, caldrà disposar d’elements
+  amb protectors de goma o plàstic per minimitzar-ne el soroll.
+
+    Ús: cal especificar la voluntat d’instal·lar para-sols a la sol·licitud de llicència (si escau). Si els elements
+  urbans de l’entorn (senyalització vertical o altres) no permeten la instal·lació de para-sols per manca de
+
+  Data 19-7-2022
+  visibilitat o altres impediments, la terrassa no podrà tenir-ne.
+
+    Necessitat de declaració responsable:
+  1. Para-sols ancorats: caldrà la declaració responsable signada per un tècnic competent i el titular de
+  la terrassa. El tècnic competent serà l’instal·lador del para-sol. En cas que la mateixa casa de venda
+  del para-sol sigui qui l’instal·la, la declaració responsable la signarà la mateixa casa de venda
+  mitjançant un certificat. En el cas de plataformes a calçada, la declaració responsable d’aquesta
+  inclourà, si s’escau, l’ancoratge dels para-sols.
+
+  Butlletí Oficial de la Província de Barcelona
+  2. Para-sols no ancorats: si no es vol ancorar el para-sol (suport de contrapès), no serà necessària
+  cap declaració responsable.
+
+    Han de ser fàcilment desmuntables.
+
+    Retirada: s’han de retirar diàriament de l’espai d’ús públic a partir de l’hora de tancament de l’activitat de
+  la terrassa (excepte autorització expressa de l’Administració).
+
+  PARA-SOLS    Ancoratge: el districte corresponent és qui estableix les condicions en les quals es permet l’ancoratge
+  (art. 20/32)  d’aquest element al paviment i les dels elements de protecció dels buits de l’espai públic quan es retiren
+  els para-sols. El districte establirà les condicions específiques de la instal·lació. Un cop concedida la
+  llicència per part del districte, caldrà tramitar davant de l’ACEFAT el permís d’obres corresponent.
+
+    Dimensions:
+  1. Han de deixar una alçada lliure mínima de 2,20 m.
+  2. No poden sobrepassar els 3,50 m d’alçada màxima (incloent-hi tots els elements).
+  3. La projecció en planta del para-sol no pot superar els límits de delimitació de la terrassa (incloent-hi
+  les distàncies assenyalades per protegir l’arbrat).
+
+    Dimensions específiques per als para-sols de terrasses en calçada:
+  1. No pot haver-hi cap punt del para-sol a menys de 20cm del límit exterior de la plataforma. El límit per
+  B
+
+  la banda de la vorera ha de coincidir amb el límit de superfície concedida per llicència.
+  2. No es podran col·locar para-sols quan les condicions de seguretat viària així ho aconsellin.
+
+    Material: les cobertes dels para-sols han de ser de materials tèxtils o similars, suportats per elements
+  lleugers. El material tèxtil no podrà ser propagador de flama si hi ha estufes o elements d’il·luminació
+  propers. Per tal de certificar el material no propagador de flama, s’adjuntarà a la sol·licitud de llicència
+  una declaració responsable del tècnic competent i el titular per tal d’acreditar-ho.
+
+  BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  27
+
+===== pàg. 56 =====
+  Ús: només es permet l’ús d’aquest element en temporada d’hivern (de l’1 de novembre al 30 d’abril) i en
+  un màxim de 2 costats. Està prohibit col·locar paravents a plataformes a calçada.
+
+    Retirada: s’ha de retirar diàriament de l’espai d’ús públic a partir de l’hora de tancament de l’activitat de
+  la terrassa (excepte en el cas d’ordenacions singulars, prèvia autorització expressa de l’Administració).
+
+  A
+  PARAVENTS
+    Ancoratge: la llicència de terrassa és la que estableix les condicions en què es permet l’ancoratge
+  (art. 21)
+  d’aquest element al paviment.
+
+  https://bop.diba.cat
+    Requisits formals: ha ser enrotllable, solidari al para-sol i sense cap estructura addicional.
+
+    Material: ha de ser de material no rígid i transparent. El material no podrà ser propagador de flama si hi
+  ha estufes o elements d’il·luminació propers.
+
+  CARACTERÍSTIQUES DELS ELEMENTS DE LES TERRASSES (2/3)
+
+  Pàg. 56-99
+    Ús: només es poden autoritzar mampares rígides en els laterals si estan previstes expressament a la
+  llicència, als criteris territorials o a les zones d’excel·lència.
+
+    Material: han de ser de vidre transparent i sense estructura a la part superior. El vidre ha de ser de
+  seguretat (doble capa).
+
+  CVE 202210108126
+  MAMPARES
+  (art. 22)    Dimensions: han de tenir una alçada màxima des del paviment d’1,40 m. Si existeixen parts opaques, no
+  han de superar els 0,80 m d’alçada des del sòl.
+
+    Requisits d’integració: les mampares han de ser del mateix tipus. En cas de combinar-se amb
+  jardineres, han de ser solidàries i han de formar part del mateix disseny integrat i del mateix color que
+  l’estructura de suport.
+
+  Data 19-7-2022
+  JARDINERES A VORERES:
+
+    Ús: aquest element només pot constituir la separació física de la terrassa respecte a la calçada, en
+  carrers de voreres diferenciades de la calçada. En casos especials de criteris territorials o zones
+  d’excel·lència o bé previstos expressament a la llicència es pot autoritzar aquest element a places i
+  carrers de plataforma única sense trànsit de vehicles.
+
+  Butlletí Oficial de la Província de Barcelona
+    Material: el material ha de ser uniforme per a cada terrassa.
+
+    Dimensions: màxim 0,50 m d’amplada i 0,80 m d’alçada, poden arribar a 0,90m en el cas de jardineres
+  longitudinals sobre plataformes a calçada.
+
+    Requisits d’integració: han de contenir plantes i han de ser naturals, vives i d’una alçada màxima
+  respecte al paviment d’1,40 m.
+
+    Manteniment: és obligat el bon manteniment de les plantes i la seva conservació.
+JARDINERES I TESTOS
+  (art. 23)    Localització: aquests elements estan expressament prohibits com a delimitadors laterals permanents
+  (excepte en aquells casos previstos expressament a la llicència, als criteris territorials o a les zones
+  d’excel·lència). En terrasses a calçada no es podran col·locar jardineres entre la plataforma i la vorera.
+  Quan es tracti de terrasses en plataformes úniques no serà possible col·locar-ne si impedeixen
+  maniobres de bombers.
+  B
+
+BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  28
+
+===== pàg. 57 =====
+JARDINERES DE LES PLATAFORMES:
+
+    Les jardineres de les plataformes han d’estar homologades juntament amb la plataforma i formar part
+  del Recull d’Elements Urbans de l’Ajuntament de Barcelona.
+
+  A
+    Es col·locaran a 20cm respecte el límit de la plataforma.
+
+  https://bop.diba.cat
+    Les jardineres altes només es poden instal·lar en el límit de la plataforma que doni a un carril bus o un
+  carril de circulació, i han d’estar correctament ancorades a la plataforma per fer la funció de barana.
+
+    Per evitar generar barreres visuals excessives, es limita l’ús de jardineres altes al 50% de la llargada d’un
+  front de plataforma. Les jardineres altes s’han de combinar amb trams de jardineres baixa i/o barana.
+  S’entén per jardinera alta la que compta amb 90cm d’alçada. S’entén per jardinera baixa la que compta
+  amb un màxim de 45cm d’alçada.
+
+    En vies amb limitació de velocitat a 30km/h i amb només un carril de circulació, no es poden instal·lar
+
+  Pàg. 57-99
+  jardineres altes en la separació amb el carril de circulació. S’ha d’utilitzar, si s’escau, la barana i/o les
+  jardineres baixes.
+
+    Es poden col·locar jardineres baixes o elements limitadors en els límits laterals de plataformes
+  (perpendicular a la voreres) per separar-la dels cotxes aparcats, quan aquesta estigui enmig d’un cordó
+  d’estacionament de cotxes, o càrrega i descàrrega. Per contra, per tal de permetre l’accés als vehicles, no
+
+  CVE 202210108126
+  es poden instal·lar jardineres longitudinalment en plataformes que limitin amb un cordó d’estacionament
+  o càrrega i descàrrega.
+
+    En el límit amb el carril de circulació dels xamfrans, es poden instal·lar jardineres baixes en combinació
+  amb barana i cal evitar la instal·lació de jardineres altes.
+
+    Ús: només es pot autoritzar mobiliari auxiliar per als serveis de la terrassa si està previst expressament a
+  la llicència, als criteris territorials o a les zones d’excel·lència.
+
+  Data 19-7-2022
+    Ús: aquest mobiliari no es pot usar com a barra de servei, fer funcions d’elaboració o manipulació
+  d’aliments ni destinar-se a cap altre ús que desvirtuï el seu caràcter estrictament auxiliar.
+MOBILIARI AUXILIAR PER
+    Retirada: s’ha de retirar diàriament de l’espai d’ús públic a partir de l’hora de tancament de l’activitat de
+  ALS SERVEIS
+  la terrassa (excepte autorització expressa de l’Administració).
+  DE LA TERRASSA
+  (art. 24)
+    Dimensions: 0,90 m (alçada) x 0,60 m (amplada) x 1 m (longitud).
+
+  Butlletí Oficial de la Província de Barcelona
+    Requisits d’integració: aquests elements han d’estar harmonitzats amb la resta de la terrassa.
+
+    Localització: aquests elements s’han de col·locar dins de l’espai delimitat de la terrassa i computa a
+  efectes d’ocupació amb un mínim de superfície d’1 m x 1,20 m.
+
+    Ús: només s’admeten elements d’il·luminació solidaris o ancorats sota els para-sols.
+  IL·LUMINACIÓ
+  (art. 25)
+    Condicions d’integració: els elements d’il·luminació no han d’impedir que els para-sols es pleguin.
+  B
+
+BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  29
+
+===== pàg. 58 =====
+CARACTERÍSTIQUES DELS ELEMENTS DE LES TERRASSES (3/3)
+
+    Ús: el nombre màxim d’estufes autoritzable està limitat segons la potència total instal·lada:
+
+    Estufes de gas: fins a un màxim de 700 W tèrmics/m²
+
+  A
+    Estufes elèctriques: fins a un màxim de 120 W potència elèctrica/m²
+
+    Retirada: aquests elements s’han de retirar diàriament de l’espai d’ús públic a partir de l’hora de
+
+  https://bop.diba.cat
+  ESTUFES  tancament de l’activitat de la terrassa (excepte que la llicència, els criteris territorials o les zones
+  (art. 26)  d’excel·lència permetin deixar-los a l’espai d’ús públic en el es condicions que assenyali).
+
+    Requisits del model: les estufes han d’estar homologades de conformitat amb la normativa vigent de la
+  UE i han de complir la reglamentació tècnica corresponent. No s’admeten models d’estufes de tipus
+  domèstic.
+
+    Localització: aquests elements s’han de situar dins del perímetre autoritzat de la terrassa.
+
+  Pàg. 58-99
+    Ús: només s’admet la col·locació d’un únic element per anunciar els productes.
+
+PISSARRES, FARISTOLS O    Retirada: aquests elements s’han de retirar diàriament de l’espai d’ús públic a partir de l’hora de
+  ELEMENTS DE  tancament de l’activitat de la terrassa (excepte que la llicència, els criteris territorials o les zones
+  FUNCIONALITAT  d’excel·lència permetin deixar-los a l’espai d’ús públic en el es condicions que assenyali).
+
+  CVE 202210108126
+  EQUIVALENT
+  (art. 27)    Dimensions: 0,60 m (amplada) x 0,60 m (profunditat) x 1,50 m (alçada).
+
+    Localització: aquest element s’ha de situar dins del perímetre autoritzat de la terrassa.
+
+ BUJOLS DE RECOLLIDA    Ús: aquests elements només són admesos si es guarden dins del mobiliari auxiliar i de forma que no
+  SELECTIVA DE  siguin visibles des de l’exterior.
+  RESIDUS
+
+  Data 19-7-2022
+  (art. 28)
+
+    Ús: obligatòria quan la terrassa s’ubica, totalment o parcialment a la calçada i ha d’estar prevista
+  expressament a la llicència.
+    Necessitat de declaració responsable: Cal que la persona sol·licitant de la llicència presenti una
+  declaració responsable en la qual assumeix el muntatge correcte de la plataforma i la integritat
+
+  Butlletí Oficial de la Província de Barcelona
+  d’aquesta instal·lació, acompanyada d’un document tècnic/projecte tècnic emès per un/a tècnic/a
+  competent. Així mateix, ha de comunicar a l’Ajuntament la finalització dels treballs per a la instal·lació de
+  la plataforma dins dels 15 dies següents a l’acabament i ha d’adjuntar un certificat final de muntatge
+  emès pel tècnic/a competent.
+
+    Retirada: no s’ha de retirar diàriament de l’espai públic.
+  CONDICIONS    Dimensions:
+  D’INSTAL·LACIÓ I
+  UBICACIÓ DE LES  Plataformes a cordó de serveis: La longitud orientativa de la plataforma ha de tenir un mínim de 4,40m
+  PLATAFORMES  i un màxim de 10,50m. L’amplada serà fins a 20cm del límit del cordó de serveis o del carril on s’instal·li.
+  (art 28bis i 28ter)  En el cas en què aquest límit no estigui pintat, s’entén com a límit una distància de 2m respecte la
+  vorera.
+  Plataformes a xamfrà/bateria/semibateria: L’amplària de la plataforma ha de tenir un mínim de
+  3,50m i un màxim de 6,50m. L’amplada serà fins a 20cm del límit de la línia d’aparcament.
+    Localització: La plataforma s’ha d’instal·lar a la calçada, d’acord amb la llicència concedida. En cap cas
+  es pot instal·lar en carrers de plataforma única. En els carrers de calçada segregada amb voreres de
+  menys de 7cm d’alçada s’ha d’estudiar el cas concret per tal de garantir-ne l’accessibilitat.
+  Han de deixar una distància mínima de 30cm respecte la vorera per a la lliure circulació de l’aigua i
+  només es poden cobrir per la peça de transició susceptible d’enregistrament d’acord amb el model de
+  plataforma homologada. En el cas que existeixi un embornal en el tram concedit per a la col·locació de
+  B
+
+  la plataforma, aquesta distància ha de ser de 40cm.
+  No es poden col·locar plataformes sobre cap tapa de registre de serveis a excepció dels embornals en la
+  línia de rigola susceptibles d’enregistrament des de la plataforma.
+    Requisits integració: La plataforma ha de ser unitària en materials, accessoris instal·lats i colors per a
+  cada unitat. En cas de terrasses contigües, sigui en cordó o en xamfrà, cal utilitzar un model únic de
+  plataforma inclosos els casos amb més d’un operador.
+
+BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  30
+
+===== pàg. 59 =====
+  Condicions de la instal·lació:
+
+  A
+  Les plataformes han de disposar d’una barana i/o jardinera com a element separador quan limitin amb un
+  carril de circulació. No es pot instal·lar cap element separador en el límit interior o zona de transició entre
+  vorera i plataforma.
+
+  https://bop.diba.cat
+  La distància mínima de qualsevol element de mobiliari sobreposat a la plataforma respecte el límit de la
+  plataforma ha de ser de 20cm.
+  La rampa d’accés des de la vorera no ha de superar el pendent màxim del 10%. En sentit longitudinal, el
+  pendent de la plataforma no ha de superar el pendent del carrer.
+  Cal instal·lar un element limitador als límits laterals de les plataformes (perpendiculars a la vorera) quan
+  aquesta estigui situada enmig d’un cordó d’estacionament de cotxes, o càrrega i descàrrega . Caldrà
+  donar continuïtat a la barana.
+
+  Pàg. 59-99
+  Tenir en compte totes les consideracions que s’estableixen de les jardineres de les plataformes.
+
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+BLOC II : REGULACIÓ DE LES INSTAL·LACIONS DE LES TERRASSES  31
+
+===== pàg. 60 =====
+BLOC III: PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS
+6. Conceptes bàsics sobre la llicència municipal de terrasses
+
+Les llicències municipals de terrasses es diferencien segons dues tipologies (art. 34):
+
+  A
+  https://bop.diba.cat
+  Codi: VET
+  LLICÈNCIA DE TERRASSES EN UN ESPAI LLIURE PÚBLIC DE TITULARITAT MUNICIPAL
+
+  Autoritza l’aprofitament especial d’ús comú del sòl de domini públic on s’ubica
+
+  (aquesta llicència té associada una taxa municipal de vetlladors)
+
+  Pàg. 60-99
+  Codi: VEP
+  LLICÈNCIA DE TERRASSES EN UN ESPAI LLIURE PRIVAT D’ÚS PÚBLIC
+
+  Autoritza l’aprofitament especial de l’ús públic on s’ubica
+
+  CVE 202210108126
+  (aquesta llicència té associada una taxa municipal de tràmit de llicència)
+
+Les llicències, siguin de la tipologia que siguin, s’atorguen segons un paràmetre de temporalitat, que depèn de la classificació següent:
+
+  TEMPORALITAT (art. 41)
+
+  Data 19-7-2022
+  LLICÈNCIA ANUAL
+  Des que s’hagi sol·licitat la llicència fins al 31 de desembre del mateix any
+  (codi: A)
+
+  LLICÈNCIA DE
+  TEMPORADA  Des de l’1 de maig fins al 31 d’octubre (ambdós inclosos)
+  (codi: S)
+
+  Butlletí Oficial de la Província de Barcelona
+  LLICÈNCIA PER A
+  ESDEVENIMENTS
+  El temps que es determini en funció de les seves característiques
+  EXTRAORDINARIS
+  (codi: D)
+
+CASOS I TIPOLOGIES AMB PROCEDIMENT EXTRAORDINARI:
+
+Celebracions ocasionals i actes festius populars:
+
+L’article 4.b) de la Ordenança diu:
+  "Les instal·lacions complementàries de les activitats principals muntades amb motiu de celebracions ocasionals i d'actes festius populars
+  es regeixen pels requisits establerts en l'autorització corresponent".
+
+Per tant, en el cas de fires, festes populars, festes majors i similars, s'establiran les condicions de l’ocupació de la via pública en l'autorització
+de l'activitat, amb independència del departament que la tramiti, i no restaran sotmeses a les condicions que es recullen a l’0rdenança de
+terrasses per estar fora del seu àmbit d'aplicació.
+  B
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  32
+
+===== pàg. 61 =====
+Per tant, existeixen 6 tipologies de llicència diferents:
+
+  VET  VEP
+  (ESPAI DE TITULARITAT PÚBLICA)  (ESPAI DE TITULARITAT PRIVADA)
+
+  A
+  https://bop.diba.cat
+  VET / A  VET / S  VET / D  VEP / A  VEP / S  VEP / D
+  LLICÈNCIA ANUAL  LLICÈNCIA DE  LLICÈNCIA PER A  LLICÈNCIA ANUAL  LLICÈNCIA DE  LLICÈNCIA PER A
+  TEMPORADA  ESDEVENIMENTS  TEMPORADA  ESDEVENIMENTS
+  EXTRAORDINARIS  EXTRAORDINARIS
+
+7. Protocol de tramitació de la llicència i les seves fases
+
+  Pàg. 61-99
+El protocol que cal seguir per aconseguir una llicència de terrasses és la seqüència de fases en què s’estructura el procés de tramitació per a
+qualsevol actuació en instal·lacions de terrasses. De forma global s’han definit cinc fases.
+
+  CVE 202210108126
+  RENOVACIÓ
+  SOL·LICITUD  TRAMITACIÓ  RESOLUCIÓ  SEGUIMENT
+  AUTOMÀTICA*
+
+La primera fase correspon a l’acció que el sol·licitant ha de fer per formalitzar la sol·licitud de la tramitació; les dues següents corresponen al
+procés que realitza l’Ajuntament per autoritzar l’actuació; la quarta correspon al seguiment i les verificacions del compliment de la llicència; i la
+
+  Data 19-7-2022
+darrera fase és la que permet (si es compleixen els requeriments) la renovació automàtica de la llicència, en cas que la persona interessada així ho
+desitgi. D’aquesta manera l’interessat s’estalvia realitzar el cicle de tramitació, que recau en els serveis municipals.
+
+7.1. FASE DE SOL·LICITUD
+(art. 42 – 45)
+
+El sol·licitant considera la documentació recopilada com a suficient i presenta a l’Ajuntament la sol·licitud oficial juntament amb la documentació
+
+  Butlletí Oficial de la Província de Barcelona
+preparada, per tal que l’Ajuntament iniciï un expedient per a la tramitació de la llicència.
+
+Requisits per fer la sol·licitud
+
+La sol·licitud de la llicència de terrasses es realitzarà als serveis tècnics del districte afectat. Els requisits generals per poder sol·licitar una
+llicència de terrassa a la ciutat de Barcelona són els següents:
+
+    La persona interessada ha de ser titular de l’establiment de restauració o assimilat a què es vincula la terrassa.
+    La persona interessada ha d’estar al corrent dels tributs municipals (impostos i taxes municipals, però no multes) a hisenda, ja siguin
+  relacionats amb la terrassa o d’altra naturalesa.
+    L’establiment ha d’estar degudament legalitzat amb la llicència d’establiment obert al públic o amb la comunicació prèvia
+  d’activitat o concessió d’activitat.
+    Si està sotmès a llicència, el titular de l’establiment de restauració o assimilat ha d’haver comunicat a l’Ajuntament la posada en
+  funcionament de l’activitat i, si escau, ha d’estar en possessió de l’acta de verificació.
+    L’establiment de restauració o assimilat al qual es vincula la terrassa haurà de disposar d’una assegurança que estengui la cobertura de
+  riscos que es puguin derivar del funcionament de la terrassa. S’admetrà com a vàlida la pòlissa d’assegurança de responsabilitat civil
+  dels establiments de restauració i assimilats que cobreixi l’activitat de la terrassa. L’assegurança haurà d’estar vigent mentre ho estigui
+  la llicència. Així mateix, la pòlissa ha de cobrir la reposició de l’espai públic en el cas que la terrassa deixi de tenir llicència.
+  A la llicència de terrassa caldrà afegir com a condició de llicència l’obligatorietat de disposar d’aquesta cobertura.
+  B
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  33
+
+===== pàg. 62 =====
+Documentació que el sol·licitant ha de presentar
+
+En la fase de sol·licitud, la persona interessada haurà de presentar una documentació annexa, juntament amb l’imprès normalitzat degudament
+emplenat.
+
+  A
+1. Caldrà presentar la documentació següent:
+
+  https://bop.diba.cat
+    Objecte de la llicència
+
+    Nom del titular i nom de l’establiment de restauració o assimilat vinculat a la terrassa,
+  especificant si es tracta d’una llicència de restauració o de comerç alimentari amb
+  degustació.
+  IMPRÈS NORMALITZAT
+    Nombre de cadires i taules que s’hi pretén instal·lar, nombre de mòduls i tipus de mòduls
+  DEGUDAMENT
+  (mòdul bàsic o mòdul reduït).
+
+  Pàg. 62-99
+  EMPLENAT
+    Capacitat permesa de l’interior del local i augment previst de la capacitat respecte a
+  l’establiment principal.
+
+    Disponibilitat d’espai per a l’emmagatzematge dels elements bàsics de la terrassa (pot ser un
+
+  CVE 202210108126
+  local annex o el mateix local que té associada la terrassa).
+
+    Llistat dels elements propis de terrassa que hi haurà.
+
+    Plànol d’emplaçament a escala 1:200, indicant la longitud de façana del local i la distància
+  existent entre la façana i la terrassa.
+
+    Croquis acotat de la superfície de terrassa, on s’indiquin i se senyalitzin els elements urbans
+  existents i la seva distància respecte de la terrassa.
+
+  Data 19-7-2022
+    Justificació gràfica de la disponibilitat d’espai per a l’emmagatzematge dels elements bàsics
+  de la terrassa: plànol de l’espai a escala 1:00 on s’indiquin els lavabos i la seva tipologia. En cas
+  de preveure l’espai a l’interior del local, cal especificar-ho.
+
+    Justificació del compliment del codi d’accessibilitat i senyalització del nombre i tipus de
+  sanitaris.
+
+  Butlletí Oficial de la Província de Barcelona
+    En cas que es vulguin instal·lar para-sols, caldrà adjuntar una declaració responsable signada
+  pel tècnic competent i pel titular de l’establiment, en la qual s’assumeixi l’estabilitat correcta del
+  para-sol, a més del suport i l’ancoratge, si escau. En aquest últim supòsit, la declaració
+  DOCUMENTACIÓ  responsable inclourà el compromís del titular de la terrassa de tornar a deixar l’espai públic
+  ADJUNTA  com estava inicialment en cas de donar de baixa la terrassa.
+
+    En cas que se sol·liciti una instal·lació elèctrica soterrada, caldrà adjuntar una declaració
+  responsable signada pel tècnic competent i pel titular de l’establiment, en la qual s’assumeixi
+  la correcta instal·lació del soterrament. En aquest cas, la declaració responsable inclourà el
+  compromís del titular de la terrassa de tornar a deixar l’espai públic com estava inicialment en
+  cas de donar de baixa la terrassa.
+
+    3 fotografies de l’espai on es pretén instal·lar la terrassa (una frontal i dues obliqües de cada
+  costat).
+
+    En el cas de llicències de terrasses en espai privat d’ús públic, caldrà aportar una declaració
+  responsable del titular de l’establiment conforme disposa de la conformitat del propietari
+  de l’espai (o comunitat de propietaris) per a la instal·lació de la terrassa.
+  B
+
+    En el cas de noves sol·licituds o modificacions de llicències en zones d’excel·lència o criteris
+  territorials, no caldrà aportar el croquis acotat de la superfície de la terrassa on s’indiquin i se
+  senyalitzin els elements urbans existents i la seva distància respecte de la terrasses.
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  34
+
+===== pàg. 63 =====
+Exemple de plànol / croquis acotat:
+
+  L = amplada de vorera
+
+  A
+  d1 = distància lliure entre la terrassa i la façana
+  de l’establiment
+
+  https://bop.diba.cat
+  d2 = longitud de façana de l’establiment
+
+  a = distància a la calçada
+  b = cotes de referència
+  c = distància a accés de veïns
+  e = distància a guals
+  f = distància a escocells
+
+  Pàg. 63-99
+Termini i lloc per a la presentació de sol·licituds
+
+1. TERMINI:
+
+  CVE 202210108126
+  Les sol·licituds de llicència de terrassa que no estiguin sotmeses a un procediment d’assignació per concurrència es poden presentar en qualsevol
+  moment de l’any, i la seva temporalitat dependrà del tipus de llicència que s’hagi sol·licitat.
+
+  Contràriament, les sotmeses a un procediment d’assignació per concurrència de sol·licituds es poden presentar fins al 15 de setembre de cada any
+  (en cas de ser festiu es prorroga fins al dia hàbil següent)
+
+  Termini de presentació de la sol·licitud de llicència per a espais sotmesos a
+
+  Data 19-7-2022
+  concurrència de sol·licituds:
+  Fins al 15 de setembre de cada any
+  (en cas de ser festiu, es prorroga fins al dia hàbil següent)
+
+  Es recomana presentar la sol·licitud abans del 15/09 per si existeix deficiència documental.
+
+  Butlletí Oficial de la Província de Barcelona
+  Els decrets que regulen el procediment d’assignació per concurrència de sol·licituds poden fixar transitòriament un termini diferent per a la seva
+  implantació inicial.
+
+2. LLOC DE PRESENTACIÓ: la presentació s’ha de fer en el Registre Municipal de l’Ajuntament de Barcelona, de forma presencial o telemàtica.
+
+3. LLISTA DE SOL·LICITUDS ADMESES I NOTIFICACIÓ: en el cas de sol·licituds de llicència que afectin a espais amb concurrència de sol·licituds, un
+  cop transcorregut el termini de presentació establert, s’ha de procedir a la confirmació de la llista de sol·licituds admeses. Aquesta llista s’ha de
+  notificar a les persones interessades.
+
+7.2. FASE DE TRAMITACIÓ
+(art. 46-48)
+
+En aquesta fase els tècnics competents realitzen la tramitació interna i proposen resolucions que són elevades a les figures decisòries competents
+per a la seva aprovació.
+
+Les etapes que els serveis tècnics municipals han de seguir en aquesta fase també depenen del tipus d’espai per al qual s’hagi sol·licitat la
+llicència, segons es tracti o no d’un espai sotmès a una concurrència de sol·licituds:
+  B
+
+  NO EXISTEIX POSSIBILITAT DE CONCURRÈNCIA DE SOL·LICITUDS PER A UN MATEIX ESPAI
+  (casos de vorera diferenciada de la calçada on la terrassa se situa davant del local)
+
+  L’ESPAI ESTÀ SOTMÈS A UNA CONCURRÈNCIA DE SOL.LICITUDS
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  35
+
+===== pàg. 64 =====
+Caldrà presentar la documentació següent:
+
+  TRAMITACIÓ PAS A PAS
+
+  A
+  PAS 1    ASSIGNACIÓ: assignació de l’expedient a una persona del districte que correspongui.
+  ASSIGNACIÓ
+
+  https://bop.diba.cat
+    VERIFICACIÓ: en aquest pas caldrà verificar la documentació presentada i el compliment dels
+  requisits generals per part del servei tècnic.
+
+  Sobre la documentació i el titular:
+  1. Els requisits són els mateixos que els requisits per fer la sol·licitud descrits al punt 7.1. de la fase de
+  sol·licitud.
+
+  Pàg. 64-99
+  2. L’existència d’expedients de disciplina que es trobin en tramitació en relació amb el local principal.
+  Caldrà fer-ne una relació i valorar quins d’ells poden motivar la denegació de la llicència i quins
+  no.
+
+  CVE 202210108126
+  3. L’existència de deutes de naturalesa tributària municipal del titular de l’establiment al qual es
+  vincula la terrassa. Cal consultar-ho a l’Institut Municipal d’Hisenda – Sistema d’Informació de
+  Recaptació.
+
+  4. En un termini de 10 dies, un inspector comprovarà la veracitat de la documentació i la informació
+  presentada pel titular.
+
+  Sobre les condicions d’evacuació i emissió sonora del local:
+
+  Data 19-7-2022
+  1. Qualsevol local amb terrassa on la capacitat del local interior pugui comportar riscos d’evacuació
+  PAS 2  haurà d’obtenir un informe favorable de l’SPEIS.
+  VERIFICACIÓ DE LA
+  DOCUMENTACIÓ  2. Quan la instal·lació i els serveis de la terrassa puguin provocar un augment del nivell de soroll
+  provinent de l’interior del local, caldrà un informe favorable del Departament de Reducció i Control
+  de la Contaminació Acústica.
+
+  Butlletí Oficial de la Província de Barcelona
+  Sobre l’espai on es vol situar la terrassa:
+  1. Cal avaluar el valor turístic o patrimonial de la zona: es tracta d’una zona d’alt valor turístic?
+  (exemples: c/ Pelai, c/ Marina). Es tracta d’un edifici catalogat? En cas afirmatiu, quin nivell de
+  catalogació té? El districte, com a bon coneixedor del territori, haurà d’avaluar si existeixen
+  problemàtiques per a la instal·lació de la terrassa. En cas afirmatiu, caldrà demanar-ne un
+  informe al Departament de Mobilitat.
+
+  2. Cal avaluar la concurrència d’instal·lacions de terrasses: hi ha més d’una sol·licitud de terrassa per
+  a aquell espai a la base de dades?
+
+  3. Cal avaluar la incidència en la mobilitat i l’accessibilitat de la zona: es tracta d’una carrer amb un
+  alt flux de vianants per als quals la instal·lació de terrasses podria generar problemes de
+  mobilitat?
+
+  4. Cal avaluar la disposició particular de l’espai públic de la zona: es tracta d’un carrer que no és de
+  vorera diferenciada de la calçada?
+  B
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  36
+
+===== pàg. 65 =====
+PAS 3    ESMENES: requeriment per esmenar deficiències, si escau.
+  ESMENES
+
+  
+
+  A
+  INFORME DE LA PONÈNCIA TÈCNICA DE TERRASSES: El servei tècnic pot demanar, de forma
+  motivada, un informe a la Ponència Tècnica de Terrasses en els casos següents:
+
+  https://bop.diba.cat
+  1. Si existeixen dubtes en la interpretació dels aspectes tècnics continguts en l’Ordenança o en els
+  seus annexos.
+  PAS 4
+  INFORME DE  2. Si els materials o els colors proposats puguin suposar un impacte significatiu sobre les condicions
+  LA PTT  paisatgístiques o patrimonials de l’entorn.
+
+  3. Si cal precisar distàncies o situacions específiques respecte a monuments o edificis protegits.
+
+  Pàg. 65-99
+  1. Caldrà incloure-hi condicions generals i específiques, si escau.
+
+  2. En aquest apartat es concretarà la permissivitat o la prohibició d’instal·lar els diferents elements
+  de la terrassa.
+
+  CVE 202210108126
+  PAS 5    ASSIGNACIÓ DELS ESPAIS I MÒDULS A ESPAIS AMB CONCURRÈNCIA DE SOL.LICITUDS: per
+  CONDICIONS  assignar els espais i els mòduls, s’hauran de seguir els criteris següents:
+  BÀSIQUES  1. Si el nombre de sol·licitants acceptats és coincident amb el nombre de llicències d’assignació
+  existent, i no hi ha peticions que representin variacions respecte a l’actual, no s’ha de fer cap
+  modificació en l’assignació de llicències en l’exercici posterior.
+  2. El nombre mínim de mòduls de l’assignació no pot ser inferior a 4 per establiment.
+  3. Els mòduls han d’estar agrupats en una mateixa delimitació de l’espai de terrassa o en
+  delimitacions contigües entre elles.
+  4. Es concretaran per Decret de la Comissió de Govern les regles per a l’assignació dels espais.
+
+  Data 19-7-2022
+7.3. FASE DE RESOLUCIÓ
+(art. 47)
+
+  Butlletí Oficial de la Província de Barcelona
+És la fase en la qual els serveis municipals resolen la sol·licitud atorgant o denegant la llicència. Es notifica al sol·licitant la resolució adoptada (pot
+incloure-hi condicions) i aquest, si ho considera oportú, té el dret a presentar recurs.
+
+Terminis i notificació de la resolució
+
+El termini de resolució és de 15 dies si no es requereix o s’ha sol·licitat informe de la Ponència Tècnica de Terrasses.
+El termini de resolució és de 30 dies si es requereix informe de la Ponència Tècnica de Terrasses.
+La manca de resolució i notificació s’ha d’entendre com a denegació de la sol·licitud.
+
+7.4.  FASE DE SEGUIMENT
+
+Des del moment en què es posi en funcionament la terrassa, el sol·licitant pot estar sotmès a qualsevol inspecció (ja sigui per denúncia, per
+campanya d’inspecció o per altres motius).
+
+7.5. FASE DE RENOVACIÓ AUTOMÀTICA*
+(art. 49)
+  B
+
+Els serveis tècnics municipals renoven automàticament la sol·licitud de llicència per a l’exercici posterior amb les mateixes condicions i
+característiques, i amb els efectes següents:
+
+    Les llicències anuals des de l’1 de gener
+    Les llicències de temporada des de l’1 de maig
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  37
+
+===== pàg. 66 =====
+Si en un termini de 15 dies abans de l’inici del nou període de vigència de la llicència, el titular presenta una PETICIÓ DE NO-RENOVACIÓ, no es
+farà la renovació automàtica.
+
+En els espais amb concurrència de sol·licituds , les llicències no es renoven automàticament si hi ha un increment de la demanda de llicències de
+terrasses per part de nous establiments.
+
+  A
+Condicions de renovació i renovació automàtica
+
+  https://bop.diba.cat
+No es renovarà cap llicència si el titular no està al corrent dels pagaments dels tributs municipals, ja siguin relatius a la llicència de terrasses o no.
+
+  DENEGACIÓ DE LA RENOVACIÓ AUTOMÀTICA
+
+    Si s’han iniciat procediments per molèsties de soroll o altres derivats de l’activitat.
+
+    Si s’observa un incompliment reiterat de les condicions de la llicència principal o accessòria.
+
+  Pàg. 66-99
+  CASOS DE    Si s’ha iniciat un procediment sancionador per incompliment de les condicions de la llicència
+  DENEGACIÓ  principal o de la terrassa per falta greu o molt greu.
+  DE LA    Si no s’ha efectuat la comunicació de transmissió de la llicència de terrassa.
+  RENOVACIÓ
+
+  CVE 202210108126
+  AUTOMÀTICA    Si s’han modificat les circumstàncies existents en el moment de l’atorgament de la llicència
+  objecte de la renovació.
+
+    Si existeix deute tributari local, sempre que es tracti de taxes i/o tributs municipals i no de
+  multes.
+
+Si el titular no ha fet el pagament de la taxa corresponent a la llicència de la terrassa dins del període de pagament voluntari, la llicència queda
+
+  Data 19-7-2022
+automàticament extingida i, per tant, no es podrà renovar.
+
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  38
+
+===== pàg. 67 =====
+8. Altres tràmits (revocació, transmissió i altres)
+
+8.1. TRANSMISSIÓ DE LLICÈNCIA
+
+  A
+(art. 50)
+
+La llicència de terrassa és transmissible només quan es faci juntament amb la transmissió del títol habilitant de l’establiment de restauració o
+
+  https://bop.diba.cat
+assimilat al qual està vinculada.
+
+Per tal de fer una transmissió de llicència, cal la comunicació escrita a l’òrgan competent per a l’atorgament de la llicència de terrassa.
+
+No es poden transmetre les llicències en els casos següents:
+
+   Si és objecte d’un procediment d’inspecció o sancionador o de qualsevol altre d’exigències de responsabilitat administrativa.
+
+  Pàg. 67-99
+   Si és objecte d’un procediment de revocació o caducitat. En aquest cas, fins que no hi hagi una resolució ferma que confirmi la llicència,
+  passa en règim transitori.
+
+TRASPÀS D’UNA LLICÈNCIA EL TITULAR DE LA QUAL MANTÉ UN DEUTE TRIBUTARI LOCAL:
+
+  CVE 202210108126
+Procediments i condicions de traspàs entre titulars:
+
+   Si el nou titular té un deute tributari local, només podrà obtenir la llicència si resol la morositat amb anterioritat al traspàs.
+   Si l’antic titular ja ha pagat la taxa de la llicència de terrassa, el nou titular no haurà d’abonar res.
+   Si la llicència no està pagada i encara està en període voluntari de pagament, aleshores caldrà realitzar el pagament abans de fer el
+  traspàs.
+   Si la llicència no està pagada i està fora del període voluntari de pagament, aleshores no es pot realitzar el traspàs perquè la llicència
+  s’ha extingit.
+
+  Data 19-7-2022
+  CANVI DE TITULAR = S’HERETA LA CONDICIÓ DE TRANSITORIETAT
+  (només manté aquesta condició si no realitza cap modificació de cap tipus a la terrassa existent)
+
+8.2. SUSPENSIÓ TEMPORAL
+
+  Butlletí Oficial de la Província de Barcelona
+(art. 51)
+
+Les causes de suspensió temporal de llicència poden ser les següents: suspensió per un esdeveniment d’interès públic, suspensió per obres o
+suspensió per situacions d’emergència. En tots els casos, els titulars de les llicències de terrassa tenen l’obligació de retirar els elements de la
+terrassa a partir de la notificació de la resolució municipal corresponent i en el termini que aquesta estableixi.
+
+Suspensió per un esdeveniment:
+Si l’Administració ha programat algun esdeveniment extraordinari amb finalitat d’interès públic en una zona on hi ha instal·lada una o més
+terrasses, la llicència municipal de la terrassa afectada queda sense efecte de forma temporal fins que desapareguin les circumstàncies, sense
+generar dret a indemnització. Amb aquesta finalitat, la resolució que s’adopti ha d’indicar el termini de la suspensió.
+
+Suspensió per obres:
+En cas d’existir obres promogudes per les administracions públiques que afecten la utilització dels espais compresos a la llicència de terrassa, es
+declararà la suspensió temporal de la llicència mitjançant resolució.
+
+En cas que la suspensió superi els 30 dies naturals s’ha de procedir al retorn de la quantia de la taxa corresponent al període efectiu de la
+suspensió.
+
+  EL TITULAR DE LA LLICÈNCIA NO PODRÀ DESPLAÇAR LA TERRASSA A CAP ALTRE INDRET, PERÒ SE LI
+  B
+
+  RETORNARÀ D’OFICI LA TAXA CORRESPONENT A LA SEVA LLICÈNCIA DE TERRASSA.
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  39
+
+===== pàg. 68 =====
+8.3. EXTINCIÓ
+(art. 52)
+
+L’extinció d’una llicència de terrassa significa la seva invalidesa, i aquesta invalidesa serà efectiva de forma automàtica quan s’escaigui algun dels
+motius següents:
+
+  A
+  MOTIUS D’EXTINCIÓ DE LA LLICÈNCIA
+
+  https://bop.diba.cat
+  1  Pel transcurs del termini de vigència atorgat
+
+  2  Per renúncia de la persona titular
+
+  3  Per cessament de l’activitat de l’establiment de restauració o assimilat
+
+  4  Per revocació
+
+  Pàg. 68-99
+  5  Per caducitat
+
+  Per manca de pagament de la taxa corresponent dins del període de pagament voluntari (fins al
+  6  mes de juny inclòs)
+
+  CVE 202210108126
+Obligacions de l’antic titular de la llicència
+
+Un cop la llicència municipal de terrassa s’ha extingit, qui n’ha estat el titular està obligat a retornar els espais ocupats a l’estat originari i, si la
+llicència ho estableix, està obligat a millorar les condicions en què estaven abans de la instal·lació.
+
+  Data 19-7-2022
+8.4. CADUCITAT
+(art. 53)
+
+L’Ajuntament pot declarar la caducitat de la llicència anual o de temporada en cas que l’activitat s’aturi sense justificació durant més de 30 dies.
+
+La declaració de caducitat no genera dret a rebre indemnització.
+
+  Butlletí Oficial de la Província de Barcelona
+El procediment per declarar la caducitat s’inicia d’ofici: s’ha de donar un tràmit d’audiència a les persones interessades i s’ha de resoldre i notificar
+dins del termini de 30 dies des de la notificació d’inici del procediment.
+
+  B
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  40
+
+===== pàg. 69 =====
+8.5. REVOCACIÓ
+(art. 54)
+
+La llicència de terrassa pot ser revocada per motius d’interès públic en els supòsits següents:
+
+  A
+  MOTIUS DE REVOCACIÓ
+
+  https://bop.diba.cat
+  1  Si resulta incompatible amb les condicions generals aprovades amb posterioritat
+
+  2  Si el titular incompleix els requisits o les condicions en virtut dels quals l’hi va ser atorgada
+
+  3  Si canvien o desapareixen les circumstàncies que van determinar l’atorgament de la llicència
+
+  Pàg. 69-99
+  4  Si sobrevenen circumstàncies noves que comportin la denegació de la llicència
+
+  5  Si s’adopten nous criteris d’apreciació
+
+  CVE 202210108126
+  Si la terrassa no s’ha adaptat a les noves normes que l’afectin, dins el termini establert amb aquesta
+  6  finalitat (aquest instrument és d’aplicació concreta durant els anys 2014, 2015, 2016 i 2017)
+
+  7  Si la revocació és imposada per sanció
+
+  Si es produeixen danys a la via pública a causa de la retirada i/o mobilització del mobiliari, o si es
+  8  produeixen danys per qualsevol altre motiu promogut per la instal·lació de la terrassa.
+
+  Data 19-7-2022
+En cas d’haver de moure un element urbà per poder instal·lar-hi la terrassa, les despeses de retirada i/o mobilització del mobiliari urbà aniran a
+càrrec del titular de la llicència de terrassa.
+
+La sol·licitud per desplaçar mobiliari urbà es farà al districte corresponent, que podrà acceptar-la o desestimar-la segons la conveniència de
+l’entorn i del context.
+
+  Butlletí Oficial de la Província de Barcelona
+La revocació no genera dret a indemnització, llevat que es produeixi per un canvi en els criteris d’aplicació.
+
+El procediment per revocar la llicència s’inicia d’ofici: s’ha de donar un tràmit d’audiència a les persones interessades.
+
+La resolució de la revocació i la notificació s’han de produir dins el termini de 3 mesos des del moment en què es notifica l’obertura de l’expedient.
+
+8.6.  AMPLIACIÓ DE LLICÈNCIES
+
+  LES AMPLIACIONS DE LLICÈNCIES SÓN LLICÈNCIES NOVES
+  B
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  41
+
+===== pàg. 70 =====
+9. Comissió Tècnica de Terrasses
+
+La Comissió Tècnica de Terrasses, d’ara endavant CTT, és un òrgan que té per finalitat garantir una gestió eficient i coherent en tot allò relatiu a la
+Ordenança de terrasses de Barcelona. Es tracta d’un òrgan col·legiat de caire consultiu.
+
+  A
+Funcions de la CTT (art. 90-91)
+
+  https://bop.diba.cat
+Les funcions pròpies de la Comissió Tècnica de Terrasses són:
+
+  1. Emetre un informe en els supòsits previstos a l’Ordenança.
+
+  2. Emetre un informe sobre aspectes tècnics en el cas que potestativament ho consideri necessari l’òrgan que instrueix el procediment per
+  resoldre un recurs d’alçada interposat contra la resolució d’una sol·licitud de llicència municipal de terrassa.
+
+  3. Elaborar propostes de circulars o instruccions necessàries per interpretar i aclarir les qüestions que es plantegin en l’aplicació de la
+  Ordenança de terrasses.
+
+  Pàg. 70-99
+  4. Elaborar propostes de modificació de les condicions i característiques dels elements de les terrasses que hagin estat modificats per la
+  Comissió de Govern i per tant no segueixin la normativa general de regulació.
+
+  5. Elaborar un informe anual amb la memòria detallada de l’activitat de la CTT. Aquesta memòria inclourà tots els informes contemplats en
+
+  CVE 202210108126
+  l’art 46.5, així com un apartat de l’anàlisi dels terminis de resolució i atorgament de llicències. La memòria es presentarà a la Comissió
+  del Consell Municipal corresponent.
+
+En cas que sigui necessari un informe de la Comissió Tècnica de Terrasses per tal de resoldre una sol·licitud de llicència municipal, el termini de
+resolució és de 30 dies.
+
+En cas que manqui una resolució dins d’aquest termini, el sol·licitant ha d’entendre que la sol·licitud presentada ha estat denegada.
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  BLOC III : PROTOCOL DE TRAMITACIÓ DE LLICÈNCIES MUNICIPALS  42
+
+===== pàg. 71 =====
+BLOC IV: ANNEXOS I DOCUMENTS DE REFERÈNCIA
+
+  A
+A1. Fitxes gràfiques de regulació
+
+L’annex A1 respon a les fitxes gràfiques de regulació relacionades amb l’article 10 de l’Ordenança de terrasses.
+
+  https://bop.diba.cat
+Els gràfics es troben en el document “Annex A1. Fitxes gràfiques de regulació”.
+
+Les fitxes gràfiques responen als casos següents:
+
+  A1_01. ESCOCELLS DELS ARBRES
+  A1_02. ELEMENTS DE SENYALITZACIÓ
+  A1_03. GUALS D’ACCÉS A VEHICLES
+
+  Pàg. 71-99
+  A1_04. PARADES D’AUTOBÚS
+  A1_05. PARADES DE TRAMVIA
+  A1_06. ESTACIONS DE METRO
+  A1_07. CARRILS BICI (sobre la vorera)
+  A1_08. ESTACIONAMENT RESERVAT PER A PERSONES AMB DISCAPACITAT
+
+  CVE 202210108126
+  A1_09. ELEMENTS DE RECOLLIDA D’ESCOMBRARIES
+  A1_10. BICING I APARCAMENTS DE BICICLETES
+  A1_11. ACCESSOS A ESCALES D’EDIFICIS
+  A1_12. EDIFICIS, MONUMENTS O ELEMENTS CATALOGATS
+  A1_13. ALTRES ELEMENTS URBANS
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+BLOC IV : ANNEXOS I DOCUMENTS DE REFERÈNCIA  43
+
+===== pàg. 72 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+  A
+ÍNDEX
+
+  https://bop.diba.cat
+  A1_01. ESCOCELLS DELS ARBRES  02
+
+  A1_02. ELEMENTS DE SENYALITZACIÓ  04
+
+  A1_03. GUALS D’ACCÉS A VEHICLES  07
+
+  Pàg. 72-99
+  A1_04. PARADES D’AUTOBÚS  09
+
+  A1_05. PARADES DE TRAMVIA  13
+
+  A1_06. ESTACIONS DE METRO  14
+
+  CVE 202210108126
+  A1_07. CARRILS BICI (sobre la vorera)  16
+
+  A1_08. ESTACIONAMENT RESERVAT PER A PERSONES AMB DISCAPACITAT  18
+
+  A1_09. ELEMENTS DE RECOLLIDA D’ESCOMBRARIES  20
+
+  A1_10. BICING I APARCAMENTS DE BICICLETES  22
+
+  Data 19-7-2022
+  A1_11. ACCESSOS A ESCALES D’EDIFICIS  24
+
+  A1_12. EDIFICIS, MONUMENTS O ELEMENTS CATALOGATS  25
+
+  A1_13. ALTRES ELEMENTS URBANS  26
+
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  1
+
+===== pàg. 73 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_01  ESCOCELLS DELS ARBRES (1/2)
+  a.1. 0 m amb protector normalitzat
+
+  A
+  a.2. 0,20 m sense protector
+ REFERÈNCIA A:  3. En el cas que l’espai de la terrassa contingui un o més escocells, aquests han de
+  Annex I
+ ARTICULAT DE L’ORDENANÇA  disposar d’element de protecció de l’arbrat, d’acord amb el model normalitzat que
+
+  https://bop.diba.cat
+  aprovi l’Alcaldia, previ informe de la Comissió Tècnica de Terrasses, i no es permet
+  tapar els escocells.
+
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+Interpretació gràfica
+
+  Pàg. 73-99
+  La superfície de l’escocell no computa a la superfície total
+  de la terrassa que constarà a la llicència.
+
+  CVE 202210108126
+  Per fer el càlcul de la superfície que s’haurà d’entrar a la
+  sol·licitud, es parteix del rectangle total i es descompta la
+  superfície dels escocells.
+
+  Data 19-7-2022
+  La col·locació del protector anirà a càrrec de Parcs i
+  Jardins. El finançament anirà a càrrec del titular i s’haurà
+  d’anar a pagar a Parcs i Jardins.
+
+  Fins que no existeixi un model de protector homologat per
+
+  Butlletí Oficial de la Província de Barcelona
+  l’Ajuntament, els propietaris que desitgin col·locar el
+  protector hauran de deixar la distancia d=20cm.
+
+  A la llicència, s’haurà d’especificar que el propietari ha
+  sol·licitat la col·locació de protectors.
+
+  En cap cas està permès tapar els escocells.
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  2
+
+===== pàg. 74 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_01  ESCOCELLS DELS ARBRES (2/2)
+
+  A
+  Escocell sense protector, situat dins la superfície de la
+  terrassa.
+
+  https://bop.diba.cat
+  La superfície de la terrassa ha de buscar la regularitat, tot i
+  que hi hagi un escocell d’arbre dins de la mateixa superfície.
+
+  Pàg. 74-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  Escocell sense
+  protector, situat a un
+  extrem de la terrassa.
+
+  Gir del mòdul reduït
+  Excepcionalment, en casos
+  de complexitat espacial o
+  per manca d’espai, es
+  permet el gir del mòdul
+  reduït, col·locant el mòdul de
+  forma perpendicular a la
+  calçada.
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  3
+
+===== pàg. 75 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_02  ELEMENTS DE SENYALITZACIÓ (1/2)
+  c.1. senyalització vertical de trànsit situada en paral·lel a la vorada: 0,20 m
+  c.2. senyalització vertical de panells informatius situats en perpendicular a la vorada:
+  c.2.1. terrasses sense para-sols: 0,20 m
+ REFERÈNCIA A:
+  Annex I  c.2.2. terrasses amb para-sols: 4 m o la distància suficient per no
+ ARTICULAT DE L’ORDENANÇA
+
+  A
+  obstaculitzar la lectura dels rètols
+
+  c.3. senyalització vertical per a vianants: 2 m
+
+  https://bop.diba.cat
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+Interpretació gràfica
+
+  Pàg. 75-99
+TERRASSES A VORERA
+
+  Senyalització vertical de trànsit
+  Terrassa SENSE para-sols:
+  A: senyalització en paral·lel a la vorada
+
+  CVE 202210108126
+  B: senyalització perpendicular a la vorada
+
+  A  B
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  Senyalització vertical de trànsit
+  Terrassa AMB para-sols:
+  A: senyalització en paral·lel a la vorada
+  B: senyalització perpendicular a la vorada
+
+  La situació de l’angle de visió pot provocar un augment de
+  la distancia mínima de 4 m.
+  A  B
+  En el cas del gràfic, la terrassa no podrà tenir para-sols.
+
+  En cas que algun dels para-sols previstos a la terrassa
+  obstaculitzi la visibilitat de la senyalització, la terrassa es
+  pot instal·lar igualment, però sense para-sols. Es trauran
+  TOTS els para-sols de la terrassa per tal d’assolir la
+  homogeneïtzació del conjunt.
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  4
+
+===== pàg. 76 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+TERRASSES A CALÇADA
+
+  A
+  Senyalització vertical de trànsit
+  Terrassa SENSE para-sols:
+
+  https://bop.diba.cat
+  B: senyalització perpendicular a la vorada
+
+  Pàg. 76-99
+  CVE 202210108126
+  Senyalització vertical de trànsit
+  Terrassa AMB para-sols:
+
+  Data 19-7-2022
+  B: senyalització perpendicular a la vorada
+
+  La situació de l’angle de visió pot provocar un augment de
+  la distancia mínima de 4 m.
+
+  Butlletí Oficial de la Província de Barcelona
+  En el cas del gràfic, la terrassa no podrà tenir para-sols.
+
+  En cas que algun dels para-sols previstos a la terrassa
+  obstaculitzi la visibilitat de la senyalització, la terrassa es
+  pot instal·lar igualment, però sense para-sols. Es trauran
+  TOTS els para-sols de la terrassa per tal d’assolir la
+  homogeneïtzació del conjunt.
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  5
+
+===== pàg. 77 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_02  ELEMENTS DE SENYALITZACIÓ (2/2)
+
+  A
+  Senyalització vertical per a vianants
+  Terrassa AMB / SENSE para-sols:
+
+  https://bop.diba.cat
+  A: senyalització en paral·lel a la vorada
+  B: senyalització informativa per als vianants
+
+  A  B
+
+  Pàg. 77-99
+  CVE 202210108126
+  Senyalització vertical per al trànsit
+  paral·lela a la calçada
+  Els para-sols no poden obstaculitzar la
+
+  Data 19-7-2022
+  visibilitat de la senyalització. Si és necessari
+  caldrà augmentar la distància mínima.
+  La terrassa a vorera es podrà instal·lar
+  igualment SENSE para-sols.
+
+  Butlletí Oficial de la Província de Barcelona
+  Senyalització vertical per al trànsit
+  perpendicular a la calçada
+  Els para-sols no poden obstaculitzar la
+  visibilitat de la senyalització. Si és necessari
+  caldrà augmentar la distància mínima.
+  La terrassa a vorera i/o calçada es podrà
+  instal·lar igualment SENSE para-sols.
+
+  Senyalització vertical per als vianants
+  Els para-sols no poden obstaculitzar la
+  visibilitat de la senyalització. Si és necessari
+  caldrà augmentar la distància mínima.
+  La terrassa a vorera es podrà instal·lar
+  igualment SENSE para-sols.
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  6
+
+===== pàg. 78 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_03  GUALS D’ACCÉS A VEHICLES
+  Per terrasses a vorera:
+  d.1. guals a carrers on es permet l’aparcament: 1,50 m a cada costat del gual.
+  d.2. guals a voreres sense aparcament permès:
+  d.2.1. guals en carrers amb un sol sentit de circulació: 1,5 m en el costat en el
+
+  A
+  costat del sentit de la circulació i 3 m al costat contrari, per tal de permetre la
+  visió i deixant 5 m lliures d’elements fixes que dificultin la visibilitat.
+ REFERÈNCIA A:
+  Annex I  d.2.2. guals en carrers amb doble sentit de circulació: 3 m a ambdós costats i
+
+  https://bop.diba.cat
+ ARTICULAT DE L’ORDENANÇA
+  deixant 5 m lliures d’elements fixes que dificultin la visibilitat.
+  Per terrasses a calçada:
+  d.3.1 1,5 m en el costat del sentit de circulació
+  d.3.2 5 m al costat contrari del sentit de circulació per tal que no impedeixi la visibilitat
+  per a la incorporació de vehicles de circulació.
+
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+
+  Pàg. 78-99
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+Interpretació gràfica
+
+  CVE 202210108126
+TERRASSES A VORERA
+
+  Guals a carrers on NO està permès l’aparcament
+  Un únic sentit de circulació
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  Guals a carrers on NO està permès l’aparcament
+  Doble sentit de circulació
+
+  Guals a carrers on SÍ està permès l’aparcament
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  7
+
+===== pàg. 79 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+TERRASSES A CALÇADA
+
+  Els 5m s’estableixen per a permetre la visió de
+  la sortida de vehicles del gual, per tant, en cap
+  cas pot ser ocupada per para-sols ni jardineres
+
+  A
+  altes.
+
+  https://bop.diba.cat
+  Pàg. 79-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  8
+
+===== pàg. 80 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+A1_04  PARADES D’AUTOBÚS (1/2)
+
+  Per terrasses a vorera:
+
+  A
+  Parades d’autobús amb o sense marquesina: frontalment tot l’ample de la vorera fins a
+  un mínim lliure de:
+  e.1. des del punt de parada senyalitzat en el sentit de circulació: 3 m i 5 m sense
+ REFERÈNCIA A:
+
+  https://bop.diba.cat
+  Annex I  elements fixes que dificultin la visibilitat a la part posterior.
+ ARTICULAT DE L’ORDENANÇA
+  e.2. des de l’altre sentit de l’autobús: 20 m
+  Per terrasses a calçada:
+  e.3. des del punt de parada senyalitzat en el sentit de circulació: 6m
+  e.4. des de l’altre sentit de l’autobús: 30m
+
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+  Pàg. 80-99
+Interpretació gràfica
+
+  CVE 202210108126
+TERRASSES A VORERA
+
+  Punt de parada sense
+  marquesina
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  Parada amb marquesina i punt de
+  parada solidari a la marquesina
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  9
+
+===== pàg. 81 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+TERRASSES A CALÇADA
+
+  Punt de parada sense marquesina
+
+  A
+  https://bop.diba.cat
+  Pàg. 81-99
+  CVE 202210108126
+  Parada amb marquesina i punt de parada solidari a la marquesina
+
+  Data 19-7-2022
+En el cas que existeixi plataforma de bus, es podrà col·locar la terrassa fins a 2m d’aquesta plataforma.
+
+  Butlletí Oficial de la Província de Barcelona
+ Les regulacions de distància respecte de les parades d’autobús són aplicables a tot tipus de línia (diürna, nocturna i altres).
+
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  10
+
+===== pàg. 82 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_04  PARADES D’AUTOBÚS (2/2)
+
+  A
+TERRASSES A VORERA
+
+  https://bop.diba.cat
+  Marquesina i punt de parada
+  distanciat de la marquesina
+
+  Pàg. 82-99
+  CVE 202210108126
+  Diverses marquesines i diversos
+  punts de parada distanciats de
+
+  Data 19-7-2022
+  les marquesines
+
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  11
+
+===== pàg. 83 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+TERRASSES A CALÇADA
+
+  Marquesina i punt de parada distanciat de la marquesina
+
+  A
+  https://bop.diba.cat
+  Pàg. 83-99
+  Diverses marquesines i diversos punts de parada distanciats de les marquesines
+
+  CVE 202210108126
+  Data 19-7-2022
+En el cas que existeixi plataforma de bus, es podrà col·locar la terrassa fins a 2m d’aquesta plataforma.
+
+  Butlletí Oficial de la Província de Barcelona
+Les regulacions de distància respecte de les parades d’autobús són aplicables a tot tipus de línia (diürna, nocturna i altres).
+
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  12
+
+===== pàg. 84 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_05  PARADES DE TRAMVIA
+ REFERÈNCIA A:  Parades de tramvia: frontalment tot l’ample de la vorera fins a un mínim lliure de 5 m
+
+  A
+  Annex I
+ ARTICULAT DE L’ORDENANÇA  respecte a les dimensions màximes definides per la pròpia parada.
+
+  https://bop.diba.cat
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+Interpretació gràfica
+
+  Pàg. 84-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  13
+
+===== pàg. 85 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_06  ESTACIONS DE METRO
+
+  A
+  Accessos de les estacions de metro:
+  Per terrasses a vorera:
+  g.1. tot l’ample de la vorera fins a un mínim lliure de 15 m davant les escales d’accés i 5
+
+  https://bop.diba.cat
+  m davant l’accés dels ascensors
+  g.2. 1 m en els laterals d’escales i ascensors i 5 m a la part posterior sense elements
+ REFERÈNCIA A:
+  Annex I  fixes que dificultin la visibilitat.
+ ARTICULAT DE L’ORDENANÇA
+  g.3. 1 m en el costat on se situa el punt d’informació i 5 m sense elements fixes que
+  dificultin la visibilitat.
+  Per terrasses a calçada.
+  No s’ocuparà l’espai del cordó de serveis que queda davant l’espai lliure de vorera
+  d’acord amb la descripció anterior.
+
+  Pàg. 85-99
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+Interpretació gràfica
+
+  CVE 202210108126
+TERRASSES A VORERA
+
+  Escales d’accés al metro
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  Caixa d’ascensor d’accés al metro
+
+  En el cas d’escales mecàniques (ja siguin de
+  metro o d’altres serveis de la ciutat) s’aplicaran les
+  mateixes distàncies que regulen els ascensors del
+  metro.
+
+  Les sortides d’emergència soterrades formades
+  per una xapa metàl·lica pintada amb línies grogues
+  no són ocupables en cap cas. S’assimilen a altres
+  elements urbans i, per tant, s’hi haurà de deixar una
+  B
+
+  distància d’1 m. En qualsevol cas, s’hauran de
+  respectar les indicacions que es donin des de
+  Bombers.
+
+  Les sortides de pàrquing, ja siguin rampes,
+  escales o ascensors, són assimilables a les caixes
+  d’ascensor del metro i no a les escales.
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  14
+
+===== pàg. 86 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+TERRASSES A CALÇADA
+
+  Escales d’accés al metro
+
+  A
+  https://bop.diba.cat
+  Pàg. 86-99
+  CVE 202210108126
+  Caixa d’ascensor d’accés al metro
+
+  En el cas d’escales mecàniques (ja siguin de
+  metro o d’altres serveis de la ciutat) s’aplicaran les
+  mateixes distàncies que regulen els ascensors del
+  metro a la zona frontal de calçada.
+
+  Data 19-7-2022
+  Les sortides de pàrquing, ja siguin rampes,
+  escales o ascensors, són assimilables a les caixes
+  d’ascensor del metro i no a les escales.
+
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  15
+
+===== pàg. 87 =====
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ
+  ORDENANÇA DE TERRASSES DE BARCELONA
+
+16
+  Butlletí Oficial de la Província de Barcelona  Data 19-7-2022  CVE 202210108126  Pàg. 87-99  https://bop.diba.cat
+  B  A
+
+===== pàg. 88 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_07  CARRILS BICI (sobre la vorera)
+ REFERÈNCIA A:
+
+  A
+  Annex I  Carrils bici
+ ARTICULAT DE L’ORDENANÇA
+
+  https://bop.diba.cat
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+Interpretació gràfica
+
+TERRASSES A VORERA
+
+  Pàg. 88-99
+  Carril bici sobre la vorera
+  Cas 1: Si la vorera és prou ampla, s’hi pot instal·lar una terrassa.
+
+  L = amplada vorera
+  Mínim L = carril bici + 1 m + 0,80 m (mòdul reduït) + 50%L (mínim 1,80 m)
+
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  Carril bici sobre la vorera
+  Cas 2: Si la vorera és massa estreta, no s’hi pot instal·lar cap terrassa.
+
+  L = amplada vorera
+  Mínim L = carril bici + 1 m + 0,80 m (mòdul reduït) + 50%L (mínim 1,80 m)
+  B
+
+En cap cas no es travessarà cap carril bici per anar a una terrassa.
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  17
+
+===== pàg. 89 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+TERRASSES A CALÇADA
+
+  A
+  Carril bici sobre la vorera o calçada
+  No s’hi pot instal·lar cap terrassa.
+
+  https://bop.diba.cat
+  Pàg. 89-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  18
+
+===== pàg. 90 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_08  ESTACIONAMENT RESERVAT PER A PERSONES AMB DISCAPACITAT
+
+  A
+  Accessos i espais contigus a places d’estacionament reservat per a persones
+  ambdiscapacitat:
+ REFERÈNCIA A:  Per terrasses a vorera: frontalment, tot l’ample de la vorera fins a un mínim lliure de la
+  Annex I
+
+  https://bop.diba.cat
+ ARTICULAT DE L’ORDENANÇA  totalitat de la plaça d’aparcament, no inferior a 2 m. Lateralment, 0,5 m a cada costat en
+  estacionament en línia i 1 m en estacionament en bateria.
+  Per terrasses a calçada: 20cm
+
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+  Pàg. 90-99
+Interpretació gràfica
+
+TERRASSES A VORERA
+
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  19
+
+===== pàg. 91 =====
+TERRASSES A CALÇADA
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ
+  ORDENANÇA DE TERRASSES DE BARCELONA
+
+20
+  Butlletí Oficial de la Província de Barcelona  Data 19-7-2022  CVE 202210108126  Pàg. 91-99  https://bop.diba.cat
+  B  A
+
+===== pàg. 92 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_09  ELEMENTS DE RECOLLIDA D’ESCOMBRARIES
+  Per terrasses a vorera:
+  Elements de recollida d’escombraries: frontalment, tot l’ample de la vorera fins a un
+
+  A
+  mínim lliure d’1,50 m
+  Per terrasses a calçada:
+
+  https://bop.diba.cat
+ REFERÈNCIA A:  Per contenidors alineats a vial:
+  Annex I
+ ARTICULAT DE L’ORDENANÇA  h.1 2m de distància en el sentit de circulació
+  h.2 5,7m de distància en el sentit contrari al de circulació
+  Per contenidors a xamfrà:
+  h.3 Caldrà deixar 2m des de qualsevol punt dels contenidors.
+
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+
+  Pàg. 92-99
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+Interpretació gràfica
+
+  CVE 202210108126
+TERRASSES A VORERA
+
+  Contenidors alineats a vial
+
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  Contenidors en el xamfrà
+
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  21
+
+===== pàg. 93 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+TERRASSES A CALÇADA
+
+  Contenidors alineats a vial
+
+  A
+  https://bop.diba.cat
+  Pàg. 93-99
+  Contenidors en el xamfrà
+  La terrassa haurà d’estar mínim a 2m
+  de qualsevol punt dels contenidors
+
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  22
+
+===== pàg. 94 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_10  BICING I APARCAMENTS DE BICICLETES
+  Aparcament bicicletes:
+  S’haurà de deixar una separació mínima d’1 m lateralment i 2 m frontalment.
+  Bicing:
+  S’haurà de deixar una separació mínima d’1 m lateralment a cadascun dels extrems. A
+ REFERÈNCIA A:
+
+  A
+  Annex I  més, també s’haurà de deixar 1 m respecte el lector del Bicing.
+ ARTICULAT DE L’ORDENANÇA
+  Terrasses a calçada:
+  S’haurà de deixar lateralment un mínim d’1 m en el cas de Bicing. En el cas
+
+  https://bop.diba.cat
+  d’aparcament de bicicletes situat a la vorera, no s’ocuparà l’espai del cordó de serveis
+  que queda davant.
+
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+Interpretació gràfica
+
+  Pàg. 94-99
+TERRASSES A VORERA
+
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  23
+
+===== pàg. 95 =====
+TERRASSES A CALÇADA
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ
+  ORDENANÇA DE TERRASSES DE BARCELONA
+
+24
+  Butlletí Oficial de la Província de Barcelona  Data 19-7-2022  CVE 202210108126  Pàg. 95-99  https://bop.diba.cat
+  B  A
+
+===== pàg. 96 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_11  ACCESSOS A ESCALES D’EDIFICIS (VEÏNS)
+  Per terrasses a vorera:
+  Accessos a les escales d’edificis:
+ REFERÈNCIA A:  a.1. frontalment: tot l’ample de la vorera fins a un mínim lliure de 5 m
+  Annex I
+ ARTICULAT DE L’ORDENANÇA  a.2. lateralment: l’ample total del portal d’accés a l’edifici en línia de façana, amb un
+
+  A
+  mínim de 2 m amb centre a l’eix d’aquest accés
+
+  https://bop.diba.cat
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+ MANUAL OPERATIU  Apartat 4.4  Regulació respecte als edificis
+
+Interpretació gràfica
+
+  Pàg. 96-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  25
+
+===== pàg. 97 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_12  EDIFICIS, MONUMENTS O ELEMENTS CATALOGATS
+ REFERÈNCIA A:  Davant d’edificis, monuments o elements catalogats: el que determini l’Alcaldia a
+  Annex I
+ ARTICULAT DE L’ORDENANÇA  proposta de la Comissió Tècnica de Terrasses, amb un mínim de 2 m
+
+  A
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+ MANUAL OPERATIU  Apartat 4.4  Regulació respecte als edificis
+
+  https://bop.diba.cat
+Interpretació gràfica
+
+  Pàg. 97-99
+  CVE 202210108126
+  Data 19-7-2022
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  26
+
+===== pàg. 98 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+ A1_13  ALTRES ELEMENTS URBANS
+  Per terrasses a vorera:
+  Altres elements urbans no descrits anteriorment: 1 m, distància que pot ser
+  modificada, previ informe de la Comissió Tècnica de Terrasses
+  Per terrasses a calçada:
+
+  A
+  Caldrà assegurar que la terrassa sigui accessible de manera que la situació d’algun
+  element urbà al seu davant no en dificulti l’accés.
+ REFERÈNCIA A:
+  Annex I
+
+  https://bop.diba.cat
+ ARTICULAT DE L’ORDENANÇA
+  En el cas dels bancs: No s’ocuparà l’espai del cordó de serveis que queda davant
+  l’espai lliure de vorera d’acord amb la descripció anterior.
+
+  En els passos de vianants: caldrà deixar lliures 1,5m en el sentit de circulació i 5m en
+  sentit contrari.
+
+ REFERÈNCIA A:  BLOC II  Regulació de les instal·lacions de les terrasses
+
+  Pàg. 98-99
+ MANUAL OPERATIU  Apartat 4.3  Regulació respecte als elements urbans
+
+Interpretació gràfica
+
+  CVE 202210108126
+TERRASSES A VORERA
+
+  ALTRES ELEMENTS URBANS:
+  per exemple
+  1. caixes elèctriques
+  2. parquímetres
+  3. papereres
+  4. bancs
+
+  Data 19-7-2022
+  5. passos de vianants
+  6. etc.
+
+  Les reixes de ventilació no es poden ocupar i la
+  distància de separació respecte de la terrassa no
+  s’ha d’ajustar a 1 m, sinó que pot ser inferior,
+  sempre que no generi problemes per a la
+
+  Butlletí Oficial de la Província de Barcelona
+  ventilació.
+
+  En els passos de vianants caldrà deixar tot
+  l’ample de la vorera lliure per al pas dels vianants.
+  B
+
+ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  27
+
+===== pàg. 99 =====
+ORDENANÇA DE TERRASSES DE BARCELONA
+
+  TERRASSES A CALÇADA
+
+  En els passos de vianants caldrà deixar 1,5m en el sentit de circulació i 5m en el sentit contrari.
+  Els 5m s’estableixen per a permetre la visió, per tant, en cap cas pot ser ocupada per para-sols ni jardineres altes.
+
+  A
+  https://bop.diba.cat
+  Pàg. 99-99
+  CVE 202210108126
+  ELEMENTS URBANS: BANC
+
+  No s’ocuparà l’espai del cordó de serveis que queda davant l’espai lliure de vorera d’acord amb les distàncies de
+
+  Data 19-7-2022
+  separació.
+
+  Butlletí Oficial de la Província de Barcelona
+  B
+
+  ANNEX A1. FITXES GRÀFIQUES DE REGULACIÓ  28
+
+Powered by TCPDF (www.tcpdf.org)

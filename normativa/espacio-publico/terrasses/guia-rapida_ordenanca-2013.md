@@ -1,6 +1,6 @@
 # Guía rápida — Ordenança de terrasses de Barcelona (texto de aprobación definitiva de 20-12-2013)
 
-> **Versión:** todos los valores proceden del texto de 2013 que obra en `texto/ordenanca-terrasses_2013_aprovacio-definitiva.txt`. La Ordenança se modificó en 2016, 2018, 2021 y 2022 (ver `README.md`). **Cotejar con el texto consolidado vigente antes de usar cualquier valor.** Resumen fiel, no literal; para citar, ir al texto.
+> **HISTÓRICO — NO USAR PARA CASOS ACTUALES.** Esta guía resume el texto original de 20-12-2013 y el Manual de 2015. El texto vigente está en `guia-rapida_ordenanca-vigent.md` (consolidado BOPB 29-12-2021 y Manual 2022). Úsese solo para hechos, licencias o actos anteriores al 01-01-2022, o para comparar redacciones (p. ej. una resolución que cita distancias del texto antiguo). Entre 2018 y 2021 rigió la redacción de la modificación de 29-06-2018, que no está en el corpus.
 
 ## 1. Naturaleza y ámbito
 

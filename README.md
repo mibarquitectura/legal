@@ -15,7 +15,7 @@ No sustituye al profesional: **calcula plazos, califica el acto, diagnostica por
 ├── datos/
 │   └── festivos/2026.json     # Festivos nacionales + Catalunya + locales (Barcelona verificado; otros municipios: estructura)
 ├── normativa/                 # 31 fichas por norma (procedimiento, actividades, urbanismo, técnica, patrimonio…)
-│   └── espacio-publico/terrasses/  # Corpus del agente de terrazas: PDF, texto paginado, guía rápida, ordenaciones singulares
+│   └── espacio-publico/terrasses/  # Corpus del agente de terrazas: PDF, texto paginado, guía rápida del texto vigente, históricos
 ├── argumentario/              # 12 fichas de motivos: cuándo, requisitos, base normativa, redacción ES/CA, prueba, riesgos
 ├── plantillas/                # 12 plantillas × 2 idiomas (es/, ca/), .md estructurado + .docx generado
 ├── scripts/

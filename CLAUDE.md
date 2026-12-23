@@ -268,7 +268,7 @@ Para textos legales, usa fuentes oficiales (BOE consolidado, DOGC/Portal Jurídi
 
 Las consultas técnicas sobre licencias de terraza en Barcelona (viabilidad, módulos, distancias, elementos, horario, tramitación, régimen sancionador) se atienden con el subagente `consulta-terrasses` (`.claude/agents/consulta-terrasses.md`; comando `/terraza`). Reglas:
 
-- Fuente única para la regulación de terrazas: el corpus de `normativa/espacio-publico/terrasses/` (texto de la Ordenança, Manual Operatiu, ordenaciones singulares, guía rápida). Se cita documento, artículo y página.
-- El corpus contiene el texto de 2013; mientras no se incorpore el consolidado vigente, toda cifra se da "según texto 2013" y con aviso de cotejo (ver `README.md` del corpus).
+- Fuente única para la regulación de terrazas: el corpus de `normativa/espacio-publico/terrasses/` (texto consolidado de la Ordenança, Manual Operatiu, guía rápida, fichas históricas de ordenaciones singulares). Se cita documento, artículo y página.
+- El corpus contiene el texto consolidado de la Ordenança (BOPB 29-12-2021, en vigor desde 01-01-2022), la modificación de 2022 y el Manual Operatiu de 2022, descargados el 2026-12-23; el texto de 2013 y las ordenaciones singulares quedan como históricos. Las distancias del Annex I y del Manual son orientativas (art. 10.3). Antes de usar una cifra en un escrito, confirmar que no hay modificación posterior a 2022 (ver `README.md` del corpus).
 - Es un agente de consulta: no redacta escritos. Si la consulta nace de un acto notificado, la respuesta técnica se integra en el flujo del apartado 2 (plazo, calificación, estrategia).
 

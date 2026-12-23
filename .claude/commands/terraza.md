@@ -1,5 +1,5 @@
 ---
-description: Consulta técnica sobre licencia de terraza en Barcelona (Ordenança de terrasses, Manual Operatiu y ordenaciones singulares)
+description: Consulta técnica sobre licencia de terraza en Barcelona (Ordenança de terrasses consolidada 2021 y Manual Operatiu 2022)
 argument-hint: <consulta> (emplazamiento, ancho de acera, fachada del local, elementos, etc.)
 ---
 
