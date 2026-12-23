@@ -15,6 +15,7 @@ No sustituye al profesional: **calcula plazos, califica el acto, diagnostica por
 ├── datos/
 │   └── festivos/2026.json     # Festivos nacionales + Catalunya + locales (Barcelona verificado; otros municipios: estructura)
 ├── normativa/                 # 31 fichas por norma (procedimiento, actividades, urbanismo, técnica, patrimonio…)
+│   └── espacio-publico/terrasses/  # Corpus del agente de terrazas: PDF, texto paginado, guía rápida, ordenaciones singulares
 ├── argumentario/              # 12 fichas de motivos: cuándo, requisitos, base normativa, redacción ES/CA, prueba, riesgos
 ├── plantillas/                # 12 plantillas × 2 idiomas (es/, ca/), .md estructurado + .docx generado
 ├── scripts/
@@ -28,7 +29,8 @@ No sustituye al profesional: **calcula plazos, califica el acto, diagnostica por
 ├── docs/
 │   ├── PROMPT_INICIAL.md      # Plan de construcción por fases
 │   └── FORMATO_MD.md          # Formato del .md estructurado que consume generar_docx.js
-├── .claude/commands/          # Comandos /nuevo, /analizar, /redactar, /plazo, /correo, /cronologia     [FASE 5]
+├── .claude/agents/            # Subagente consulta-terrasses (consulta técnica de licencias de terraza)
+├── .claude/commands/          # /terraza [operativo]; /nuevo, /analizar, /redactar, /plazo, /correo, /cronologia [FASE 5]
 ├── requirements.txt           # Dependencias Python (pdfplumber, pytesseract, Pillow)
 ├── requirements-dev.txt       # Dependencias de test (pytest, reportlab, python-docx)
 └── package.json               # Dependencia Node (docx)

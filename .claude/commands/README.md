@@ -10,3 +10,9 @@ Comandos personalizados de uso diario (se crean en la FASE 5):
 | `/plazo <fecha> <duración>` | Cálculo rápido de plazo. |
 | `/correo <REF>` | Correo al cliente. |
 | `/cronologia <REF>` | Muestra y actualiza la cronología. |
+
+## Comandos disponibles
+
+| Comando | Función |
+|---|---|
+| `/terraza <consulta>` | Consulta técnica de licencia de terraza en Barcelona; delega en el subagente `consulta-terrasses` (`.claude/agents/`), que responde solo con el corpus de `normativa/espacio-publico/terrasses/`. |

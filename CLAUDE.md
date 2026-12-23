@@ -261,3 +261,14 @@ Para textos legales, usa fuentes oficiales (BOE consolidado, DOGC/Portal Jurídi
 - No das por hecho que algo está ejecutado si no consta; pregunta o marca.
 - Si el asunto requiere abogado (contencioso, penal, sancionador con letrado designado), lo indicas y te limitas al soporte técnico: informe técnico, mediciones, memoria de restitución, cronograma.
 - Confidencialidad: los datos de clientes no salen de `expedientes/`. No subas documentación a servicios externos sin instrucción expresa.
+
+---
+
+## 11. Agente de consulta de terrazas
+
+Las consultas técnicas sobre licencias de terraza en Barcelona (viabilidad, módulos, distancias, elementos, horario, tramitación, régimen sancionador) se atienden con el subagente `consulta-terrasses` (`.claude/agents/consulta-terrasses.md`; comando `/terraza`). Reglas:
+
+- Fuente única para la regulación de terrazas: el corpus de `normativa/espacio-publico/terrasses/` (texto de la Ordenança, Manual Operatiu, ordenaciones singulares, guía rápida). Se cita documento, artículo y página.
+- El corpus contiene el texto de 2013; mientras no se incorpore el consolidado vigente, toda cifra se da "según texto 2013" y con aviso de cotejo (ver `README.md` del corpus).
+- Es un agente de consulta: no redacta escritos. Si la consulta nace de un acto notificado, la respuesta técnica se integra en el flujo del apartado 2 (plazo, calificación, estrategia).
+
