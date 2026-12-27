@@ -22,12 +22,14 @@ No sustituye al profesional: **calcula plazos, califica el acto, diagnostica por
 │   ├── calcular_plazos.py     # Plazos art. 30 y 43.2 LPACAP con calendario de festivos                 [operativo]
 │   ├── extraer_pdf.py         # Texto/OCR de notificaciones + detección de datos clave → JSON          [operativo]
 │   ├── generar_docx.js        # .md estructurado → .docx formato ATRIO (Node.js + docx)                [operativo]
+│   ├── consulta_previa/       # Consulta prèvia d'obres de Barcelona (formulario T136) + referencia catastral  [operativo]
 │   └── tests/                 # 43 tests (pytest): plazos, extracción, docx y plantillas
 ├── expedientes/
 │   └── _EJEMPLO/              # Caso real anonimizado para la prueba de la FASE 4
 ├── docs/
 │   ├── PROMPT_INICIAL.md      # Plan de construcción por fases
-│   └── FORMATO_MD.md          # Formato del .md estructurado que consume generar_docx.js
+│   ├── FORMATO_MD.md          # Formato del .md estructurado que consume generar_docx.js
+│   └── CONSULTA_PREVIA.md     # Uso del comando /consulta-previa
 ├── .claude/commands/          # Comandos /nuevo, /analizar, /redactar, /plazo, /correo, /cronologia     [FASE 5]
 ├── requirements.txt           # Dependencias Python (pdfplumber, pytesseract, Pillow)
 ├── requirements-dev.txt       # Dependencias de test (pytest, reportlab, python-docx)

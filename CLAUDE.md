@@ -261,3 +261,9 @@ Para textos legales, usa fuentes oficiales (BOE consolidado, DOGC/Portal Jurídi
 - No das por hecho que algo está ejecutado si no consta; pregunta o marca.
 - Si el asunto requiere abogado (contencioso, penal, sancionador con letrado designado), lo indicas y te limitas al soporte técnico: informe técnico, mediciones, memoria de restitución, cronograma.
 - Confidencialidad: los datos de clientes no salen de `expedientes/`. No subas documentación a servicios externos sin instrucción expresa.
+
+---
+
+## 11. Consulta prèvia d'obres (herramienta auxiliar)
+
+Cuando el usuario pida saber el régimen de intervención de una obra en Barcelona (assabentat, comunicat immediat, comunicat diferit o llicència) o "sacar la consulta previa", usa el comando `/consulta-previa` y sigue `docs/CONSULTA_PREVIA.md`: anotar la obra, obtener la referencia catastral por la dirección, traducir las actuaciones a los códigos del formulario, ejecutar y entregar el PDF. No inventes referencias catastrales ni registres la consulta con datos del titular (fase B) sin orden expresa.

@@ -1,0 +1,321 @@
+{
+ "fuente": "Formulari T136 «Consulta prèvia per a la tramitació d'expedients d'obres» (seu electrònica de l'Ajuntament de Barcelona), pantalla «Llistat d'actuacions»",
+ "capturado": "2026-12-27",
+ "nota": "Texto literal del formulario. Si el formulario cambia, regenerar desde pantalla_actual.json.",
+ "grupos": [
+  {
+   "epigrafe": "Nova edificació",
+   "actuaciones": [
+    {
+     "codigo": "O-1a.1",
+     "texto": "Llicència de 1a fase: moviment de terres i construcció de murs pantalla"
+    },
+    {
+     "codigo": "O-1a.2",
+     "texto": "Llicència d'obra nova: projecte global"
+    }
+   ]
+  },
+  {
+   "epigrafe": "Demolició total o parcial d'edifici",
+   "actuaciones": [
+    {
+     "codigo": "O-1i2",
+     "texto": "Demolició d'edificis."
+    }
+   ]
+  },
+  {
+   "epigrafe": "Intervenció en el conjunt de l'edifici existent o canvi d'ús urbanístic principal de l'edifici",
+   "actuaciones": [
+    {
+     "codigo": "O-1b1.1",
+     "texto": "Gran rehabilitació amb increment de volum o sostre edificable i canvi de l'ús principal de l'edifici."
+    },
+    {
+     "codigo": "O-1b1.2",
+     "texto": "Gran rehabilitació amb increment de volum o sostre edificable, podent augmentar el nº d'habitatges o unitats funcionals"
+    },
+    {
+     "codigo": "O-1b1.3",
+     "texto": "Gran rehabilitació sense increment de volum o sostre edificable amb canvi de l'ús principal de l'edifici."
+    },
+    {
+     "codigo": "O-1b1.4",
+     "texto": "Gran rehabilitació sense increment de volum o sostre edificable ni canvi de l'ús principal de l'edifici, podent augmentar el nº d'habitatges o unitats funcionals"
+    },
+    {
+     "codigo": "O-1b2",
+     "texto": "Substitució de l'edifici, encara que es mantingui la façana o algun element estructural."
+    },
+    {
+     "codigo": "O-1c",
+     "texto": "Increment de volum o sostre edificable sense intervenció global en l'edifici"
+    },
+    {
+     "codigo": "O-1d",
+     "texto": "Consolidació, reforma o rehabilitació, que comporti una intervenció global en els fonaments o l'estructura de l'edifici"
+    },
+    {
+     "codigo": "O-1e",
+     "texto": "Reforma o rehabilitació amb modificació de l'ús principal de l'edifici."
+    },
+    {
+     "codigo": "O-2a",
+     "texto": "Reforma o rehabilitació de l'edifici que afecti parcialment l'estructura, sense canvi de l'ús principal"
+    },
+    {
+     "codigo": "O-2b",
+     "texto": "Consolidació de l'edifici amb intervenció parcial en l'estructura"
+    },
+    {
+     "codigo": "O-3c",
+     "texto": "Intervenció en la distribució, l'estructura o la façana d'un edifici d'habitatge unifamiliar sense increment de volum o sostre ni canvi d'ús"
+    }
+   ]
+  },
+  {
+   "epigrafe": "Canvi d'ús urbanístic o increment d'entitats",
+   "actuaciones": [
+    {
+     "codigo": "O-1f",
+     "texto": "Obres que comportin la creació de nous habitatges."
+    },
+    {
+     "codigo": "O-2h",
+     "texto": "Obres de divisió de locals (entitats sense ús d'habitatges) en planta baixa."
+    },
+    {
+     "codigo": "O-2a",
+     "texto": "Reforma o rehabilitació de l'edifici que afecti parcialment l'estructura, sense canvi de l'ús principal"
+    },
+    {
+     "codigo": "O-3d",
+     "texto": "Reforma amb modificació del nombre de departaments o unitats funcionals, no destinats a habitatge, sense canviar-ne l'ús."
+    },
+    {
+     "codigo": "O-2p",
+     "texto": "Canvi d'ús que no requereix la realització d'obres"
+    }
+   ]
+  },
+  {
+   "epigrafe": "Intervenció en l'interior de l'edifici",
+   "actuaciones": [
+    {
+     "codigo": "O-2g",
+     "texto": "Obres de reforma interior en dos o més habitatges d'un edifici."
+    },
+    {
+     "codigo": "O-3a1",
+     "texto": "Obres de reforma interior en un habitatge que afectin o modifiquin puntualment l'estructura de l'edifici."
+    },
+    {
+     "codigo": "O-3b1",
+     "texto": "Obres de reforma interior en un habitatge sense afectar l'estructura de l'edifici."
+    },
+    {
+     "codigo": "O-4a1",
+     "texto": "Obres de reforma interior en un habitatge que no modifiquin distribució, estructura o façana."
+    },
+    {
+     "codigo": "O-3a2",
+     "texto": "Obres de reforma interior en locals (entitats sense ús d'habitatge) que afectin puntualment l'estructura de l'edifici."
+    },
+    {
+     "codigo": "O-3b2",
+     "texto": "Obres de reforma interior en locals (entitats sense ús d'habitatge) sense afectar l'estructura de l'edifici."
+    },
+    {
+     "codigo": "O-4a2",
+     "texto": "Obres de reforma interiors de locals (entitats sense ús d'habitatge) que no modifiquin distribució, estructura o façana."
+    },
+    {
+     "codigo": "O-2f",
+     "texto": "Obres de reforma interior de locals per a instal·lar activitats sotmeses a alguna limitació imposada en plans urbanístics sobre regulació d'usos o activitats"
+    },
+    {
+     "codigo": "O-3a3",
+     "texto": "Obres en zones comunitàries que afectin puntualment l'estructura de l'edifici."
+    },
+    {
+     "codigo": "O-3b3",
+     "texto": "Reforma interior en zones comunitàries sense afectar l'estructura de l'edifici."
+    },
+    {
+     "codigo": "O-4a3",
+     "texto": "Obres interiors en zones comunitàries que no modifiquin distribució, estructura o façana."
+    },
+    {
+     "codigo": "O-5b",
+     "texto": "Apuntalament provisional d'estructures."
+    }
+   ]
+  },
+  {
+   "epigrafe": "Intervenció en l'exterior de edifici",
+   "actuaciones": [
+    {
+     "codigo": "O-2i",
+     "texto": "Instal·lació de marquesines."
+    },
+    {
+     "codigo": "O-3f1",
+     "texto": "Actuació en façanes"
+    },
+    {
+     "codigo": "O-3f2",
+     "texto": "Actuació en mitgeres"
+    },
+    {
+     "codigo": "O-3f3",
+     "texto": "Actuació en cobertes/terrats"
+    },
+    {
+     "codigo": "O-3f4",
+     "texto": "Actuació en patis"
+    },
+    {
+     "codigo": "O-3g",
+     "texto": "Instal·lació d'elements identificadors de locals: rètols, tendals i els altres previstos a les ordenances."
+    },
+    {
+     "codigo": "O-5a",
+     "texto": "Mesures de protecció en façanes, mitgeres, patis o terrats"
+    }
+   ]
+  },
+  {
+   "epigrafe": "Ascensors, instal·lacions solars tèrmiques/fotovoltàiques i altres instal·lacions",
+   "actuaciones": [
+    {
+     "codigo": "O-2d",
+     "texto": "Obres per a la instal·lació d'ascensor en l'interior de l'edifici"
+    },
+    {
+     "codigo": "O-1h",
+     "texto": "Obres per a la instal·lació d'ascensor en l'exterior de l'edifici."
+    },
+    {
+     "codigo": "O-3i1",
+     "texto": "Instal·lació de baixants, xemeneies i altres instal·lacions comunes."
+    },
+    {
+     "codigo": "O-3l1",
+     "texto": "Obres necessàries per a les instal·lacions d'infraestructures comunes de telecomunicacions en l'edifici."
+    },
+    {
+     "codigo": "O-3i2",
+     "texto": "Instalacions solars voluntaries petites < 7 m2 de superficie d'obertura i/o < 5 kWp fotovoltaics"
+    },
+    {
+     "codigo": "O-3l2",
+     "texto": "Instalacions solars voluntaries grans > 7 m2 de superficie d'obertura i/o > 5 kWp fotovoltaics"
+    }
+   ]
+  },
+  {
+   "epigrafe": "Actuacions en jardins i solars",
+   "actuaciones": [
+    {
+     "codigo": "O-1k",
+     "texto": "Moviments de terres (buidat, excavacions i rebaix, terraplenament)."
+    },
+    {
+     "codigo": "O-3o",
+     "texto": "Treballs d'anivellament que no alterin més d'1 metre les cotes naturals"
+    },
+    {
+     "codigo": "O-1l",
+     "texto": "Obres d'urbanització en terrenys privats d'ús públic."
+    },
+    {
+     "codigo": "O-1m",
+     "texto": "Obertura, modificació i pavimentació de camins."
+    },
+    {
+     "codigo": "O-2o",
+     "texto": "Actuacions en jardins i solars que impliquin tala d'arbrat."
+    },
+    {
+     "codigo": "O-4b",
+     "texto": "Actuacions de neteja i arranjament de jardins i solars que no impliquin tala d'arbrat."
+    },
+    {
+     "codigo": "O-3h",
+     "texto": "Construcció de tanques de solar."
+    },
+    {
+     "codigo": "O-3f5",
+     "texto": "Restauració o reparació de murs perimetrals"
+    },
+    {
+     "codigo": "O-2n",
+     "texto": "Construcció o actuació en murs perimetrals en parcel·les en edificació aïllada"
+    }
+   ]
+  },
+  {
+   "epigrafe": "Instal·lacions auxiliars de construcció",
+   "actuaciones": [
+    {
+     "codigo": "O-2j",
+     "texto": "Instal·lació de grues de construcció a la via pública."
+    },
+    {
+     "codigo": "O-3j",
+     "texto": "Grues de construcció que no afectin a la via pública."
+    },
+    {
+     "codigo": "O-2k",
+     "texto": "Instal·lació de muntacàrregues de construcció a la via pública."
+    },
+    {
+     "codigo": "O-3k",
+     "texto": "Instal·lació de muntacàrregues de construcció que no afectin la via pública."
+    },
+    {
+     "codigo": "O-3m3",
+     "texto": "Bastides, ponts penjants i similars, que no s'ajustin a les condicions generals, amb ocupació de via pública."
+    },
+    {
+     "codigo": "O-3m1",
+     "texto": "Bastides, ponts penjants i similars que s'ajustin a les condicions generals d'ocupació de la via pública"
+    },
+    {
+     "codigo": "O-3m4",
+     "texto": "Tanques de protecció d'obra que no s'ajustin a les condicions generals, amb ocupació de via pública."
+    },
+    {
+     "codigo": "O-3m2",
+     "texto": "Tanques de protecció d'obra que s'ajustin a les condicions generals"
+    },
+    {
+     "codigo": "O-3n1",
+     "texto": "Execució de cales, pous i sondejos, previs a altres llicències d'obres."
+    },
+    {
+     "codigo": "O-3n2",
+     "texto": "Instal·lació de barraques provisionals d'obres prèvies a altres llicències d'obres."
+    }
+   ]
+  },
+  {
+   "epigrafe": "Construccions auxiliars i piscines",
+   "actuaciones": [
+    {
+     "codigo": "O-1n",
+     "texto": "Construcció de piscines i les seves edificacions auxiliars."
+    },
+    {
+     "codigo": "O-1j",
+     "texto": "Construccions prefabricades."
+    },
+    {
+     "codigo": "O-2e",
+     "texto": "Construccions auxiliars de menys de 15 m2 d'acord amb l'art. 253.1 de les NNUU"
+    }
+   ]
+  }
+ ]
+}

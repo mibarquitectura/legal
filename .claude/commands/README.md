@@ -10,3 +10,4 @@ Comandos personalizados de uso diario (se crean en la FASE 5):
 | `/plazo <fecha> <duración>` | Cálculo rápido de plazo. |
 | `/correo <REF>` | Correo al cliente. |
 | `/cronologia <REF>` | Muestra y actualiza la cronología. |
+| `/consulta-previa <obra> \| <dirección> \| <actuaciones>` | Consulta prèvia d'obres (Barcelona): referencia catastral, régimen de intervención y PDF. Operativo; ver `docs/CONSULTA_PREVIA.md`. |

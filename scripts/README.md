@@ -6,6 +6,8 @@
 | `calcular_plazos.py` | operativo | Plazos por días hábiles / naturales / meses (art. 30.2-30.6 LPACAP) y rechazo presunto de notificación electrónica (art. 43.2). Calendario `datos/festivos/<año>.json`. Aviso URGENTE si quedan ≤ 5 días hábiles. |
 | `extraer_pdf.py` | operativo | Texto de PDF (pdfplumber) con OCR automático de páginas escaneadas (tesseract spa+cat). Detecta expediente, códigos, fechas y su papel, órgano, firmante, delegación, tipo de acto, plazos, pie de recursos, normativa citada, NIF y direcciones. Salida JSON o Markdown (`--ficha`). |
 | `generar_docx.js` | operativo | `.md` estructurado → `.docx` formato ATRIO (Node.js + `docx`). Formato en `docs/FORMATO_MD.md`. |
+| `consulta_previa/consulta_previa.cjs` | operativo | Recorre el formulario T136 de la seu electrònica (consulta prèvia d'obres de Barcelona) a partir de una orden JSON y descarga el PDF de resultado. Ver `docs/CONSULTA_PREVIA.md`. |
+| `consulta_previa/catastro.py` | operativo | Referencia catastral de 20 caracteres por dirección (servicio público de Catastro). |
 | `tests/` | 41 tests | `python3 -m pytest scripts/tests -q` (incluye casos límite de plazos, regex/PDF/OCR y validación del XML del .docx). |
 
 ## Requisitos
