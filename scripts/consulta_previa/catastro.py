@@ -6,6 +6,8 @@ Usa el servicio público de callejero de la Sede Electrónica del Catastro (sin 
 Uso:
   python3 scripts/consulta_previa/catastro.py --via "PROVENÇA" --numero 281 [--planta 3] [--puerta 3]
   python3 scripts/consulta_previa/catastro.py --buscar-via "PROVEN"
+  python3 scripts/consulta_previa/catastro.py --tipo-via-municipal Passeig --via Picasso --numero 24 --planta PR --puerta 2
+  python3 scripts/consulta_previa/catastro.py --parcela 1722718DF3812B
 
 Salida: JSON con los inmuebles del número (referencia, escalera, planta, puerta, uso, superficie).
 Con --planta/--puerta se marcan además los que coinciden ("coincide": true); la elección final
@@ -29,14 +31,14 @@ AGENTE = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)
 def llamar(metodo, **params):
     url = BASE + metodo + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": AGENTE})
-    for intento in range(4):                       # el servicio corta conexiones de forma esporádica
+    for intento in range(6):                       # el servicio corta conexiones de forma esporádica
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 return json.loads(r.read().decode("utf-8-sig"))
         except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError):
-            if intento == 3:
+            if intento == 5:
                 raise
-            time.sleep(2 * (intento + 1))
+            time.sleep(3 * (intento + 1))
 
 
 def errores(res):
@@ -94,6 +96,42 @@ def consultar(via, numero, sigla="CL"):
     return {"errores": [], "inmuebles": salida}
 
 
+def parcela_municipal(tipo_via, via, numero):
+    """Referencia de parcela (14 caracteres) según el callejero municipal geoBCN. tipo_via en catalán: Carrer, Passeig…"""
+    geo = "https://geoportal.barcelona.cat/geoBCN/serveis/territori/"
+
+    def g(recurso, **p):
+        req = urllib.request.Request(geo + recurso + "?" + urllib.parse.urlencode(p), headers={"User-Agent": AGENTE})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode("utf-8")).get("resultats", [])
+
+    tipos = [t for t in g("tipusvies", nom=tipo_via) if t["nom"].lower() == tipo_via.lower()]
+    if not tipos:
+        return None
+    plano = lambda t: "".join(ch for ch in unicodedata.normalize("NFD", t.upper()) if not unicodedata.combining(ch))
+    vias = [v for v in g("vies", id_tipus_via=tipos[0]["codi"], nom=via) if plano(v.get("nom27", "")) == plano(via)]
+    if len(vias) != 1:
+        return None
+    portales = [p for p in g("portals", id_via=vias[0]["codi"], numero=str(numero)) if str(p.get("numeracioPostal")) == str(numero)]
+    return portales[0].get("referenciaCadastral") if len(portales) == 1 else None
+
+
+def consultar_parcela(rc14):
+    """Todos los inmuebles de una parcela (referencia de 14 caracteres)."""
+    r = llamar("Consulta_DNPRC", RefCat=rc14)["consulta_dnprcResult"]
+    if errores(r):
+        return {"errores": errores(r), "inmuebles": []}
+    salida = []
+    for it in r.get("lrcdnp", {}).get("rcdnp", []):
+        lourb = it["dt"]["locs"]["lous"]["lourb"]
+        d = lourb["dir"]
+        salida.append(inmueble(it["rc"], lourb.get("loint", {}), it.get("debi", {}), f"{d.get('tv')} {d.get('nv')} {d.get('pnp')}"))
+    if "bico" in r:
+        bi = r["bico"]["bi"]
+        salida.append(inmueble(bi["idbi"]["rc"], bi["dt"]["locs"]["lous"]["lourb"].get("loint", {}), bi.get("debi", {}), bi.get("ldt", "")))
+    return {"errores": [], "inmuebles": salida}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--via", help="Nombre de la vía tal como consta en Catastro (p. ej. PROVENÇA)")
@@ -101,6 +139,9 @@ def main():
     ap.add_argument("--sigla", default="CL", help="Tipo de vía de Catastro: CL, AV, PS, PZ, RB, TR, GV, CM, RD… (por defecto CL)")
     ap.add_argument("--planta")
     ap.add_argument("--puerta")
+    ap.add_argument("--parcela", help="Referencia de parcela (14 caracteres): lista todos sus inmuebles")
+    ap.add_argument("--tipo-via-municipal", help="Ruta alternativa: tipo de vía en catalán (Carrer, Passeig…); la parcela se toma "
+                    "del callejero municipal y --via es el nombre municipal (p. ej. Picasso)")
     ap.add_argument("--buscar-via", help="Lista las vías de Barcelona cuyo nombre contiene el texto")
     a = ap.parse_args()
 
@@ -112,10 +153,21 @@ def main():
                 if plano(a.buscar_via) in plano(c["dir"]["nv"])]
         print(json.dumps({"errores": errores(r), "vias": vias}, ensure_ascii=False, indent=2))
         return 0
-    if not a.via or not a.numero:
-        ap.error("--via y --numero son obligatorios (o --buscar-via)")
-
-    out = consultar(a.via, a.numero, a.sigla)
+    if a.parcela:
+        out = consultar_parcela(a.parcela)
+    elif a.tipo_via_municipal:
+        if not a.via or not a.numero:
+            ap.error("--tipo-via-municipal requiere --via y --numero")
+        rc14 = parcela_municipal(a.tipo_via_municipal, a.via, a.numero)
+        if not rc14:
+            print(json.dumps({"errores": ["El callejero municipal no da una parcela única para esa dirección"], "inmuebles": []}, ensure_ascii=False))
+            return 2
+        out = consultar_parcela(rc14)
+        out["parcela"] = rc14
+    else:
+        if not a.via or not a.numero:
+            ap.error("--via y --numero son obligatorios (o --buscar-via / --parcela)")
+        out = consultar(a.via, a.numero, a.sigla)
     pl, pu = norm_planta(a.planta), norm_puerta(a.puerta)
     if pl or pu:
         for i in out["inmuebles"]:

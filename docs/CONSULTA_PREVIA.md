@@ -21,6 +21,11 @@ La fase B envía datos personales del titular al Ajuntament y deja una consulta 
    python3 scripts/consulta_previa/catastro.py --via "PROVENÇA" --numero 281 --planta 3 --puerta 3
    python3 scripts/consulta_previa/catastro.py --buscar-via "provenc"     # nombre exacto de la vía en Catastro
    ```
+   Si Catastro corta la conexión en la búsqueda por nombre de vía (ocurre de forma esporádica), usar la ruta alternativa, que toma la parcela del callejero municipal y lista sus inmuebles:
+   ```bash
+   python3 scripts/consulta_previa/catastro.py --tipo-via-municipal Passeig --via Picasso --numero 24 --planta PR --puerta 2
+   ```
+   - La planta que dice el cliente puede no existir con ese nombre en Catastro ni en el Ajuntament (p. ej. «entresuelo» donde consta «principal»): enseñar las plantas existentes y decir cuál se ha tomado. La tabla «Domicili de la obra» del formulario muestra el piso/puerta municipal de la referencia introducida y sirve de contraste.
    - Una coincidencia (`"coincide": true`) → esa referencia.
    - Un único inmueble con escalera/planta/puerta `T/OD/OS` → edificio sin división horizontal: la referencia es la del edificio entero y el piso/puerta se elige después en la lista del Ajuntament.
    - Varias o ninguna → enseñar candidatos (uso y superficie ayudan) y preguntar.
@@ -48,7 +53,7 @@ La fase B envía datos personales del titular al Ajuntament y deja una consulta 
    ```json
    {
      "titulo": "Reforma de local comercial",
-     "descripcion": "Reforma interior de local sense afectar l'estructura, actuació en façana i rètol",
+     "descripcion": "Reforma interior de local sense afectar estructura, actuació en façana i rètol",
      "tipologia": "obres",
      "emplazamiento": { "tipo_via": "Carrer", "nombre": "Provença", "nombre_busqueda": "Proven", "numero": "281" },
      "referencia_catastral": "0133116DF3803C0001RZ",
@@ -73,6 +78,10 @@ La fase B envía datos personales del titular al Ajuntament y deja una consulta 
    | `ERROR_FORMULARIO` | Validación del formulario o respuesta que no encaja | Corregir según `mensaje` |
    | `LISTA_PARA_EMITIR` | Falta pulsar un botón marcado `"emite": true` | Confirmar con el usuario y relanzar con `--emitir` |
    | `ERROR_TECNICO` | Fallo de red o del servidor tras 3 intentos | Relanzar más tarde |
+
+   Opciones: `--capturas` guarda una imagen numerada de cada pantalla ya rellenada en `capturas/` (para enseñar el proceso al usuario) y `--video` graba la sesión en `video/` (.webm). El navegador corre sin pantalla en la nube: no hay vista en directo, se envían las capturas y el vídeo.
+
+   `titulo` y `descripcion` no deben llevar apóstrofos ni comillas (el formulario se reinicia sin avisar); la herramienta los sustituye por un espacio, así que conviene redactarlos sin ellos. No lanzar dos consultas en paralelo.
 
    Cada ejecución recorre el formulario desde el inicio (≈ 1 min). En la carpeta de salida quedan `pantalla_actual.{json,html,png}`, `resultado.json` y el PDF.
 6. **Entrega.** Régimen, protección patrimonial, guías adicionales e informes previos, con el PDF. Los resultados se guardan en `expedientes/<REF>/consulta_previa/` (o `expedientes/_CONSULTAS/`), que no se versiona: el PDF se envía al usuario en la conversación.

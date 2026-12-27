@@ -10,6 +10,8 @@
  * Uso:
  *   node scripts/consulta_previa/consulta_previa.cjs --orden <orden.json> --salida <dir> [--emitir]
  *
+ * --capturas guarda una imagen numerada de cada pantalla ya rellenada en <salida>/capturas/;
+ * --video graba la sesión completa en <salida>/video/ (.webm).
  * Sin --emitir nunca pulsa un botón marcado en el paso como "emite": true.
  * En la pantalla de resultado ("Tipus tramitació") descarga el PDF "Resum informatiu de la consulta"
  * y escribe resultado.json.
@@ -31,6 +33,8 @@ function args() {
     else if (a[i] === '--salida') o.salida = a[++i];
     else if (a[i] === '--emitir') o.emitir = true;
     else if (a[i] === '--visible') o.visible = true;
+    else if (a[i] === '--capturas') o.capturas = true;
+    else if (a[i] === '--video') o.video = true;
   }
   if (!o.orden || !o.salida) { console.error('Uso: consulta_previa.cjs --orden <orden.json> --salida <dir> [--emitir]'); process.exit(1); }
   return o;
@@ -110,7 +114,7 @@ async function pulsar(page, selector, haCambiado) {
     await esperarPantalla(page);
     if (!haCambiado || await haCambiado()) return;
   }
-  throw new ErrorFormulario('El formulario no avanza tras pulsar ' + selector);
+  throw new Error('El formulario no avanza tras pulsar ' + selector);   // error técnico: se reintenta con sesión nueva
 }
 
 async function elegirAutocompletado(page, selector, texto, exacto) {
@@ -129,7 +133,7 @@ async function elegirAutocompletado(page, selector, texto, exacto) {
   return opciones[idx];
 }
 
-async function aplicarPaso(page, paso, pantalla, permitirEmitir) {
+async function aplicarPaso(page, paso, pantalla, permitirEmitir, antesDePulsar) {
   for (const clave of paso.marcar || []) {
     const c = buscar(pantalla.controles.filter(x => x.tipo === 'radio' || x.tipo === 'checkbox'), clave, ['id', 'valor', 'etiqueta']);
     await page.check(`[data-cp="${c.cp}"]`);
@@ -147,6 +151,7 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir) {
     const o = buscar(c.opciones, valor, ['valor', 'texto']);
     await page.selectOption(`[data-cp="${c.cp}"]`, o.valor);
   }
+  if (antesDePulsar) await antesDePulsar();
   if (!paso.boton) return;
   const b = buscar(pantalla.botones, paso.boton, ['id', 'texto']);
   if (paso.emite && !permitirEmitir) return 'RETENIDO';
@@ -162,10 +167,19 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir) {
   const proxy = process.env.HTTPS_PROXY || process.env.https_proxy;
   const navegador = await chromium.launch({ headless: !o.visible, ...(proxy ? { proxy: { server: proxy } } : {}) });
   const descargas = [];
-  let ctx, page;
+  let ctx, page, nCaptura = 0;
+  const capturar = async nombre => {
+    if (!o.capturas) return;
+    nCaptura++;
+    await page.screenshot({ path: path.join(o.salida, 'capturas', String(nCaptura).padStart(2, '0') + '_' + nombre + '.png'), fullPage: true }).catch(() => {});
+  };
   const abrir = async () => {
     if (ctx) await ctx.close().catch(() => {});
-    ctx = await navegador.newContext({ locale: 'ca-ES', viewport: { width: 1300, height: 1500 }, acceptDownloads: true });
+    nCaptura = 0;
+    if (o.capturas) { fs.rmSync(path.join(o.salida, 'capturas'), { recursive: true, force: true }); fs.mkdirSync(path.join(o.salida, 'capturas'), { recursive: true }); }
+    if (o.video) fs.rmSync(path.join(o.salida, 'video'), { recursive: true, force: true });
+    ctx = await navegador.newContext({ locale: 'ca-ES', viewport: { width: 1300, height: o.video ? 900 : 1500 }, acceptDownloads: true,
+      ...(o.video ? { recordVideo: { dir: path.join(o.salida, 'video'), size: { width: 1300, height: 900 } } } : {}) });
     page = await ctx.newPage();
     page.on('dialog', d => d.accept());
     await ctx.route(PRESCINDIBLE, r => r.abort());
@@ -191,9 +205,14 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir) {
         };
         for (const e of pantalla.enlaces) {
           try {
-            const r = await ctx.request.get(e.href, { timeout: 90000 });
-            const cuerpo = await r.body();
-            if (!r.ok() || cuerpo.slice(0, 4).toString() !== '%PDF') throw new Error('HTTP ' + r.status() + ', no es un PDF');
+            let cuerpo, fallo;
+            for (let k = 0; k < 3 && !cuerpo; k++) {       // el servidor devuelve a veces HTTP 500 al generar el PDF
+              if (k) await page.waitForTimeout(4000);
+              const r = await ctx.request.get(e.href, { timeout: 90000 });
+              const b = await r.body().catch(() => Buffer.alloc(0));
+              if (r.ok() && b.slice(0, 4).toString() === '%PDF') cuerpo = b; else fallo = 'HTTP ' + r.status() + ', no es un PDF';
+            }
+            if (!cuerpo) throw new Error(fallo);
             const nombre = (new URL(e.href).searchParams.get('NOMBRE_OBJ') || 'consulta_previa').replace(/[^\w.-]/g, '_') + '.pdf';
             fs.writeFileSync(path.join(o.salida, nombre), cuerpo); descargas.push(path.join(o.salida, nombre));
           } catch (err) { extra.aviso_descarga = `No se pudo descargar «${e.texto}»: ${err.message}`; }
@@ -206,6 +225,7 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir) {
       await page.screenshot({ path: path.join(o.salida, 'pantalla_actual.png'), fullPage: true }).catch(() => {});
     }
     console.log(JSON.stringify({ estado, pasos_aplicados: extra.aplicados ?? n, descargas, resultado, ...extra, pantalla }, null, 2));
+    await ctx.close().catch(() => {});   // cierra el vídeo
     await navegador.close();
     process.exit(codigo);
   };
@@ -216,9 +236,12 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir) {
     // Pantalla 1: descripción de la obra y tipología.
     await page.goto(INICIO, { waitUntil: 'domcontentloaded', timeout: 90000 });
     await esperarPantalla(page);
-    await page.fill('#T136_OBR_titolObra', orden.titulo);
-    await page.fill('#T136_OBR_descObra', orden.descripcion);
+    // El formulario se reinicia sin avisar si estos textos llevan apóstrofos o comillas: se sustituyen por un espacio.
+    const sinComillas = t => String(t || '').replace(/['’‘`´"“”«»]/g, ' ').replace(/\s+/g, ' ').trim();
+    await page.fill('#T136_OBR_titolObra', sinComillas(orden.titulo));
+    await page.fill('#T136_OBR_descObra', sinComillas(orden.descripcion));
     await page.check(/radio|antena/i.test(orden.tipologia || '') ? '#T136_ambitControlT' : '#T136_ambitControlO');
+    await capturar('descripcion');
     await pulsar(page, '#continuar', async () => !!(await page.$('#T136_OBR_refCadastral')));
 
     // Pantalla 2: emplazamiento (callejero municipal geoBCN) y referencia catastral.
@@ -234,6 +257,7 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir) {
     if (!(await page.inputValue('#T136_OBR_domCodiCarrer'))) throw new ErrorFormulario('La dirección no ha quedado geocodificada');
     const geo = await page.evaluate(() => Object.fromEntries([...document.querySelectorAll('input[type=hidden][name^="T136_OBR_dom"]')].map(i => [i.name.replace('T136_OBR_dom', ''), i.value])));
     await page.fill('#T136_OBR_refCadastral', orden.referencia_catastral);
+    await capturar('emplazamiento_y_referencia');
     await pulsar(page, '#confirmar', async () => (await page.$$('input[name="T136_AdrecaSeleccionada"]')).length > 0 || /S'ha produ/.test(await page.innerText('body')));
 
     // Pantallas siguientes: se aplican los pasos de la orden, uno por pantalla.
@@ -242,10 +266,11 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir) {
       const pantalla = await volcar(page);
       if (await page.$('#T136_OBR_titolObra')) throw new Error('El servidor municipal ha reiniciado la sesión del formulario');
       if (pantalla.errores.length) return fin('ERROR_FORMULARIO', { aplicados: i, via, geo, mensaje: pantalla.errores.join(' · ') }, 2);
-      const r = await aplicarPaso(page, pasos[i], pantalla, o.emitir);
+      const r = await aplicarPaso(page, pasos[i], pantalla, o.emitir, () => capturar('paso_' + (i + 1)));
       if (r === 'RETENIDO') return fin('LISTA_PARA_EMITIR', { aplicados: i, via, geo, mensaje: 'Falta la confirmación: relanzar con --emitir' }, 0);
     }
     await page.waitForTimeout(2500);
+    await capturar('pantalla_final');
     const ultima = await volcar(page);
     if (ultima.errores.length) return fin('ERROR_FORMULARIO', { via, geo, mensaje: ultima.errores.join(' · ') }, 2);
     return fin(descargas.length ? 'DESCARGADA' : 'PENDIENTE_RESPUESTA', { via, geo }, 0);
