@@ -16,6 +16,7 @@ la hace quien opera, nunca el script: si no hay coincidencia única, hay que pre
 import argparse
 import http.client
 import json
+import re
 import sys
 import time
 import unicodedata
@@ -105,14 +106,21 @@ def parcela_municipal(tipo_via, via, numero):
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read().decode("utf-8")).get("resultats", [])
 
+    plano = lambda t: "".join(ch for ch in unicodedata.normalize("NFD", t.upper()) if not unicodedata.combining(ch))
     tipos = [t for t in g("tipusvies", nom=tipo_via) if t["nom"].lower() == tipo_via.lower()]
     if not tipos:
         return None
-    plano = lambda t: "".join(ch for ch in unicodedata.normalize("NFD", t.upper()) if not unicodedata.combining(ch))
-    vias = [v for v in g("vies", id_tipus_via=tipos[0]["codi"], nom=via) if plano(v.get("nom27", "")) == plano(via)]
+    # El servicio municipal distingue acentos: se busca por la palabra más larga sin acento y se compara sin acentos.
+    clave = max((w for w in via.split() if plano(w) == w.upper()), key=len, default=via.split()[-1])
+    vias = [v for v in g("vies", id_tipus_via=tipos[0]["codi"], nom=clave) if plano(v.get("nom27", "")) == plano(via)]
     if len(vias) != 1:
         return None
-    portales = [p for p in g("portals", id_via=vias[0]["codi"], numero=str(numero)) if str(p.get("numeracioPostal")) == str(numero)]
+    def contiene(portal):                      # el portal municipal puede ser un rango: "7 - 13"
+        cifras = [int(x) for x in re.findall(r"\d+", str(portal.get("numeracioPostal", "")))]
+        n = int(re.sub(r"\D", "", str(numero)) or 0)
+        return bool(cifras) and (n == cifras[0] or (len(cifras) == 2 and cifras[0] <= n <= cifras[1] and (n - cifras[0]) % 2 == 0))
+
+    portales = [p for p in g("portals", id_via=vias[0]["codi"], numero=str(numero)) if contiene(p)]
     return portales[0].get("referenciaCadastral") if len(portales) == 1 else None
 
 

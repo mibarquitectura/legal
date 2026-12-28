@@ -65,6 +65,8 @@ La fase B envía datos personales del titular al Ajuntament y deja una consulta 
    }
    ```
    - `emplazamiento`: nombres del **callejero municipal** en catalán (`Carrer`, `Avinguda`, `Passeig`, `Plaça`, `Rambla`, `Travessera`, `Gran Via`…). `nombre` debe coincidir exactamente con una opción del desplegable; `nombre_busqueda` (opcional) es lo que se teclea, sin caracteres especiales.
+   - `numero`: el número pedido; si el portal municipal es un rango (p. ej. «7 - 13») la herramienta lo elige sola cuando contiene ese número.
+   - Varios locales o referencias: la referencia principal va en `referencia_catastral`; el cambio de número de entidades no destinadas a vivienda es O-3d.
    - `pasos`: uno por pantalla. `marcar`/`desmarcar` (radios y casillas, por id, valor o texto de la fila), `rellenar` y `seleccionar` (por id o etiqueta) y `boton`.
    - Paso 1: fila de la tabla «Domicili de la obra» (zona común o piso/puerta). Paso 2: `T136_modalitatA` = «Llistat d'actuacions» (`T136_modalitatP` = «Preguntes guiades»). Paso 3: códigos.
 5. **Ejecución**:

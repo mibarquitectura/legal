@@ -126,7 +126,13 @@ async function elegirAutocompletado(page, selector, texto, exacto) {
   const opciones = (await lista.allInnerTexts()).map(s => s.trim());
   const objetivo = norm(exacto || texto);
   let idx = opciones.findIndex(o => norm(o) === objetivo);
-  if (idx < 0 && opciones.length === 1) idx = 0;
+  if (idx < 0) {   // portal municipal en rango ("7 - 13"): vale si contiene el número pedido y es de la misma paridad
+    const n = parseInt(String(objetivo).replace(/\D/g, ''), 10);
+    const enRango = opciones.map((op, i) => ({ i, c: (op.match(/\d+/g) || []).map(Number) }))
+      .filter(x => /^\d+\s*\D*-\s*\d+/.test(opciones[x.i]) && x.c.length === 2 && x.c[0] <= n && n <= x.c[1] && (n - x.c[0]) % 2 === 0);
+    if (/^\d+[a-z]?$/.test(objetivo) && enRango.length === 1) idx = enRango[0].i;
+  }
+  if (idx < 0 && opciones.length === 1 && !/^\d/.test(objetivo)) idx = 0;
   if (idx < 0) throw new ErrorFormulario(`"${exacto || texto}" no coincide exactamente con el callejero. Opciones: ${opciones.join(' | ')}`);
   await lista.nth(idx).click();
   await page.waitForTimeout(1200);
