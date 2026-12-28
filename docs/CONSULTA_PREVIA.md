@@ -100,4 +100,18 @@ La fase B envía datos personales del titular al Ajuntament y deja una consulta 
 
 ## Verificado
 
-27/12/2026, Carrer Provença 281, 3-3 con O-3b2 + O-3f1 + O-3g → **Comunicat Diferit**; emplazamiento en el Sector de conservació de l'Eixample; guía adicional O-2l-3f1; sin informe previo de Patrimoni ni de Habitatge. Fase B cartografiada (campos del «Pas 2») pero no ejecutada.
+27/12/2026, Carrer Provença 281, 3-3 con O-3b2 + O-3f1 + O-3g → **Comunicat Diferit**; emplazamiento en el Sector de conservació de l'Eixample; guía adicional O-2l-3f1; sin informe previo de Patrimoni ni de Habitatge. Fase B ejecutada el 28/12/2026 (un local en Horta-Guinardó, Comunicat immediat): devuelve un único PDF «Consulta prèvia final» de unas 50 páginas con número de consulta, Full de Ruta y guías.
+
+## Fase B: pantallas y campos
+
+Tras la pantalla de resultado, `{"boton": "continuar"}` abre los datos. Usar los id, porque las etiquetas se repiten entre titular y representante:
+
+- Titular: `T136_persona_fisica`/`T136_persona_juridica`, `T136_INT_nom`, `T136_INT_cognom1`, `T136_INT_cognom2`, `T136_INT_docTipus` («NIF/CIF»), `T136_INT_docNum`, `T136_INT_contMovil`, `T136_INT_contEmail` y `T136_INT_contEmail2`.
+- Domicilio del titular igual al de la obra: `T136_INT_SiNoDomiciliSI`; si no (`…NO`), campos `T136_INT_dom*`.
+- Representante: `T136_rep` (sí) / `T136_int` (no); campos `T136_REP_*` (mismos sufijos) y domicilio `T136_REP_domTipoVia`, `domNombre`, `domNumero`, `domPiso`, `domPuerta`, `domCP`, `domCodiProvincia`, `domCodiMunicipio`.
+- Propiedad: `T136_SiNoTitularSI` / `T136_SiNoTitularNO` (entonces tipo de persona y `T136_docNumProp`).
+- Económicos: `T136_pressupost` (PEM), `T136_bonificacio`, `T136_checkLegalitzacio`.
+
+El desplegable de municipio se recarga al elegir provincia: seleccionar la provincia en un paso con `"esperar_ms": 4000` y el municipio en el siguiente. Los radios despliegan campos nuevos, así que se marcan en un paso sin botón y se rellena en el siguiente.
+
+Envío en dos clics, ambos con `"emite": true`: `continuar` (lleva a «Confirmació de dades») y `Enviar` (registra). Sin `--emitir` la herramienta se detiene antes del primero con todo relleno, para enseñar la pantalla al usuario. Tras un clic de envío no se reintenta. **Una orden ya registrada no se vuelve a lanzar con `--emitir`**: generaría otra consulta; renombrar el fichero de orden con el número obtenido.

@@ -78,7 +78,7 @@ async function volcar(page) {
     const errores = [...raiz.querySelectorAll('.error, .errores, .errors, [class*="error"]')].filter(visible).map(e => limpio(e.innerText)).filter(Boolean);
     const m = limpio(raiz.innerText).match(/S'ha produ[iï]t un error.*?(?=Tots els camps|$)/);
     if (m && !errores.length) errores.push(m[0]);
-    const enlaces = [...raiz.querySelectorAll('a[href]')].filter(visible).map(a => ({ texto: limpio(a.innerText), href: a.href })).filter(a => /verPdf|\.pdf/i.test(a.href));
+    const enlaces = [...raiz.querySelectorAll('a[href]')].filter(visible).map(a => ({ texto: limpio(a.innerText) + (a.closest('.descargapdf, .pdf') ? ' (pdf)' : ''), href: a.href })).filter(a => /pdf|descarr|comprovant|justific/i.test(a.href) || /pdf/i.test(a.texto));
     return { url: location.href, paso: limpio((raiz.querySelector('#pasos') || {}).innerText), texto: raiz.innerText.replace(/\n\s*\n+/g, '\n').trim(), errores, controles, botones, enlaces };
   });
 }
@@ -211,6 +211,8 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir, antesDePulsar) 
           actuaciones_y_observaciones: a >= 0 ? lineas.slice(a + 1, k) : [],
           informes_previos: lineas.slice(k + 2, j >= 0 ? j : undefined),
         };
+      }
+      {
         for (const e of pantalla.enlaces) {
           try {
             let cuerpo, fallo;
@@ -221,12 +223,14 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir, antesDePulsar) 
               if (r.ok() && b.slice(0, 4).toString() === '%PDF') cuerpo = b; else fallo = 'HTTP ' + r.status() + ', no es un PDF';
             }
             if (!cuerpo) throw new Error(fallo);
-            const nombre = (new URL(e.href).searchParams.get('NOMBRE_OBJ') || 'consulta_previa').replace(/[^\w.-]/g, '_') + '.pdf';
+            let nombre = (new URL(e.href).searchParams.get('NOMBRE_OBJ') || 'consulta_previa').replace(/[^\w.-]/g, '_');
+            if (descargas.some(d => path.basename(d) === nombre + '.pdf')) nombre += '_' + (descargas.length + 1);
+            nombre += '.pdf';
             fs.writeFileSync(path.join(o.salida, nombre), cuerpo); descargas.push(path.join(o.salida, nombre));
           } catch (err) { extra.aviso_descarga = `No se pudo descargar «${e.texto}»: ${err.message}`; }
         }
-        if (estado === 'PENDIENTE_RESPUESTA') estado = descargas.length ? 'RESULTADO_DESCARGADO' : 'RESULTADO_SIN_PDF';
-        fs.writeFileSync(path.join(o.salida, 'resultado.json'), JSON.stringify({ fecha: new Date().toISOString(), orden, resultado, descargas: descargas.map(d => path.basename(d)) }, null, 2));
+        if (estado === 'PENDIENTE_RESPUESTA' && (resultado || descargas.length)) estado = descargas.length ? 'RESULTADO_DESCARGADO' : 'RESULTADO_SIN_PDF';
+        if (resultado || descargas.length) fs.writeFileSync(path.join(o.salida, 'resultado.json'), JSON.stringify({ fecha: new Date().toISOString(), orden, resultado, descargas: descargas.map(d => path.basename(d)) }, null, 2));
       }
       fs.writeFileSync(path.join(o.salida, 'pantalla_actual.json'), JSON.stringify(pantalla, null, 2));
       fs.writeFileSync(path.join(o.salida, 'pantalla_actual.html'), await page.content().catch(() => ''));
@@ -239,6 +243,7 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir, antesDePulsar) 
   };
 
   const INTENTOS = 3;
+  let enviado = false;
   for (let intento = 1; intento <= INTENTOS; intento++) {
   try {
     // Pantalla 1: descripción de la obra y tipología.
@@ -274,6 +279,7 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir, antesDePulsar) 
       const pantalla = await volcar(page);
       if (await page.$('#T136_OBR_titolObra')) throw new Error('El servidor municipal ha reiniciado la sesión del formulario');
       if (pantalla.errores.length) return fin('ERROR_FORMULARIO', { aplicados: i, via, geo, mensaje: pantalla.errores.join(' · ') }, 2);
+      if (pasos[i].emite && o.emitir) enviado = true;   // a partir de aquí no se reintenta: evitaría un doble registro
       const r = await aplicarPaso(page, pasos[i], pantalla, o.emitir, () => capturar('paso_' + (i + 1)));
       if (r === 'RETENIDO') return fin('LISTA_PARA_EMITIR', { aplicados: i, via, geo, mensaje: 'Falta la confirmación: relanzar con --emitir' }, 0);
     }
@@ -284,7 +290,7 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir, antesDePulsar) 
     return fin(descargas.length ? 'DESCARGADA' : 'PENDIENTE_RESPUESTA', { via, geo }, 0);
   } catch (err) {
     if (err instanceof ErrorFormulario) return fin('ERROR_FORMULARIO', { mensaje: err.message }, 2);
-    if (intento === INTENTOS) return fin('ERROR_TECNICO', { mensaje: String(err.message || err).split('\n')[0], intentos: intento }, 1);
+    if (intento === INTENTOS || enviado) return fin('ERROR_TECNICO', { mensaje: String(err.message || err).split('\n')[0], intentos: intento }, 1);
     console.error(`Intento ${intento} fallido (${String(err.message || err).split('\n')[0]}); se reinicia el formulario.`);
     await abrir();
   }
