@@ -157,6 +157,8 @@ async function aplicarPaso(page, paso, pantalla, permitirEmitir, antesDePulsar) 
     const o = buscar(c.opciones, valor, ['valor', 'texto']);
     await page.selectOption(`[data-cp="${c.cp}"]`, o.valor);
   }
+  if (paso.esperar_ms) await page.waitForTimeout(Number(paso.esperar_ms));   // p. ej. desplegables que se recargan
+  if (paso.boton && paso.emite && !permitirEmitir) { if (antesDePulsar) await antesDePulsar(); buscar(pantalla.botones, paso.boton, ['id', 'texto']); return 'RETENIDO'; }
   if (antesDePulsar) await antesDePulsar();
   if (!paso.boton) return;
   const b = buscar(pantalla.botones, paso.boton, ['id', 'texto']);
