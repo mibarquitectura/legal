@@ -115,3 +115,9 @@ Tras la pantalla de resultado, `{"boton": "continuar"}` abre los datos. Usar los
 El desplegable de municipio se recarga al elegir provincia: seleccionar la provincia en un paso con `"esperar_ms": 4000` y el municipio en el siguiente. Los radios despliegan campos nuevos, así que se marcan en un paso sin botón y se rellena en el siguiente.
 
 Envío en dos clics, ambos con `"emite": true`: `continuar` (lleva a «Confirmació de dades») y `Enviar` (registra). Sin `--emitir` la herramienta se detiene antes del primero con todo relleno, para enseñar la pantalla al usuario. Tras un clic de envío no se reintenta. **Una orden ya registrada no se vuelve a lanzar con `--emitir`**: generaría otra consulta; renombrar el fichero de orden con el número obtenido.
+
+### Fase B con resultado «Assabentat»: el envío presenta el assabentat
+
+Verificado el 29/12/2026 (Av. Diagonal 644, O-4a2). Cuando el régimen es Assabentat, pulsar `Enviar` no solo registra la consulta: **presenta y admite el assabentat en el mismo acto**. Devuelve dos PDF (`T136_pdfConsulta` y `T136_pdfAssabentat`) y un número de expediente (formato `04-2026ASnnnnn`), y el plazo de ejecución de 3 meses empieza a contar al día siguiente. Antes de pedir la confirmación al usuario hay que advertirle de este efecto. En este régimen la pantalla de datos no pide PEM, bonificación, legalización ni propietario.
+
+Persona jurídica: `T136_persona_juridica` sustituye nombre y apellidos por `T136_INT_raoSocial`; el representante es obligatorio (no aparece el radio `T136_rep`) y sus campos `T136_REP_*` se muestran directamente. Con dos domicilios en la misma pantalla, seleccionar cada provincia y su municipio en pasos separados con `esperar_ms`.
