@@ -121,3 +121,7 @@ Envío en dos clics, ambos con `"emite": true`: `continuar` (lleva a «Confirmac
 Verificado el 29/12/2026 (Av. Diagonal 644, O-4a2). Cuando el régimen es Assabentat, pulsar `Enviar` no solo registra la consulta: **presenta y admite el assabentat en el mismo acto**. Devuelve dos PDF (`T136_pdfConsulta` y `T136_pdfAssabentat`) y un número de expediente (formato `04-2026ASnnnnn`), y el plazo de ejecución de 3 meses empieza a contar al día siguiente. Antes de pedir la confirmación al usuario hay que advertirle de este efecto. En este régimen la pantalla de datos no pide PEM, bonificación, legalización ni propietario.
 
 Persona jurídica: `T136_persona_juridica` sustituye nombre y apellidos por `T136_INT_raoSocial`; el representante es obligatorio (no aparece el radio `T136_rep`) y sus campos `T136_REP_*` se muestran directamente. Con dos domicilios en la misma pantalla, seleccionar cada provincia y su municipio en pasos separados con `esperar_ms`.
+
+### Segunda referencia catastral (obra en dos entidades)
+
+Primer paso `{"boton": "Afegir"}`: aparecen `T136_refCad1` (solo los 6 últimos caracteres; los 14 de la parcela ya van prefijados), `T136_pisId1` y `T136_porta1`. Se rellenan en el paso siguiente, junto con la selección del domicilio y `continuar`. Verificado el 29/12/2026 en Mallorca 75, Baixos 1 y 2.
